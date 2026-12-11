@@ -1,0 +1,16 @@
+{
+  "section": "orchestration",
+  "latest": 2,
+  "versions": [
+    {
+      "version": 1,
+      "updatedAtCST": "2026-12-11 06:19 CST",
+      "note": "Initial orchestration map with topology, PR lifecycle, standing goals, worker isolation, and guardrails."
+    },
+    {
+      "version": 2,
+      "updatedAtCST": "2026-12-11 06:47 CST",
+      "note": "Added visible v2 version badge, CST last-updated timestamp, Previous versions archive link, and automatic v1 snapshot archiving."
+    }
+  ]
+}

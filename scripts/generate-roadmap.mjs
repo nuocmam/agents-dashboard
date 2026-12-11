@@ -4,6 +4,14 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import {
+  archiveCurrentPage,
+  assertPublicSafe,
+  formatCST,
+  readVersions,
+  writeArchiveIndex,
+  writeVersions,
+} from "./archive-lib.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, "..");
@@ -14,6 +22,9 @@ const CLAIMS_PATH = path.join(DECK_DIR, "im67-rewrite-tools", "claims.md");
 const INVARIANTS_PATH = path.join(DECK_DIR, "im67-rewrite-tools", "invariants-candidates.md");
 const PROPOSAL_PATH = path.join(DECK_DIR, "im67-rewrite-tools", "proposal-explainer-gate-scope.md");
 const OUT_PATH = path.join(ROOT_DIR, "data", "roadmap.json");
+const ROADMAP_DIR = path.join(ROOT_DIR, "roadmap");
+const ROADMAP_INDEX_PATH = path.join(ROADMAP_DIR, "index.html");
+const VERSIONS_PATH = path.join(ROADMAP_DIR, "versions.json");
 
 function runReadOnly(cmd, args) {
   try {
@@ -37,22 +48,6 @@ function readSafe(filePath) {
 
 function gitShowMain(relPath) {
   return runReadOnly("git", ["-C", GIT_REPO_DIR, "show", `origin/main:${relPath}`]);
-}
-
-function formatCST(dateInput) {
-  const date = dateInput instanceof Date ? dateInput : new Date(dateInput);
-  if (Number.isNaN(date.getTime())) return "Unknown";
-  const parts = new Intl.DateTimeFormat("en-CA", {
-    timeZone: "America/Chicago",
-    year: "numeric",
-    month: "2-digit",
-    day: "2-digit",
-    hour: "2-digit",
-    minute: "2-digit",
-    hour12: false,
-  }).formatToParts(date);
-  const get = (t) => parts.find((p) => p.type === t)?.value || "";
-  return `${get("year")}-${get("month")}-${get("day")} ${get("hour")}:${get("minute")} CST`;
 }
 
 function formatDateCST(dateInput) {
@@ -194,25 +189,82 @@ function prRef(prMap, num) {
   };
 }
 
-function assertPublicSafe(jsonString) {
-  const forbidden = [
-    { name: "GitHub token", re: /\bgh[pousr]_[A-Za-z0-9_]{20,}\b/ },
-    { name: "API key", re: /\b(?:sk-|AIza[0-9A-Za-z_-]{20,})\b/ },
-    { name: "Email address", re: /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/ },
-    { name: "Local macOS home path", re: /\/Users\/[A-Za-z0-9._-]+/ },
-    { name: "Tilde home path", re: /~\/[A-Za-z0-9._-]+/ },
-    { name: "Local tmux socket path", re: /\/private\/tmp\/tmux-/ },
-    { name: "Private artifact link", re: /claude\.ai\/artifact\// },
-  ];
-  for (const rule of forbidden) {
-    if (rule.re.test(jsonString)) {
-      throw new Error(`Public safety check failed: detected ${rule.name} in roadmap.json.`);
-    }
+function parseNoteArg(argv) {
+  const idx = argv.indexOf("--note");
+  if (idx !== -1 && argv[idx + 1]) return argv[idx + 1].trim();
+  return "Refreshed live roadmap data from repository sources and GitHub PRs.";
+}
+
+function stampRoadmapHtml(html, version, updatedAtCST) {
+  let out = html;
+  out = out.replace(
+    /<title>[^<]*<\/title>/,
+    `<title>Engineering Roadmap (v${version}) — interesting-math-67</title>`
+  );
+  out = out.replace(
+    /<h1>Engineering Roadmap(?:\s*<span class="ver-pill">[^<]*<\/span>)?<\/h1>/,
+    `<h1>Engineering Roadmap <span class="ver-pill">v${version}</span></h1>`
+  );
+  if (!out.includes(".ver-pill")) {
+    out = out.replace(
+      "      /* KPI Grid */",
+      `      .ver-pill {
+        display: inline-block;
+        vertical-align: middle;
+        margin-left: 0.4rem;
+        font-family: var(--font-mono);
+        font-size: 0.78rem;
+        font-weight: 700;
+        padding: 0.18rem 0.55rem;
+        border-radius: 999px;
+        color: var(--teal);
+        background: var(--teal-bg);
+        border: 1px solid var(--teal-border);
+      }
+
+      /* KPI Grid */`
+    );
   }
+  if (!out.includes("./archive/")) {
+    out = out.replace(
+      `<a class="nav-pill" href="../orchestration/">Orchestration Map →</a>`,
+      `<a class="nav-pill" href="../orchestration/">Orchestration Map →</a>\n            <a class="nav-pill" href="./archive/">Previous versions</a>`
+    );
+  }
+  out = out.replace(
+    /<span class="meta-chip">Updated: <strong id="generated-at">[^<]*<\/strong><\/span>/,
+    `<span class="meta-chip">Version: <strong id="page-version">v${version}</strong></span>\n            <span class="meta-chip">Updated: <strong id="generated-at">${updatedAtCST}</strong></span>`
+  );
+  out = out.replace(
+    /<span class="meta-chip">Version: <strong id="page-version">[^<]*<\/strong><\/span>\s*<span class="meta-chip">Version: <strong id="page-version">[^<]*<\/strong><\/span>/,
+    `<span class="meta-chip">Version: <strong id="page-version">v${version}</strong></span>`
+  );
+  return out;
 }
 
 function main() {
   const now = new Date();
+  const nowCST = formatCST(now);
+  const note = parseNoteArg(process.argv.slice(2));
+  const versionsData = readVersions(VERSIONS_PATH);
+
+  // Archive current live version before overwriting
+  const currentEntry = versionsData.versions.find((v) => v.version === versionsData.latest);
+  if (currentEntry) {
+    const archived = archiveCurrentPage({
+      sectionDir: ROADMAP_DIR,
+      versionEntry: currentEntry,
+      extraDataPath: OUT_PATH,
+      extraDataFilename: "roadmap.json",
+      dataUrlFrom: "../data/roadmap.json",
+      dataUrlTo: "./roadmap.json",
+    });
+    if (archived) {
+      console.log(`Archived roadmap v${currentEntry.version} -> roadmap/archive/v${currentEntry.version}/`);
+    }
+  }
+
+  const nextVersion = (versionsData.latest || 0) + 1;
   const openPRs = fetchPRs("open", 100);
   const mergedPRs = fetchPRs("merged", 100);
   const prMap = new Map();
@@ -288,7 +340,8 @@ function main() {
   const explainerSkipApproved = /Jack approved it on 2026-12-11 at 05:43 CST/i.test(proposalText);
 
   const roadmap = {
-    generatedAtCST: formatCST(now),
+    version: nextVersion,
+    generatedAtCST: nowCST,
     repo: REPO,
     repoUrl: `https://github.com/${REPO}`,
     mainHead: {
@@ -582,45 +635,48 @@ function main() {
     ],
     waitingOnJack: [
       {
-        topic: "B1 Daily Hearts Refill",
-        question: "What should happen to daily hearts refill when a learner's local time zone changes?",
-        scope: "Goal 4 (Section B)",
+        topic: "All 6 Previous Items Resolved (06:37 CST)",
+        question: "Paid CI: NO (local-only) · #386: closed · im67-prereqs3/4: removed cleanly · 9 low card tags: decided by neon3 (4 keep, 5 revise) · B1 hearts refill: local day + 12h UTC guard assigned to Claude · Claude /restart: approved and queued once idle.",
+        scope: "Cleared 2026-12-11",
       },
       {
-        topic: "Low-Confidence Card Tags",
-        question: "Approve or revise prerequisite tags on cards 49, 59, 70, 75, 101, 102, 150, 151, and 192?",
-        scope: "Card Prerequisites",
-      },
-      {
-        topic: "Worktree Cleanup",
-        question: "Approve deleting completed worktrees im67-prereqs3 and im67-prereqs4?",
-        scope: "Local Repo Hygiene",
-      },
-      {
-        topic: "Held PR #386",
-        question: "Approve closing superseded draft PR #386?",
-        scope: "Goal 3 Triage",
-      },
-      {
-        topic: "Claude Code Update",
-        question: "Approve restarting Claude Code to apply its installed update?",
-        scope: "Agent Lifecycle",
-      },
-      {
-        topic: "Paid GitHub Actions Minutes",
-        question: "Approve paid GitHub Actions minutes or keep all verification local-only?",
-        scope: "CI / Budget",
+        topic: "Next Scheduled Handoff (Mon Dec 14)",
+        question: "Weekly audit rerun prompt for Claude due Monday Dec 14 after 6:00 AM CST (mini tmux provides prompt).",
+        scope: "Scheduled",
       },
     ],
     sectionGDetail: inv.sectionG,
   };
 
   const jsonString = JSON.stringify(roadmap, null, 2) + "\n";
-  assertPublicSafe(jsonString);
+  assertPublicSafe(jsonString, "data/roadmap.json");
   fs.mkdirSync(path.dirname(OUT_PATH), { recursive: true });
   fs.writeFileSync(OUT_PATH, jsonString, "utf8");
+
+  if (fs.existsSync(ROADMAP_INDEX_PATH)) {
+    const html = fs.readFileSync(ROADMAP_INDEX_PATH, "utf8");
+    const stamped = stampRoadmapHtml(html, nextVersion, nowCST);
+    assertPublicSafe(stamped, "roadmap/index.html");
+    fs.writeFileSync(ROADMAP_INDEX_PATH, stamped, "utf8");
+  }
+
+  versionsData.latest = nextVersion;
+  versionsData.versions.push({
+    version: nextVersion,
+    updatedAtCST: nowCST,
+    note,
+  });
+  writeVersions(VERSIONS_PATH, versionsData);
+
+  writeArchiveIndex({
+    sectionDir: ROADMAP_DIR,
+    sectionTitle: "Engineering Roadmap",
+    sectionSubtitle: "Every published version of the engineering roadmap with self-contained data snapshots for historical walkback.",
+    versionsData,
+  });
+
   console.log(
-    `Generated data/roadmap.json (${roadmap.generatedAtCST}): ${roadmap.summary.openPRs} open PRs, ${roadmap.summary.sectionGTotal} Section G invariants (${roadmap.summary.sectionGCountered} countered, ${roadmap.summary.sectionGProven} proven, ${roadmap.summary.sectionGUnstarted} unstarted).`
+    `Generated roadmap v${nextVersion} (${roadmap.generatedAtCST}): ${roadmap.summary.openPRs} open PRs, ${roadmap.summary.sectionGTotal} Section G invariants (${roadmap.summary.sectionGCountered} countered, ${roadmap.summary.sectionGProven} proven, ${roadmap.summary.sectionGUnstarted} unstarted).`
   );
 }
 

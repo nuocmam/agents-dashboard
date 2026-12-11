@@ -1,5 +1,6 @@
 {
-  "generatedAtCST": "2026-12-11 06:30 CST",
+  "version": 2,
+  "generatedAtCST": "2026-12-11 06:47 CST",
   "repo": "nuocmam/interesting-math-67",
   "repoUrl": "https://github.com/nuocmam/interesting-math-67",
   "mainHead": {
@@ -7,17 +8,17 @@
     "atCST": "2026-12-11 06:00 CST"
   },
   "summary": {
-    "openPRs": 50,
+    "openPRs": 52,
     "draftPRs": 33,
-    "readyOpenPRs": 17,
+    "readyOpenPRs": 19,
     "mergedPRsSampled": 100,
     "testFilesOnMain": 270,
     "propertyTestFilesOnMain": 12,
     "siteFilesOnMain": 6006,
     "sectionGTotal": 35,
     "sectionGProven": 14,
-    "sectionGCountered": 16,
-    "sectionGUnstarted": 5
+    "sectionGCountered": 17,
+    "sectionGUnstarted": 4
   },
   "standingGoals": [
     {
@@ -284,7 +285,7 @@
         },
         {
           "label": "Section G counterexamples found & fixed",
-          "value": "16 bugs reproduced & fixed in draft PRs",
+          "value": "17 bugs reproduced & fixed in draft PRs",
           "source": "invariants-candidates.md Section G"
         },
         {
@@ -294,7 +295,7 @@
         },
         {
           "label": "Section G unstarted backlog",
-          "value": "5 claimed unstarted (G31–G35)",
+          "value": "4 claimed unstarted (G32–G35)",
           "source": "invariants-candidates.md & claims.md"
         }
       ],
@@ -302,7 +303,7 @@
         "Sections A–F closed on main: A1 (#385), A2/A3 (#357), A4 (#353), C4/E1/E3 (#359), F2 (#373), F3 (#372), contracts (#395), summary (#383)"
       ],
       "inProgress": [
-        "30 Section G draft PRs open and queued for full gates (#409–#454: 16 counterexample fixes + 14 proofs)",
+        "31 Section G draft PRs open and queued for full gates (#409–#454: 17 counterexample fixes + 14 proofs)",
         "Active work on G31–G32 in im67-neon"
       ],
       "next": [
@@ -797,7 +798,7 @@
     "queueOrder": [
       "Claude PRs in order (#406, #407, #412, #413, #420–#448, #453)",
       "Codex #405 retry (two prior 90s explainers timeouts under load/low disk)",
-      "Neon Goal 4 drafts (30 open: #409–#454)",
+      "Neon Goal 4 drafts (31 open: #409–#454)",
       "New PRs (#450, staged Goal 2 cuts)"
     ]
   },
@@ -882,34 +883,14 @@
   ],
   "waitingOnJack": [
     {
-      "topic": "B1 Daily Hearts Refill",
-      "question": "What should happen to daily hearts refill when a learner's local time zone changes?",
-      "scope": "Goal 4 (Section B)"
+      "topic": "All 6 Previous Items Resolved (06:37 CST)",
+      "question": "Paid CI: NO (local-only) · #386: closed · im67-prereqs3/4: removed cleanly · 9 low card tags: decided by neon3 (4 keep, 5 revise) · B1 hearts refill: local day + 12h UTC guard assigned to Claude · Claude /restart: approved and queued once idle.",
+      "scope": "Cleared 2026-12-11"
     },
     {
-      "topic": "Low-Confidence Card Tags",
-      "question": "Approve or revise prerequisite tags on cards 49, 59, 70, 75, 101, 102, 150, 151, and 192?",
-      "scope": "Card Prerequisites"
-    },
-    {
-      "topic": "Worktree Cleanup",
-      "question": "Approve deleting completed worktrees im67-prereqs3 and im67-prereqs4?",
-      "scope": "Local Repo Hygiene"
-    },
-    {
-      "topic": "Held PR #386",
-      "question": "Approve closing superseded draft PR #386?",
-      "scope": "Goal 3 Triage"
-    },
-    {
-      "topic": "Claude Code Update",
-      "question": "Approve restarting Claude Code to apply its installed update?",
-      "scope": "Agent Lifecycle"
-    },
-    {
-      "topic": "Paid GitHub Actions Minutes",
-      "question": "Approve paid GitHub Actions minutes or keep all verification local-only?",
-      "scope": "CI / Budget"
+      "topic": "Next Scheduled Handoff (Mon Dec 14)",
+      "question": "Weekly audit rerun prompt for Claude due Monday Dec 14 after 6:00 AM CST (mini tmux provides prompt).",
+      "scope": "Scheduled"
     }
   ],
   "sectionGDetail": [
@@ -1155,10 +1136,10 @@
     },
     {
       "id": "G31",
-      "pr": null,
-      "status": "unstarted",
+      "pr": 456,
+      "status": "countered",
       "title": "Card swipe and keyboard navigation guards (src/client/play.js)",
-      "settle": "Seeded property in `test/swipe.test.mjs`.",
+      "settle": "Counterexamples reproduced, fixed in draft PR #456 (awaiting gates). `touchstart`/`touchend` threw on empty touch lists and armed swipe on multi-finger pinches, and `keydown` threw on `e.target === null`. `initSwipe` now requires single touch, checks `changedTouches.length`, and guards `e.target`; regression tests + 200-run seeded property pass (`test/swipe.test.mjs`).",
       "risk": "Medium."
     },
     {
