@@ -1,0 +1,11 @@
+{
+  "latest": 1,
+  "versions": [
+    {
+      "version": 1,
+      "updatedAtCST": "2026-12-11 07:06 CST",
+      "note": "Initial friction audit of past decisions, features, repo size (663 MB), and measured gate stages; Top 10 ranked by payoff vs risk."
+    }
+  ],
+  "section": "holding-back"
+}

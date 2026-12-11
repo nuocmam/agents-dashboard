@@ -88,6 +88,7 @@ function stampVersionMeta(html, version, updatedAtCST) {
           <div class="header-actions">
             <a class="nav-pill" href="../">← Back to Live Dashboard</a>
             <a class="nav-pill" href="../roadmap/">Engineering Roadmap →</a>
+            <a class="nav-pill" href="../holding-back/">Holding Us Back</a>
             <a class="nav-pill" href="./archive/">Previous versions</a>
           </div>
           <div class="meta-strip">

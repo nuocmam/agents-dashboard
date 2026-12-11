@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What Is Holding Us Back (v1) — interesting-math-67</title>
+    <meta
+      name="description"
+      content="Read-only audit of past decisions, features, repo bloat, and gate bottlenecks holding back the four standing goals on nuocmam/interesting-math-67."
+    />
+    <style>
+      :root {
+        --bg: #0b0f17;
+        --surface: #121826;
+        --surface-subtle: #182032;
+        --surface-deep: #0d1320;
+        --border: #243047;
+        --border-strong: #334361;
+        --text: #f1f5f9;
+        --text-muted: #94a3b8;
+        --text-dim: #64748b;
+        --link: #60a5fa;
+        --link-hover: #93c5fd;
+
+        --danger: #f87171;
+        --danger-bg: rgba(239, 68, 68, 0.16);
+        --danger-border: rgba(248, 113, 113, 0.4);
+
+        --amber: #fbbf24;
+        --amber-bg: rgba(245, 158, 11, 0.15);
+        --amber-border: rgba(251, 191, 36, 0.4);
+
+        --neon: #34d399;
+        --neon-bg: rgba(16, 185, 129, 0.15);
+        --neon-border: rgba(52, 211, 153, 0.38);
+
+        --teal: #2dd4bf;
+        --teal-bg: rgba(45, 212, 191, 0.14);
+        --teal-border: rgba(45, 212, 191, 0.38);
+
+        --claude: #a5b4fc;
+        --claude-bg: rgba(99, 102, 241, 0.16);
+        --claude-border: rgba(165, 180, 252, 0.38);
+
+        --radius: 14px;
+        --radius-sm: 9px;
+        --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+        --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+
+      *, *::before, *::after { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        background:
+          radial-gradient(circle at 14% -8%, rgba(248, 113, 113, 0.09), transparent 38%),
+          radial-gradient(circle at 86% 0%, rgba(251, 191, 36, 0.08), transparent 40%),
+          var(--bg);
+        color: var(--text);
+        font-family: var(--font-sans);
+        line-height: 1.55;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      a { color: var(--link); text-decoration: none; }
+      a:hover, a:focus-visible { color: var(--link-hover); text-decoration: underline; }
+      code {
+        font-family: var(--font-mono);
+        font-size: 0.85em;
+        background: var(--surface-subtle);
+        border: 1px solid var(--border);
+        border-radius: 5px;
+        padding: 0.1em 0.35em;
+        color: #e2e8f0;
+      }
+
+      .page-shell {
+        max-width: 1220px;
+        margin: 0 auto;
+        padding: 1.5rem 1.25rem 3.5rem;
+      }
+
+      /* Header */
+      .site-header {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 1.25rem;
+        margin-bottom: 1.5rem;
+        padding-bottom: 1.25rem;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.45rem;
+        font-size: 0.78rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.07em;
+        color: var(--text-muted);
+        margin-bottom: 0.35rem;
+      }
+
+      .dot-live {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--danger);
+        box-shadow: 0 0 0 3px rgba(248, 113, 113, 0.22);
+      }
+
+      .site-header h1 {
+        margin: 0;
+        font-size: clamp(1.5rem, 2.8vw, 2.15rem);
+        letter-spacing: -0.025em;
+        line-height: 1.18;
+      }
+
+      .ver-pill {
+        display: inline-block;
+        vertical-align: middle;
+        margin-left: 0.4rem;
+        font-family: var(--font-mono);
+        font-size: 0.78rem;
+        font-weight: 700;
+        padding: 0.18rem 0.55rem;
+        border-radius: 999px;
+        color: var(--danger);
+        background: var(--danger-bg);
+        border: 1px solid var(--danger-border);
+      }
+
+      .subtitle {
+        margin: 0.45rem 0 0;
+        color: var(--text-muted);
+        font-size: 0.95rem;
+        max-width: 68ch;
+      }
+
+      .header-right {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 0.6rem;
+      }
+
+      .nav-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+      }
+
+      .nav-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        background: var(--surface);
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-sm);
+        padding: 0.5rem 0.85rem;
+        color: var(--text);
+        font-size: 0.84rem;
+        font-weight: 600;
+      }
+
+      .nav-pill:hover {
+        background: var(--surface-subtle);
+        border-color: var(--link);
+        color: var(--link-hover);
+        text-decoration: none;
+      }
+
+      .meta-strip {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        font-size: 0.78rem;
+        color: var(--text-muted);
+      }
+
+      .meta-chip {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        padding: 0.24rem 0.55rem;
+        font-variant-numeric: tabular-nums;
+      }
+
+      /* KPI Strip */
+      .kpi-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+        gap: 0.85rem;
+        margin-bottom: 1.35rem;
+      }
+
+      .kpi-card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-sm);
+        padding: 0.95rem 1.05rem;
+      }
+
+      .kpi-label {
+        font-size: 0.74rem;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--text-muted);
+        font-weight: 600;
+      }
+
+      .kpi-value {
+        margin: 0.25rem 0 0.15rem;
+        font-size: 1.55rem;
+        font-weight: 700;
+        font-variant-numeric: tabular-nums;
+      }
+
+      .kpi-sub { font-size: 0.8rem; color: var(--text-muted); }
+
+      /* Panels */
+      .panel {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 1.25rem;
+        margin-bottom: 1.35rem;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.24);
+      }
+
+      .panel-head {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 0.75rem;
+        margin-bottom: 1rem;
+      }
+
+      .panel-head h2 { margin: 0; font-size: 1.15rem; letter-spacing: -0.015em; }
+      .panel-sub { margin: 0.25rem 0 0; color: var(--text-muted); font-size: 0.9rem; }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        font-size: 0.74rem;
+        font-weight: 700;
+        padding: 0.2rem 0.58rem;
+        border-radius: 999px;
+        border: 1px solid var(--border-strong);
+        background: var(--surface-subtle);
+        color: var(--text-muted);
+        white-space: nowrap;
+      }
+
+      .badge-delete { color: var(--danger); background: var(--danger-bg); border-color: var(--danger-border); }
+      .badge-simplify { color: var(--amber); background: var(--amber-bg); border-color: var(--amber-border); }
+      .badge-keep { color: var(--neon); background: var(--neon-bg); border-color: var(--neon-border); }
+      .badge-jack { color: #fde68a; background: rgba(239, 68, 68, 0.22); border-color: var(--danger-border); }
+      .badge-goal { color: var(--claude); background: var(--claude-bg); border-color: var(--claude-border); }
+
+      /* Charts Grid */
+      .charts-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+        gap: 1rem;
+      }
+
+      .chart-box {
+        background: var(--surface-deep);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 0.9rem;
+        overflow-x: auto;
+      }
+
+      .chart-box svg { display: block; width: 100%; height: auto; min-width: 320px; }
+
+      /* Filters */
+      .filter-bar {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-bottom: 1rem;
+      }
+
+      .filter-btn {
+        background: var(--surface-subtle);
+        border: 1px solid var(--border-strong);
+        color: var(--text-muted);
+        border-radius: 999px;
+        padding: 0.36rem 0.82rem;
+        font-size: 0.82rem;
+        font-weight: 600;
+        cursor: pointer;
+      }
+
+      .filter-btn.is-active {
+        background: var(--teal-bg);
+        border-color: var(--teal-border);
+        color: var(--teal);
+      }
+
+      /* Audit Cards */
+      .audit-list {
+        display: flex;
+        flex-direction: column;
+        gap: 0.9rem;
+      }
+
+      .audit-card {
+        background: var(--surface-subtle);
+        border: 1px solid var(--border);
+        border-left-width: 4px;
+        border-radius: var(--radius-sm);
+        padding: 1rem 1.1rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.65rem;
+      }
+
+      .audit-card.v-delete { border-left-color: var(--danger); }
+      .audit-card.v-simplify { border-left-color: var(--amber); }
+      .audit-card.v-keep { border-left-color: var(--neon); }
+
+      .audit-head {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 0.5rem;
+      }
+
+      .audit-title-wrap {
+        display: flex;
+        align-items: baseline;
+        gap: 0.55rem;
+      }
+
+      .rank-num {
+        font-family: var(--font-mono);
+        font-size: 0.88rem;
+        font-weight: 800;
+        color: var(--teal);
+        min-width: 2rem;
+      }
+
+      .audit-card h3 { margin: 0; font-size: 1.02rem; line-height: 1.3; }
+      .tag-row { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+
+      .audit-meta {
+        font-size: 0.82rem;
+        color: var(--text-muted);
+      }
+
+      .audit-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 0.65rem;
+      }
+
+      .detail-box {
+        background: rgba(11, 15, 23, 0.55);
+        border: 1px solid var(--border);
+        border-radius: 7px;
+        padding: 0.6rem 0.75rem;
+        font-size: 0.82rem;
+      }
+
+      .detail-box strong {
+        display: block;
+        font-size: 0.72rem;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: var(--text-muted);
+        margin-bottom: 0.25rem;
+      }
+
+      .detail-box p { margin: 0; color: #e2e8f0; }
+      .detail-src { display: block; margin-top: 0.25rem; font-size: 0.74rem; color: var(--text-dim); }
+
+      .jack-callout {
+        background: var(--danger-bg);
+        border: 1px solid var(--danger-border);
+        border-radius: 7px;
+        padding: 0.55rem 0.75rem;
+        font-size: 0.83rem;
+        color: #fecaca;
+      }
+
+      .site-footer {
+        margin-top: 2rem;
+        padding-top: 1.15rem;
+        border-top: 1px solid var(--border);
+        color: var(--text-muted);
+        font-size: 0.83rem;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 0.75rem;
+      }
+
+      @media (max-width: 780px) {
+        .page-shell { padding: 1.1rem 0.85rem 2.5rem; }
+        .panel { padding: 1rem 0.85rem; }
+        .header-right { align-items: flex-start; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="header-main">
+          <div class="eyebrow">
+            <span class="dot-live" aria-hidden="true"></span>
+            Autonomous Agent Operations · Friction Audit
+          </div>
+          <h1>What Is Holding Us Back <span class="ver-pill">v1</span></h1>
+          <p class="subtitle">
+            Read-only audit of past decisions, features, repo weight, and gate stages that slow down
+            Jack's four standing goals on
+            <a href="https://github.com/nuocmam/interesting-math-67" target="_blank" rel="noopener noreferrer">
+              nuocmam/interesting-math-67
+            </a>. Recommendations only — nothing in the deck repo was deleted here.
+          </p>
+        </div>
+        <div class="header-right">
+          <div class="nav-row">
+            <a class="nav-pill" href="../">← Live Dashboard</a>
+            <a class="nav-pill" href="../orchestration/">Orchestration</a>
+            <a class="nav-pill" href="../roadmap/">Roadmap</a>
+            <a class="nav-pill" href="./archive/">Previous versions</a>
+          </div>
+          <div class="meta-strip">
+            <span class="meta-chip">Version: <strong id="page-version">v1</strong></span>
+            <span class="meta-chip">Updated: <strong id="generated-at">2026-12-11 07:06 CST</strong></span>
+          </div>
+        </div>
+      </header>
+
+      <main id="audit-root" aria-live="polite">
+        <section class="kpi-grid" id="kpi-grid" aria-label="Audit summary"></section>
+
+        <section class="panel" aria-labelledby="evidence-heading">
+          <div class="panel-head">
+            <div>
+              <h2 id="evidence-heading">Measured Weight &amp; Gate Time Breakdown</h2>
+              <p class="panel-sub">
+                Direct measurements from <code>git ls-tree origin/main</code> and <code>output/gates/*/summary.json</code>.
+              </p>
+            </div>
+            <span class="badge">Zero Invented Numbers</span>
+          </div>
+          <div class="charts-grid">
+            <div class="chart-box" id="repo-chart"></div>
+            <div class="chart-box" id="gate-chart"></div>
+          </div>
+        </section>
+
+        <section class="panel" aria-labelledby="ranked-heading">
+          <div class="panel-head">
+            <div>
+              <h2 id="ranked-heading">Ranked Audit — Top 10 to Delete / Simplify First</h2>
+              <p class="panel-sub">
+                Ranked by payoff vs. risk. User-visible or product removals are flagged <strong>FOR JACK</strong>; internal cuts go through normal worker PRs.
+              </p>
+            </div>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter audit items">
+            <button type="button" class="filter-btn is-active" data-filter="all">All Items</button>
+            <button type="button" class="filter-btn" data-filter="top10">Top 10 Actionable</button>
+            <button type="button" class="filter-btn" data-filter="jack">Needs Jack</button>
+            <button type="button" class="filter-btn" data-filter="keep">Keep with Reason</button>
+          </div>
+          <div class="audit-list" id="audit-list"></div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>
+          Generated read-only via <code>scripts/generate-holding-back.mjs</code> · Public-safety scan clean.
+        </span>
+        <span>
+          <a href="../">Live Dashboard</a> · <a href="../orchestration/">Orchestration</a> · <a href="../roadmap/">Roadmap</a>
+        </span>
+      </footer>
+    </div>
+
+    <script type="module">
+      const esc = (s) =>
+        String(s ?? "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+
+      let auditData = null;
+
+      function renderKPIs(d) {
+        const s = d.summary;
+        const kpis = [
+          { label: "Top Actionable Items", value: String(s.deleteOrSimplify), sub: "Ranked delete or simplify first" },
+          { label: "Flagged for Jack", value: String(s.needsJackCount), sub: "User-visible or deploy workflow decisions" },
+          { label: "Measured Repo Size", value: `${s.repoTotalMB} MB`, sub: `${s.repoTotalFiles.toLocaleString()} tracked files on origin/main` },
+          { label: "Keep with Reason", value: String(s.keepWithReason), sub: "Audited & confirmed net-positive" },
+        ];
+        document.getElementById("kpi-grid").innerHTML = kpis
+          .map(
+            (k) => `
+          <article class="kpi-card">
+            <div class="kpi-label">${esc(k.label)}</div>
+            <div class="kpi-value">${esc(k.value)}</div>
+            <div class="kpi-sub">${esc(k.sub)}</div>
+          </article>`
+          )
+          .join("");
+      }
+
+      function renderCharts(d) {
+        const topBuckets = d.repoBuckets.slice(0, 7);
+        const maxMB = Math.max(10, ...topBuckets.map((b) => b.mb));
+        const rBars = topBuckets
+          .map((b, i) => {
+            const y = 38 + i * 28;
+            const w = Math.max(4, Math.round((b.mb / maxMB) * 240));
+            const color = i === 0 ? "#f87171" : i === 1 ? "#fbbf24" : "#60a5fa";
+            return `
+              <text x="6" y="${y + 13}" fill="#cbd5e1" font-size="11">${esc(b.name.slice(0, 28))}</text>
+              <rect x="200" y="${y}" width="${w}" height="17" rx="4" fill="${color}" fill-opacity="0.85" />
+              <text x="${208 + w}" y="${y + 13}" fill="#f1f5f9" font-size="11" font-weight="600">${b.mb} MB (${b.files})</text>
+            `;
+          })
+          .join("");
+        document.getElementById("repo-chart").innerHTML = `
+          <svg viewBox="0 0 540 ${46 + topBuckets.length * 28}" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Helvetica, Arial, sans-serif">
+            <text x="6" y="20" fill="#f1f5f9" font-size="13" font-weight="700">Repo Size by Category (origin/main)</text>
+            ${rBars}
+          </svg>`;
+
+        const stages = [...d.gateStages].sort((a, b) => b.seconds - a.seconds);
+        const maxMin = Math.max(30, ...stages.map((s) => s.minutes));
+        const gBars = stages
+          .map((s, i) => {
+            const y = 38 + i * 28;
+            const w = Math.max(4, Math.round((s.minutes / maxMin) * 240));
+            const color = s.minutes >= 15 ? "#f87171" : s.minutes >= 5 ? "#fbbf24" : "#34d399";
+            return `
+              <text x="6" y="${y + 13}" fill="#cbd5e1" font-size="11">${esc(s.name)}</text>
+              <rect x="135" y="${y}" width="${w}" height="17" rx="4" fill="${color}" fill-opacity="0.85" />
+              <text x="${143 + w}" y="${y + 13}" fill="#f1f5f9" font-size="11" font-weight="600">${s.minutes}m (${s.seconds}s)${s.passed ? "" : " FAIL"}</text>
+            `;
+          })
+          .join("");
+        document.getElementById("gate-chart").innerHTML = `
+          <svg viewBox="0 0 540 ${46 + Math.max(stages.length, 1) * 28}" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Helvetica, Arial, sans-serif">
+            <text x="6" y="20" fill="#f1f5f9" font-size="13" font-weight="700">Measured Gate Stages (Latest summary.json)</text>
+            ${gBars || '<text x="6" y="50" fill="#94a3b8" font-size="11.5">No gate summary.json found.</text>'}
+          </svg>`;
+      }
+
+      function renderItems(filter = "all") {
+        const items = auditData.items.filter((i) => {
+          if (filter === "top10") return i.rank <= 10;
+          if (filter === "jack") return i.needsJack;
+          if (filter === "keep") return i.verdict === "keep";
+          return true;
+        });
+
+        document.getElementById("audit-list").innerHTML = items
+          .map((i) => {
+            const vLabel = i.verdict === "delete" ? "DELETE" : i.verdict === "simplify" ? "SIMPLIFY" : "KEEP WITH REASON";
+            const vBadge = `<span class="badge badge-${i.verdict}">${vLabel}</span>`;
+            const jackBadge = i.needsJack ? `<span class="badge badge-jack">FOR JACK</span>` : "";
+            const goalBadges = i.hurts.map((g) => `<span class="badge badge-goal">${esc(g)}</span>`).join("");
+            return `
+            <article class="audit-card v-${i.verdict}">
+              <div class="audit-head">
+                <div class="audit-title-wrap">
+                  <span class="rank-num">#${i.rank}</span>
+                  <h3>${esc(i.title)}</h3>
+                </div>
+                <div class="tag-row">${vBadge}${jackBadge}<span class="badge">Owner: ${esc(i.owner)}</span></div>
+              </div>
+              <div class="audit-meta">
+                <strong>Introduced:</strong> ${esc(i.introduced)} · <strong>PR/Ref:</strong> <code>${esc(i.pr)}</code>
+              </div>
+              <div class="tag-row">${goalBadges}</div>
+              <div class="audit-grid">
+                <div class="detail-box">
+                  <strong>How It Hurts</strong>
+                  <p>${esc(i.how)}</p>
+                </div>
+                <div class="detail-box">
+                  <strong>Measured Evidence</strong>
+                  <p>${esc(i.evidence)}</p>
+                  <span class="detail-src">Source: ${esc(i.source)}</span>
+                </div>
+                <div class="detail-box">
+                  <strong>Blast Radius &amp; Safe Removal Proof</strong>
+                  <p>${esc(i.blastRadius)} ${esc(i.proof)}</p>
+                </div>
+              </div>
+              ${i.jackNote ? `<div class="jack-callout"><strong>Jack note:</strong> ${esc(i.jackNote)}</div>` : ""}
+            </article>`;
+          })
+          .join("");
+      }
+
+      document.querySelectorAll(".filter-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("is-active"));
+          btn.classList.add("is-active");
+          renderItems(btn.dataset.filter);
+        });
+      });
+
+      async function boot() {
+        try {
+          const res = await fetch("../data/holding-back.json", { cache: "no-store" });
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          auditData = await res.json();
+          document.getElementById("page-version").textContent = `v${auditData.version}`;
+          document.getElementById("generated-at").textContent = auditData.generatedAtCST;
+          renderKPIs(auditData);
+          renderCharts(auditData);
+          renderItems("all");
+        } catch (err) {
+          document.getElementById("audit-root").innerHTML = `<section class="panel"><p>Could not load audit data (${esc(err.message)}).</p></section>`;
+        }
+      }
+
+      boot();
+    </script>
+  </body>
+</html>
