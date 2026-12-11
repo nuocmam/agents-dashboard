@@ -1,8 +1,8 @@
 {
   "repo": "nuocmam/interesting-math-67",
   "repoUrl": "https://github.com/nuocmam/interesting-math-67",
-  "lastUpdatedISO": "2026-12-11T20:01:51.823Z",
-  "lastUpdatedCST": "2026-12-11 14:01 CST",
+  "lastUpdatedISO": "2026-12-11T20:11:28.053Z",
+  "lastUpdatedCST": "2026-12-11 14:11 CST",
   "mainHead": {
     "sha": "111f81dcfc",
     "timeCST": "2026-12-11 12:45 CST",
@@ -1314,7 +1314,7 @@
       "status": "Standing By",
       "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "Completed Goal 4 invariants G1–G41 (32 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G42, G43, G44. Standing by for next invariant or gate slot.",
+      "currentTask": "Completed Goal 4 invariants G1–G44 (32 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G45, G46, G47. Standing by for next invariant or gate slot.",
       "claimedItems": [
         {
           "id": "Goal 4 G1",
@@ -1606,20 +1606,41 @@
         {
           "id": "Goal 4 G42",
           "summary": "Card stats, HP, and rarity monotonicity (`src/cards.mjs`)",
-          "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "prNumber": 453,
+          "status": "Counterexample Fixed (Draft PR)",
           "risk": "Medium"
         },
         {
           "id": "Goal 4 G43",
           "summary": "Motif PRNG determinism and range invariants (`src/motifs.mjs`)",
-          "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "prNumber": 453,
+          "status": "Counterexample Fixed (Draft PR)",
           "risk": "Medium"
         },
         {
           "id": "Goal 4 G44",
           "summary": "Source text stripping and fraction/tally markup invariants (`src/sources.mjs`)",
+          "prNumber": 453,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G45",
+          "summary": "Redirect-page target and refresh-tag invariants (`src/render/moved.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G46",
+          "summary": "Guide-page type, rarity, and rubric completeness (`src/render/guide.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G47",
+          "summary": "Print-packet pagination and pair symmetry (`src/render/print.mjs`)",
           "prNumber": null,
           "status": "Unstarted (Backlog)",
           "risk": "Medium"
@@ -2870,20 +2891,41 @@
     {
       "id": "G42",
       "title": "Card stats, HP, and rarity monotonicity (`src/cards.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Counterexample Fixed (Draft PR)",
       "risk": "Medium",
-      "prNumber": null
+      "prNumber": 453
     },
     {
       "id": "G43",
       "title": "Motif PRNG determinism and range invariants (`src/motifs.mjs`)",
+      "status": "Counterexample Fixed (Draft PR)",
+      "risk": "Medium",
+      "prNumber": 453
+    },
+    {
+      "id": "G44",
+      "title": "Source text stripping and fraction/tally markup invariants (`src/sources.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": 453
+    },
+    {
+      "id": "G45",
+      "title": "Redirect-page target and refresh-tag invariants (`src/render/moved.mjs`)",
       "status": "Unstarted (Backlog)",
       "risk": "Medium",
       "prNumber": null
     },
     {
-      "id": "G44",
-      "title": "Source text stripping and fraction/tally markup invariants (`src/sources.mjs`)",
+      "id": "G46",
+      "title": "Guide-page type, rarity, and rubric completeness (`src/render/guide.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G47",
+      "title": "Print-packet pagination and pair symmetry (`src/render/print.mjs`)",
       "status": "Unstarted (Backlog)",
       "risk": "Medium",
       "prNumber": null
