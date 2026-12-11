@@ -1,6 +1,8 @@
 const state = {
   data: null,
   filter: "all",
+  prevAgent: "all",
+  prevQuery: "",
 };
 
 function el(tag, className, text) {
@@ -345,6 +347,81 @@ function renderOtherPRs(data) {
   }
 }
 
+function renderPreviousPRs(data) {
+  const section = document.getElementById("previous-prs-section");
+  const list = document.getElementById("previous-prs-list");
+  const countBadge = document.getElementById("previous-prs-count");
+  const isPrevTab = state.filter === "previous-prs";
+  section.hidden = !isPrevTab;
+  if (!isPrevTab) return;
+
+  list.replaceChildren();
+  const all = data.previousPRs || [];
+  const q = state.prevQuery.trim().toLowerCase();
+
+  const filtered = all.filter((pr) => {
+    if (state.prevAgent !== "all" && pr.agent !== state.prevAgent) return false;
+    if (!q) return true;
+    const haystack = [
+      `#${pr.number}`,
+      pr.title,
+      pr.headRefName,
+      pr.explanation || "",
+      ...(pr.highlights || []),
+    ]
+      .join(" ")
+      .toLowerCase();
+    return haystack.includes(q);
+  });
+
+  countBadge.textContent = `${filtered.length} of ${all.length} PRs`;
+
+  if (filtered.length === 0) {
+    list.append(el("p", "empty-note", "No merged pull requests match the current filter."));
+    return;
+  }
+
+  for (const pr of filtered) {
+    const card = el("article", "prev-pr-card");
+
+    const head = el("div", "prev-pr-head");
+    const titleRow = el("div", "prev-pr-title-row");
+    titleRow.append(
+      agentBadge(pr.agent),
+      link(pr.url, `#${pr.number} ${pr.title}`, "prev-pr-title")
+    );
+    const meta = el("div", "prev-pr-meta");
+    meta.append(
+      el("span", "branch-code", pr.headRefName),
+      el("span", "time-cell", `Merged ${pr.mergedAtCST}`)
+    );
+    head.append(titleRow, meta);
+    card.append(head);
+
+    if (Array.isArray(pr.highlights) && pr.highlights.length > 1) {
+      const ul = el("ul", "prev-pr-bullets");
+      for (const bullet of pr.highlights) {
+        ul.append(el("li", "", bullet));
+      }
+      card.append(ul);
+    } else {
+      card.append(el("p", "prev-pr-explanation", pr.explanation || pr.title));
+    }
+
+    list.append(card);
+  }
+}
+
+function renderActiveView(data) {
+  const agentsContainer = document.getElementById("agents-container");
+  const isPrevTab = state.filter === "previous-prs";
+  agentsContainer.hidden = isPrevTab;
+  if (!isPrevTab) {
+    renderAgents(data);
+  }
+  renderPreviousPRs(data);
+}
+
 function wireTabs() {
   const buttons = [...document.querySelectorAll(".tab-btn")];
   const setFilter = (filter) => {
@@ -354,7 +431,7 @@ function wireTabs() {
       btn.classList.toggle("is-active", active);
       btn.setAttribute("aria-selected", String(active));
     }
-    if (state.data) renderAgents(state.data);
+    if (state.data) renderActiveView(state.data);
   };
 
   for (const btn of buttons) {
@@ -372,6 +449,25 @@ function wireTabs() {
       }
     });
   }
+
+  const chips = [...document.querySelectorAll(".chip-btn")];
+  for (const chip of chips) {
+    chip.addEventListener("click", () => {
+      state.prevAgent = chip.dataset.prevAgent;
+      for (const c of chips) {
+        c.classList.toggle("is-active", c === chip);
+      }
+      if (state.data) renderPreviousPRs(state.data);
+    });
+  }
+
+  const searchInput = document.getElementById("previous-prs-search");
+  if (searchInput) {
+    searchInput.addEventListener("input", (e) => {
+      state.prevQuery = e.target.value;
+      if (state.data) renderPreviousPRs(state.data);
+    });
+  }
 }
 
 async function init() {
@@ -384,7 +480,7 @@ async function init() {
     renderHeader(data);
     renderKPIs(data);
     renderGateSection(data);
-    renderAgents(data);
+    renderActiveView(data);
     renderOtherPRs(data);
   } catch (err) {
     const root = document.getElementById("dashboard-root");

@@ -423,6 +423,69 @@ function getClaimedItems(agent, openPRs, invariantsG) {
   return [];
 }
 
+function summarizePRBody(body, title) {
+  if (!body || !body.trim()) {
+    return {
+      explanation: title || "Merged pull request.",
+      highlights: [],
+    };
+  }
+
+  // Normalize literal "\n" sequences (e.g., PR #399) and CRLF
+  const normalized = body.replace(/\r\n/g, "\n").replace(/\\n/g, "\n");
+
+  // Drop fenced code blocks and stop at verification/test/footer sections
+  const withoutCode = normalized.replace(/```[\s\S]*?```/g, "");
+  const stopPatterns = [
+    /^##\s*(verification|tests?|test plan|gates?|checks?)\b/im,
+    /^verification:/im,
+    /🤖\s*generated with/i,
+  ];
+  let section = withoutCode;
+  for (const re of stopPatterns) {
+    const idx = section.search(re);
+    if (idx !== -1) section = section.slice(0, idx);
+  }
+
+  // Clean lines and extract meaningful bullets/sentences
+  const rawLines = section
+    .split("\n")
+    .map((l) => l.trim())
+    .filter((l) => l && !/^#{1,6}\s*/.test(l));
+
+  const cleanText = (str) =>
+    str
+      .replace(/https?:\/\/\S+/g, "")
+      .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+      .replace(/`([^`]+)`/g, "$1")
+      .replace(/\*\*([^*]+)\*\*/g, "$1")
+      .replace(/__([^_]+)__/g, "$1")
+      .replace(/^[-*•]\s+/, "")
+      .replace(/^\d+\.\s+/, "")
+      .replace(/\s+/g, " ")
+      .trim();
+
+  const highlights = [];
+  for (const line of rawLines) {
+    const cleaned = cleanText(line);
+    if (!cleaned || cleaned.length < 12) continue;
+    // Skip boilerplate ordering/approval lines if we have substantive bullets
+    if (/^this pr is on top of\b/i.test(cleaned)) continue;
+    highlights.push(cleaned.length > 260 ? cleaned.slice(0, 257).trimEnd() + "…" : cleaned);
+    if (highlights.length >= 4) break;
+  }
+
+  const explanation =
+    highlights.length > 0
+      ? highlights[0]
+      : title || "Merged pull request.";
+
+  return {
+    explanation,
+    highlights: highlights.length > 1 ? highlights : [],
+  };
+}
+
 function assertPublicSafe(jsonString) {
   const forbidden = [
     { name: "GitHub token", re: /\bgh[pousr]_[A-Za-z0-9_]{20,}\b/ },
@@ -462,7 +525,7 @@ function main() {
     "--limit",
     "30",
     "--json",
-    "number,title,headRefName,mergedAt,url",
+    "number,title,body,headRefName,mergedAt,url",
   ]);
 
   if (!openRaw || !mergedRaw) {
@@ -490,15 +553,20 @@ function main() {
     .sort((a, b) => b.number - a.number);
 
   const mergedPRs = JSON.parse(mergedRaw)
-    .map((pr) => ({
-      number: pr.number,
-      title: pr.title,
-      headRefName: pr.headRefName,
-      mergedAt: pr.mergedAt,
-      mergedAtCST: formatCST(pr.mergedAt),
-      url: pr.url,
-      agent: attributePR(pr, claims),
-    }))
+    .map((pr) => {
+      const { explanation, highlights } = summarizePRBody(pr.body, pr.title);
+      return {
+        number: pr.number,
+        title: pr.title,
+        headRefName: pr.headRefName,
+        mergedAt: pr.mergedAt,
+        mergedAtCST: formatCST(pr.mergedAt),
+        url: pr.url,
+        agent: attributePR(pr, claims),
+        explanation,
+        highlights,
+      };
+    })
     .sort((a, b) => new Date(b.mergedAt).getTime() - new Date(a.mergedAt).getTime());
 
   // Read-only git log check for latest main commit hash and time
@@ -587,6 +655,7 @@ function main() {
       queue: gateQueue,
     },
     agents,
+    previousPRs: mergedPRs,
     invariantsG,
     otherPRs: {
       open: otherOpenPRs,

@@ -1,8 +1,8 @@
 {
   "repo": "nuocmam/interesting-math-67",
   "repoUrl": "https://github.com/nuocmam/interesting-math-67",
-  "lastUpdatedISO": "2026-12-11T03:37:47.443Z",
-  "lastUpdatedCST": "2026-12-10 21:37 CST",
+  "lastUpdatedISO": "2026-12-11T03:45:06.354Z",
+  "lastUpdatedCST": "2026-12-10 21:45 CST",
   "mainHead": {
     "sha": "ce2bf50327",
     "timeCST": "2026-12-10 20:40 CST",
@@ -25,7 +25,7 @@
       "branch": "codex/phase2-r1-error-report",
       "commit": "5299e8ee2",
       "sinceCST": "2026-12-10 20:44 CST",
-      "stage": "Holding the exclusive gate slot for PR #405 (Phase 2 R1 local browser problem report). Running contrast check gate (check, smoke, live-smoke & offline-smoke passed) (58m 21s elapsed)."
+      "stage": "Holding the exclusive gate slot for PR #405 (Phase 2 R1 local browser problem report). Running contrast check gate (check, smoke, live-smoke & offline-smoke passed) (1h 05m 40s elapsed)."
     },
     "queue": [
       {
@@ -182,7 +182,7 @@
       "status": "Running Full Gates",
       "statusTone": "active",
       "sessionActive": true,
-      "currentTask": "Holding the exclusive gate slot for PR #405 (Phase 2 R1 local browser problem report). Running contrast check gate (check, smoke, live-smoke & offline-smoke passed) (58m 21s elapsed).",
+      "currentTask": "Holding the exclusive gate slot for PR #405 (Phase 2 R1 local browser problem report). Running contrast check gate (check, smoke, live-smoke & offline-smoke passed) (1h 05m 40s elapsed).",
       "claimedItems": [
         {
           "id": "Phase 2 R1",
@@ -243,7 +243,13 @@
           "mergedAt": "2026-12-11T02:40:44Z",
           "mergedAtCST": "2026-12-10 20:40 CST",
           "url": "https://github.com/nuocmam/interesting-math-67/pull/404",
-          "agent": "codex"
+          "agent": "codex",
+          "explanation": "Update the fixed-bug inventory through merged PR #401.",
+          "highlights": [
+            "Update the fixed-bug inventory through merged PR #401.",
+            "Record that #398–#400 are audit/cleanup/report changes and #401 adds parser fuzz coverage without a new product fix.",
+            "Confirm no uncovered fixed-bug property is needed and note that draft #386 is superseded by #398."
+          ]
         },
         {
           "number": 400,
@@ -252,7 +258,12 @@
           "mergedAt": "2026-12-09T12:45:47Z",
           "mergedAtCST": "2026-12-09 06:45 CST",
           "url": "https://github.com/nuocmam/interesting-math-67/pull/400",
-          "agent": "codex"
+          "agent": "codex",
+          "explanation": "Correct the S6 report with the restored .claude/ live consumer, 97 passing targeted tests, final exact-head gate results, and #399 merge.",
+          "highlights": [
+            "Correct the S6 report with the restored .claude/ live consumer, 97 passing targeted tests, final exact-head gate results, and #399 merge.",
+            "Add a release note for the report correction."
+          ]
         },
         {
           "number": 399,
@@ -261,7 +272,9 @@
           "mergedAt": "2026-12-09T12:36:08Z",
           "mergedAtCST": "2026-12-09 06:36 CST",
           "url": "https://github.com/nuocmam/interesting-math-67/pull/399",
-          "agent": "codex"
+          "agent": "codex",
+          "explanation": "Adds a static AST check for unused named exports, removes exports/private verifier helpers without callers, and documents output equivalence.",
+          "highlights": []
         },
         {
           "number": 398,
@@ -270,7 +283,13 @@
           "mergedAt": "2026-12-09T10:27:58Z",
           "mergedAtCST": "2026-12-09 04:27 CST",
           "url": "https://github.com/nuocmam/interesting-math-67/pull/398",
-          "agent": "codex"
+          "agent": "codex",
+          "explanation": "Audit merged PRs #381–#397 and classify fixes versus content, features, prevention, and tooling.",
+          "highlights": [
+            "Audit merged PRs #381–#397 and classify fixes versus content, features, prevention, and tooling.",
+            "Record seeded property coverage for the #385 catch race and #396 damaged-progress recovery; no uncovered fixed bug found.",
+            "Add the required What’s New entry."
+          ]
         },
         {
           "number": 397,
@@ -279,7 +298,14 @@
           "mergedAt": "2026-12-09T09:08:36Z",
           "mergedAtCST": "2026-12-09 03:08 CST",
           "url": "https://github.com/nuocmam/interesting-math-67/pull/397",
-          "agent": "codex"
+          "agent": "codex",
+          "explanation": "Freeze the 20 shipped local-storage keys and the 200 permanent card number/slug pairs in test/fixtures/frozen-identities.json.",
+          "highlights": [
+            "Freeze the 20 shipped local-storage keys and the 200 permanent card number/slug pairs in test/fixtures/frozen-identities.json.",
+            "Fail when a key or card identity disappears unless intent/decisions.md records the exact removal and rationale.",
+            "Fail on unregistered additions so the baseline is updated intentionally.",
+            "Document the removal format and add a What's new entry."
+          ]
         },
         {
           "number": 396,
@@ -288,7 +314,14 @@
           "mergedAt": "2026-12-09T07:39:53Z",
           "mergedAtCST": "2026-12-09 01:39 CST",
           "url": "https://github.com/nuocmam/interesting-math-67/pull/396",
-          "agent": "codex"
+          "agent": "codex",
+          "explanation": "Validate the stored progress record before using it.",
+          "highlights": [
+            "Validate the stored progress record before using it.",
+            "Preserve the original serialized record under a learner-scoped backup key whenever validation would discard or normalize damaged data.",
+            "Log one recovery event per distinct damaged record, and keep valid entries readable while invalid entries are cleaned.",
+            "Register the new storage key and add seeded recovery properties plus a What's new entry."
+          ]
         },
         {
           "number": 395,
@@ -297,7 +330,13 @@
           "mergedAt": "2026-12-09T06:12:55Z",
           "mergedAtCST": "2026-12-09 00:12 CST",
           "url": "https://github.com/nuocmam/interesting-math-67/pull/395",
-          "agent": "codex"
+          "agent": "codex",
+          "explanation": "Define pure pre/post contracts for heart spending, gold balances, and purchase decisions.",
+          "highlights": [
+            "Define pure pre/post contracts for heart spending, gold balances, and purchase decisions.",
+            "Use the contracts in progress state transitions and test the two-tab reconciliation invariants, including a regression that fails on the unreconciled double-purchase state.",
+            "Add the targeted contract test and the required What's new entry."
+          ]
         },
         {
           "number": 385,
@@ -306,7 +345,13 @@
           "mergedAt": "2026-12-08T10:28:38Z",
           "mergedAtCST": "2026-12-08 04:28 CST",
           "url": "https://github.com/nuocmam/interesting-math-67/pull/385",
-          "agent": "codex"
+          "agent": "codex",
+          "explanation": "Add a seeded failing-first property for overlapping card catches; it reproduced a stored catch disappearing before storage events ran.",
+          "highlights": [
+            "Add a seeded failing-first property for overlapping card catches; it reproduced a stored catch disappearing before storage events ran.",
+            "Re-read progress before writing and reapply the patch to the latest snapshot so stale tabs preserve other caught cards.",
+            "Record the regression in the fixed-bug inventory and add a What's New entry."
+          ]
         }
       ]
     },
@@ -436,7 +481,14 @@
           "mergedAt": "2026-12-10T06:55:19Z",
           "mergedAtCST": "2026-12-10 00:55 CST",
           "url": "https://github.com/nuocmam/interesting-math-67/pull/402",
-          "agent": "claude"
+          "agent": "claude",
+          "explanation": "npm run gates now sets PLAYWRIGHT_BROWSERS_PATH to puzzle-cards-browsers in the shared git folder. Every browser gate uses only that folder, not the global Playwright cache.",
+          "highlights": [
+            "npm run gates now sets PLAYWRIGHT_BROWSERS_PATH to puzzle-cards-browsers in the shared git folder. Every browser gate uses only that folder, not the global Playwright cache.",
+            "Before any gate runs, the gates check that the folder has the headless-shell build that the pinned Playwright names (1243 today). When it is missing, the gates stop with exit 3 and say: \"Run npm run browsers once.\"",
+            "npm run browsers puts the build there:",
+            "When the global cache has the same build, it makes a copy-on-write clone (cp -c). The clone takes no extra disk until a file changes. On this Mac, free disk stayed at 12 GiB."
+          ]
         },
         {
           "number": 401,
@@ -445,7 +497,14 @@
           "mergedAt": "2026-12-10T05:26:38Z",
           "mergedAtCST": "2026-12-09 23:26 CST",
           "url": "https://github.com/nuocmam/interesting-math-67/pull/401",
-          "agent": "claude"
+          "agent": "claude",
+          "explanation": "test/fuzz-parsers.test.mjs adds seeded fuzz tests for the two parsers that read outside input:",
+          "highlights": [
+            "test/fuzz-parsers.test.mjs adds seeded fuzz tests for the two parsers that read outside input:",
+            "validateImport (src/client/imports.js) reads any deck file a learner picks. The test makes 400 mutations of the built example deck: it deletes, retypes or pads fields, makes duplicate ids, makes 0, 500 or 501 cards, and adds markup and long strings. 10% of…",
+            "Kit.expr (src/explainers/kit.js) reads expressions in explainer data. The test makes 600 inputs: half from a small expression grammar, half random tokens, and 5% deeply nested brackets.",
+            "Each input must give one of two results, within 200 ms:"
+          ]
         },
         {
           "number": 394,
@@ -454,7 +513,14 @@
           "mergedAt": "2026-12-09T03:13:18Z",
           "mergedAtCST": "2026-12-08 21:13 CST",
           "url": "https://github.com/nuocmam/interesting-math-67/pull/394",
-          "agent": "claude"
+          "agent": "claude",
+          "explanation": "Jack approved Prettier on 2026-12-08 (intent/decisions.md, recorded in #393).",
+          "highlights": [
+            "Jack approved Prettier on 2026-12-08 (intent/decisions.md, recorded in #393).",
+            "Prettier 3.3.3 is pinned as a dev dependency. The dependency test now allows it as a format tool.",
+            "It formats the code that runs in Node: build.mjs, the build-time modules in src/, scripts/, test/ and the skill scripts. The settings are single quotes, 160 columns, and quoted keys kept as written.",
+            "npm run format writes the format. npm run lint (and so the pre-commit hook) checks it."
+          ]
         },
         {
           "number": 393,
@@ -463,7 +529,14 @@
           "mergedAt": "2026-12-09T00:06:58Z",
           "mergedAtCST": "2026-12-08 18:06 CST",
           "url": "https://github.com/nuocmam/interesting-math-67/pull/393",
-          "agent": "claude"
+          "agent": "claude",
+          "explanation": "Jack approved the preview step on 2026-12-08. intent/decisions.md records it, and also records his yes to Prettier.",
+          "highlights": [
+            "Jack approved the preview step on 2026-12-08. intent/decisions.md records it, and also records his yes to Prettier.",
+            "npm run live -- --drive [--same-build] [--base <address>]:",
+            "It runs the existing file and header checks.",
+            "It opens 10 pages: front page, card 1 and its solution, collection, cards, progress, What's new, a math practice page, an explainer, and imports. Any page error, console error or failed request to the site fails it."
+          ]
         },
         {
           "number": 392,
@@ -472,7 +545,14 @@
           "mergedAt": "2026-12-08T22:54:36Z",
           "mergedAtCST": "2026-12-08 16:54 CST",
           "url": "https://github.com/nuocmam/interesting-math-67/pull/392",
-          "agent": "claude"
+          "agent": "claude",
+          "explanation": "The fault: the contrast gate gave different results on the same page states. In 3 runs on the same 7 card-problem states, the \"Answer choices\" minimum was 10.80, 11.27 and 10.80. The gate measured some states while an animation still ran. Every value was fa…",
+          "highlights": [
+            "The fault: the contrast gate gave different results on the same page states. In 3 runs on the same 7 card-problem states, the \"Answer choices\" minimum was 10.80, 11.27 and 10.80. The gate measured some states while an animation still ran. Every value was fa…",
+            "The fix: after its fixed 150 ms wait, each state now also waits for its finite animations to end (at most 3 s). Endless animations, such as the backgrounds, are not waited for. After the fix, 3 runs on the same states gave byte-identical output.",
+            "Speed: this PR started as a speed change. The 156 stateless practice pages ran on 3 more browsers per view. Over all 211 states, the output was IDENTICAL to the old script with the same fix. But the run took 2,242 s instead of 1,428 s: each browser renders…",
+            "Cost: the fixed gate took 1,428 s, against 1,386–1,404 s in recent gate runs (about +2%)."
+          ]
         },
         {
           "number": 391,
@@ -481,7 +561,14 @@
           "mergedAt": "2026-12-08T21:42:10Z",
           "mergedAtCST": "2026-12-08 15:42 CST",
           "url": "https://github.com/nuocmam/interesting-math-67/pull/391",
-          "agent": "claude"
+          "agent": "claude",
+          "explanation": "npm run differential -- [options] -- <command> runs one command 2 times and compares the output:",
+          "highlights": [
+            "npm run differential -- [options] -- <command> runs one command 2 times and compares the output:",
+            "--base <ref> (default origin/main): at the base, in a temporary worktree, and in this checkout.",
+            "--nodes <node1>,<node2>: in this checkout, under two Node binaries.",
+            "--serve starts each checkout's own site server and sets BASE_URL, so browser gates compare like for like."
+          ]
         },
         {
           "number": 390,
@@ -490,7 +577,14 @@
           "mergedAt": "2026-12-08T20:20:52Z",
           "mergedAtCST": "2026-12-08 14:20 CST",
           "url": "https://github.com/nuocmam/interesting-math-67/pull/390",
-          "agent": "claude"
+          "agent": "claude",
+          "explanation": "ESLint now lints src/client/*.js directly. Before, it ignored that folder and checked only the built site/assets/site.js.",
+          "highlights": [
+            "ESLint now lints src/client/*.js directly. Before, it ignored that folder and checked only the built site/assets/site.js.",
+            "The client files share one function scope. Each file is therefore linted inside the same bundle that the site uses (scripts/lint/client-bundle.mjs). Each error is reported at the file's own line. A name declared in two files, or a name declared nowhere, now…",
+            "src/build/client-files.mjs holds the file order and the page data names. The build stops when the page data names differ.",
+            "Only src/client/progress.js touches browser storage:"
+          ]
         },
         {
           "number": 389,
@@ -499,7 +593,14 @@
           "mergedAt": "2026-12-08T19:00:40Z",
           "mergedAtCST": "2026-12-08 13:00 CST",
           "url": "https://github.com/nuocmam/interesting-math-67/pull/389",
-          "agent": "claude"
+          "agent": "claude",
+          "explanation": ".node-version pins Node 26, and .playwright-version pins Playwright 1.63.0. Today both Claude's and Codex's gate runs use Homebrew Node 26.12.0 and Playwright 1.63.0 (Chromium build 1243).",
+          "highlights": [
+            ".node-version pins Node 26, and .playwright-version pins Playwright 1.63.0. Today both Claude's and Codex's gate runs use Homebrew Node 26.12.0 and Playwright 1.63.0 (Chromium build 1243).",
+            "npm run gates prints the toolchain after it takes the gate slot.",
+            "When a version differs, the gates stop with exit 3, free the slot, and say how to fix it.",
+            "summary.json records the toolchain, so each gate result names the tools that made it."
+          ]
         }
       ]
     },
@@ -560,6 +661,41 @@
           "summary": "Balance Scale integer-pan and solution preservation",
           "prNumber": 418,
           "status": "Counterexample Fixed (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G8",
+          "summary": "`hoursText(h)` minute-rounding canonicalization",
+          "prNumber": null,
+          "status": "In Progress",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G9",
+          "summary": "Make 24 rational canonicalization and solver soundness",
+          "prNumber": null,
+          "status": "In Progress",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G10",
+          "summary": "Gem Board neighbor bounds and collapse integrity",
+          "prNumber": null,
+          "status": "In Progress",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G11",
+          "summary": "Explainer `Kit.steps` and `Kit.fmt` safety",
+          "prNumber": null,
+          "status": "In Progress",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G12",
+          "summary": "Learner profile scope isolation",
+          "prNumber": null,
+          "status": "In Progress",
           "risk": "Medium"
         }
       ],
@@ -673,6 +809,474 @@
       "recentMerges": []
     }
   ],
+  "previousPRs": [
+    {
+      "number": 404,
+      "title": "Audit fixed-bug coverage through PR 401",
+      "headRefName": "codex/goal3-audit-398-401",
+      "mergedAt": "2026-12-11T02:40:44Z",
+      "mergedAtCST": "2026-12-10 20:40 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/404",
+      "agent": "codex",
+      "explanation": "Update the fixed-bug inventory through merged PR #401.",
+      "highlights": [
+        "Update the fixed-bug inventory through merged PR #401.",
+        "Record that #398–#400 are audit/cleanup/report changes and #401 adds parser fuzz coverage without a new product fix.",
+        "Confirm no uncovered fixed-bug property is needed and note that draft #386 is superseded by #398."
+      ]
+    },
+    {
+      "number": 408,
+      "title": "Add strict TypeScript noEmit gate (Phase 0)",
+      "headRefName": "feat/type-safety-phase-0",
+      "mergedAt": "2026-12-10T17:37:01Z",
+      "mergedAtCST": "2026-12-10 11:37 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/408",
+      "agent": "other",
+      "explanation": "Record the 2026-12-10 owner decision for strict TypeScript checking with zero emit in intent/decisions.md.",
+      "highlights": [
+        "Record the 2026-12-10 owner decision for strict TypeScript checking with zero emit in intent/decisions.md.",
+        "Add pinned typescript (7.0.2) as a devDependency in package.json and package-lock.json, and allow it in test/agent-rules.test.mjs.",
+        "Update scripts/lint/no-comments.mjs (and test/no-comments.test.mjs) to allow only TypeScript JSDoc type-tag block comments while keeping prose comments banned.",
+        "Add tsconfig.base.json and four isolated configs: tsconfig.build.json, tsconfig.client.json, tsconfig.worker.json, and tsconfig.explainers.json."
+      ]
+    },
+    {
+      "number": 402,
+      "title": "Gates use their own copy of the pinned browser (L7)",
+      "headRefName": "hermetic-browser",
+      "mergedAt": "2026-12-10T06:55:19Z",
+      "mergedAtCST": "2026-12-10 00:55 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/402",
+      "agent": "claude",
+      "explanation": "npm run gates now sets PLAYWRIGHT_BROWSERS_PATH to puzzle-cards-browsers in the shared git folder. Every browser gate uses only that folder, not the global Playwright cache.",
+      "highlights": [
+        "npm run gates now sets PLAYWRIGHT_BROWSERS_PATH to puzzle-cards-browsers in the shared git folder. Every browser gate uses only that folder, not the global Playwright cache.",
+        "Before any gate runs, the gates check that the folder has the headless-shell build that the pinned Playwright names (1243 today). When it is missing, the gates stop with exit 3 and say: \"Run npm run browsers once.\"",
+        "npm run browsers puts the build there:",
+        "When the global cache has the same build, it makes a copy-on-write clone (cp -c). The clone takes no extra disk until a file changes. On this Mac, free disk stayed at 12 GiB."
+      ]
+    },
+    {
+      "number": 401,
+      "title": "Fuzz the deck import and the expression parser (T6)",
+      "headRefName": "phase2-fuzz",
+      "mergedAt": "2026-12-10T05:26:38Z",
+      "mergedAtCST": "2026-12-09 23:26 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/401",
+      "agent": "claude",
+      "explanation": "test/fuzz-parsers.test.mjs adds seeded fuzz tests for the two parsers that read outside input:",
+      "highlights": [
+        "test/fuzz-parsers.test.mjs adds seeded fuzz tests for the two parsers that read outside input:",
+        "validateImport (src/client/imports.js) reads any deck file a learner picks. The test makes 400 mutations of the built example deck: it deletes, retypes or pads fields, makes duplicate ids, makes 0, 500 or 501 cards, and adds markup and long strings. 10% of…",
+        "Kit.expr (src/explainers/kit.js) reads expressions in explainer data. The test makes 600 inputs: half from a small expression grammar, half random tokens, and 5% deeply nested brackets.",
+        "Each input must give one of two results, within 200 ms:"
+      ]
+    },
+    {
+      "number": 400,
+      "title": "Record final reachability cleanup gates",
+      "headRefName": "codex/phase2-s6-report",
+      "mergedAt": "2026-12-09T12:45:47Z",
+      "mergedAtCST": "2026-12-09 06:45 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/400",
+      "agent": "codex",
+      "explanation": "Correct the S6 report with the restored .claude/ live consumer, 97 passing targeted tests, final exact-head gate results, and #399 merge.",
+      "highlights": [
+        "Correct the S6 report with the restored .claude/ live consumer, 97 passing targeted tests, final exact-head gate results, and #399 merge.",
+        "Add a release note for the report correction."
+      ]
+    },
+    {
+      "number": 399,
+      "title": "Prune unreferenced verifier exports",
+      "headRefName": "codex/phase2-unused-exports",
+      "mergedAt": "2026-12-09T12:36:08Z",
+      "mergedAtCST": "2026-12-09 06:36 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/399",
+      "agent": "codex",
+      "explanation": "Adds a static AST check for unused named exports, removes exports/private verifier helpers without callers, and documents output equivalence.",
+      "highlights": []
+    },
+    {
+      "number": 398,
+      "title": "Audit fixed-bug properties through PR 397",
+      "headRefName": "codex/goal3-audit-381-397",
+      "mergedAt": "2026-12-09T10:27:58Z",
+      "mergedAtCST": "2026-12-09 04:27 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/398",
+      "agent": "codex",
+      "explanation": "Audit merged PRs #381–#397 and classify fixes versus content, features, prevention, and tooling.",
+      "highlights": [
+        "Audit merged PRs #381–#397 and classify fixes versus content, features, prevention, and tooling.",
+        "Record seeded property coverage for the #385 catch race and #396 damaged-progress recovery; no uncovered fixed bug found.",
+        "Add the required What’s New entry."
+      ]
+    },
+    {
+      "number": 397,
+      "title": "Freeze storage keys and card identities",
+      "headRefName": "codex/phase1-frozen-lists",
+      "mergedAt": "2026-12-09T09:08:36Z",
+      "mergedAtCST": "2026-12-09 03:08 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/397",
+      "agent": "codex",
+      "explanation": "Freeze the 20 shipped local-storage keys and the 200 permanent card number/slug pairs in test/fixtures/frozen-identities.json.",
+      "highlights": [
+        "Freeze the 20 shipped local-storage keys and the 200 permanent card number/slug pairs in test/fixtures/frozen-identities.json.",
+        "Fail when a key or card identity disappears unless intent/decisions.md records the exact removal and rationale.",
+        "Fail on unregistered additions so the baseline is updated intentionally.",
+        "Document the removal format and add a What's new entry."
+      ]
+    },
+    {
+      "number": 396,
+      "title": "Preserve damaged progress before cleanup",
+      "headRefName": "codex/phase1-r2-progress-backup",
+      "mergedAt": "2026-12-09T07:39:53Z",
+      "mergedAtCST": "2026-12-09 01:39 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/396",
+      "agent": "codex",
+      "explanation": "Validate the stored progress record before using it.",
+      "highlights": [
+        "Validate the stored progress record before using it.",
+        "Preserve the original serialized record under a learner-scoped backup key whenever validation would discard or normalize damaged data.",
+        "Log one recovery event per distinct damaged record, and keep valid entries readable while invalid entries are cleaned.",
+        "Register the new storage key and add seeded recovery properties plus a What's new entry."
+      ]
+    },
+    {
+      "number": 395,
+      "title": "Add gold and heart state contracts",
+      "headRefName": "codex/goal4-ledger-contracts",
+      "mergedAt": "2026-12-09T06:12:55Z",
+      "mergedAtCST": "2026-12-09 00:12 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/395",
+      "agent": "codex",
+      "explanation": "Define pure pre/post contracts for heart spending, gold balances, and purchase decisions.",
+      "highlights": [
+        "Define pure pre/post contracts for heart spending, gold balances, and purchase decisions.",
+        "Use the contracts in progress state transitions and test the two-tab reconciliation invariants, including a regression that fails on the unreconciled double-purchase state.",
+        "Add the targeted contract test and the required What's new entry."
+      ]
+    },
+    {
+      "number": 394,
+      "title": "Format the Node-side code with a pinned Prettier (S5)",
+      "headRefName": "prettier",
+      "mergedAt": "2026-12-09T03:13:18Z",
+      "mergedAtCST": "2026-12-08 21:13 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/394",
+      "agent": "claude",
+      "explanation": "Jack approved Prettier on 2026-12-08 (intent/decisions.md, recorded in #393).",
+      "highlights": [
+        "Jack approved Prettier on 2026-12-08 (intent/decisions.md, recorded in #393).",
+        "Prettier 3.3.3 is pinned as a dev dependency. The dependency test now allows it as a format tool.",
+        "It formats the code that runs in Node: build.mjs, the build-time modules in src/, scripts/, test/ and the skill scripts. The settings are single quotes, 160 columns, and quoted keys kept as written.",
+        "npm run format writes the format. npm run lint (and so the pre-commit hook) checks it."
+      ]
+    },
+    {
+      "number": 393,
+      "title": "Live smoke for any address; publish to a preview first (R5)",
+      "headRefName": "live-smoke",
+      "mergedAt": "2026-12-09T00:06:58Z",
+      "mergedAtCST": "2026-12-08 18:06 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/393",
+      "agent": "claude",
+      "explanation": "Jack approved the preview step on 2026-12-08. intent/decisions.md records it, and also records his yes to Prettier.",
+      "highlights": [
+        "Jack approved the preview step on 2026-12-08. intent/decisions.md records it, and also records his yes to Prettier.",
+        "npm run live -- --drive [--same-build] [--base <address>]:",
+        "It runs the existing file and header checks.",
+        "It opens 10 pages: front page, card 1 and its solution, collection, cards, progress, What's new, a math practice page, an explainer, and imports. Any page error, console error or failed request to the site fails it."
+      ]
+    },
+    {
+      "number": 392,
+      "title": "Contrast gate: measure after animations end, so results repeat (L4)",
+      "headRefName": "contrast-speed",
+      "mergedAt": "2026-12-08T22:54:36Z",
+      "mergedAtCST": "2026-12-08 16:54 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/392",
+      "agent": "claude",
+      "explanation": "The fault: the contrast gate gave different results on the same page states. In 3 runs on the same 7 card-problem states, the \"Answer choices\" minimum was 10.80, 11.27 and 10.80. The gate measured some states while an animation still ran. Every value was fa…",
+      "highlights": [
+        "The fault: the contrast gate gave different results on the same page states. In 3 runs on the same 7 card-problem states, the \"Answer choices\" minimum was 10.80, 11.27 and 10.80. The gate measured some states while an animation still ran. Every value was fa…",
+        "The fix: after its fixed 150 ms wait, each state now also waits for its finite animations to end (at most 3 s). Endless animations, such as the backgrounds, are not waited for. After the fix, 3 runs on the same states gave byte-identical output.",
+        "Speed: this PR started as a speed change. The 156 stateless practice pages ran on 3 more browsers per view. Over all 211 states, the output was IDENTICAL to the old script with the same fix. But the run took 2,242 s instead of 1,428 s: each browser renders…",
+        "Cost: the fixed gate took 1,428 s, against 1,386–1,404 s in recent gate runs (about +2%)."
+      ]
+    },
+    {
+      "number": 391,
+      "title": "Add npm run differential: prove a change keeps a command's output (T3)",
+      "headRefName": "differential",
+      "mergedAt": "2026-12-08T21:42:10Z",
+      "mergedAtCST": "2026-12-08 15:42 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/391",
+      "agent": "claude",
+      "explanation": "npm run differential -- [options] -- <command> runs one command 2 times and compares the output:",
+      "highlights": [
+        "npm run differential -- [options] -- <command> runs one command 2 times and compares the output:",
+        "--base <ref> (default origin/main): at the base, in a temporary worktree, and in this checkout.",
+        "--nodes <node1>,<node2>: in this checkout, under two Node binaries.",
+        "--serve starts each checkout's own site server and sets BASE_URL, so browser gates compare like for like."
+      ]
+    },
+    {
+      "number": 390,
+      "title": "Lint client files at their source; one module touches storage (A1, S2)",
+      "headRefName": "client-lint",
+      "mergedAt": "2026-12-08T20:20:52Z",
+      "mergedAtCST": "2026-12-08 14:20 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/390",
+      "agent": "claude",
+      "explanation": "ESLint now lints src/client/*.js directly. Before, it ignored that folder and checked only the built site/assets/site.js.",
+      "highlights": [
+        "ESLint now lints src/client/*.js directly. Before, it ignored that folder and checked only the built site/assets/site.js.",
+        "The client files share one function scope. Each file is therefore linted inside the same bundle that the site uses (scripts/lint/client-bundle.mjs). Each error is reported at the file's own line. A name declared in two files, or a name declared nowhere, now…",
+        "src/build/client-files.mjs holds the file order and the page data names. The build stops when the page data names differ.",
+        "Only src/client/progress.js touches browser storage:"
+      ]
+    },
+    {
+      "number": 389,
+      "title": "Pin Node and Playwright for gate runs (R4)",
+      "headRefName": "pinned-toolchain",
+      "mergedAt": "2026-12-08T19:00:40Z",
+      "mergedAtCST": "2026-12-08 13:00 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/389",
+      "agent": "claude",
+      "explanation": ".node-version pins Node 26, and .playwright-version pins Playwright 1.63.0. Today both Claude's and Codex's gate runs use Homebrew Node 26.12.0 and Playwright 1.63.0 (Chromium build 1243).",
+      "highlights": [
+        ".node-version pins Node 26, and .playwright-version pins Playwright 1.63.0. Today both Claude's and Codex's gate runs use Homebrew Node 26.12.0 and Playwright 1.63.0 (Chromium build 1243).",
+        "npm run gates prints the toolchain after it takes the gate slot.",
+        "When a version differs, the gates stop with exit 3, free the slot, and say how to fix it.",
+        "summary.json records the toolchain, so each gate result names the tools that made it."
+      ]
+    },
+    {
+      "number": 388,
+      "title": "Add npm run merge: merge only after a pass on the last commit (L2)",
+      "headRefName": "merge-script",
+      "mergedAt": "2026-12-08T16:48:16Z",
+      "mergedAtCST": "2026-12-08 10:48 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/388",
+      "agent": "claude",
+      "explanation": "npm run merge -- <PR number> merges a PR only when all of these are true:",
+      "highlights": [
+        "npm run merge -- <PR number> merges a PR only when all of these are true:",
+        "The PR is open, is not a draft, and goes into main.",
+        "This checkout is clean and at the PR head.",
+        "The head contains the current origin/main."
+      ]
+    },
+    {
+      "number": 387,
+      "title": "Lock the gate slot: one gate run per machine (L1)",
+      "headRefName": "gate-lock",
+      "mergedAt": "2026-12-08T15:26:05Z",
+      "mergedAtCST": "2026-12-08 09:26 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/387",
+      "agent": "claude",
+      "explanation": "npm run gates takes a lock file before it starts: puzzle-cards-gates.lock in the shared git folder. All worktrees of this repository share that folder.",
+      "highlights": [
+        "npm run gates takes a lock file before it starts: puzzle-cards-gates.lock in the shared git folder. All worktrees of this repository share that folder.",
+        "When another run holds the lock, a second run stops at once (exit 2). It names the holder, and it tells you to use npm run gates -- --wait.",
+        "With --wait, the run queues. It checks the lock every 30 s.",
+        "When the process that holds the lock is gone, the next run frees the lock and says so."
+      ]
+    },
+    {
+      "number": 385,
+      "title": "Fix concurrent card catches across tabs",
+      "headRefName": "codex/a1-storage-convergence",
+      "mergedAt": "2026-12-08T10:28:38Z",
+      "mergedAtCST": "2026-12-08 04:28 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/385",
+      "agent": "codex",
+      "explanation": "Add a seeded failing-first property for overlapping card catches; it reproduced a stored catch disappearing before storage events ran.",
+      "highlights": [
+        "Add a seeded failing-first property for overlapping card catches; it reproduced a stored catch disappearing before storage events ran.",
+        "Re-read progress before writing and reapply the patch to the latest snapshot so stale tabs preserve other caught cards.",
+        "Record the regression in the fixed-bug inventory and add a What's New entry."
+      ]
+    },
+    {
+      "number": 384,
+      "title": "Explainers gate: parallel workers, and no success screenshots under gate",
+      "headRefName": "explainers-speed",
+      "mergedAt": "2026-12-08T08:53:19Z",
+      "mergedAtCST": "2026-12-08 02:53 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/384",
+      "agent": "claude",
+      "explanation": "This PR makes the explainers gate faster. The results do not change. The gate was the slowest gate: about 93 to 97 minutes in a full run (97 min on #382).",
+      "highlights": [
+        "This PR makes the explainers gate faster. The results do not change. The gate was the slowest gate: about 93 to 97 minutes in a full run (97 min on #382).",
+        "Parallel pages. The gate checked about 9,100 (view, explainer) pairs one at a time, in one browser page. Now several pages take pairs from one queue. EXPLAINER_WORKERS sets how many (the default is 4). The deep checks (keyboard and motion) use the same queue.",
+        "The same report. Each page keeps its own current explainer, so the old global current is gone. Each failure is filed under its explainer and its view (or deep check). The report prints the lines in the old order, for any number of workers.",
+        "Fewer screenshots under gate. A data explainer keeps the screenshots of its failing states only. Before, it also took 2 screenshots of each passing view: about 18,000 in a full run. Hand-built pages keep all their screenshots. drive and data do not change."
+      ]
+    },
+    {
+      "number": 383,
+      "title": "Goal 4 notes: no candidate is open",
+      "headRefName": "goal4-notes-open",
+      "mergedAt": "2026-12-08T06:21:17Z",
+      "mergedAtCST": "2026-12-08 00:21 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/383",
+      "agent": "claude",
+      "explanation": "This PR corrects one paragraph in docs/goal-4-invariant-notes.md, under \"Open\".",
+      "highlights": [
+        "This PR corrects one paragraph in docs/goal-4-invariant-notes.md, under \"Open\".",
+        "Before: \"A2 and A3 were settled in Claude's #357. C4, E1 and E3 concern Claude's gate and speed work.\" #359 had already settled C4, E1 and E3, and their sections are in the same file. Codex's goal-4 audit read the old line, and it listed the five candidates…",
+        "Now: the paragraph says that no candidate is open. It names #357 (A2, A3) and #359 (C4, E1, E3), and it points to B1's documented limit, which waits for the owner's decision. The text about D5 and D6 does not change.",
+        "Outside the repository, im67-rewrite-tools/invariants-candidates.md now marks A2, A3, C4, E1 and E3 as settled, with the PR numbers."
+      ]
+    },
+    {
+      "number": 382,
+      "title": "Audit recent fixed-bug coverage through #380",
+      "headRefName": "codex/goal3-batch3",
+      "mergedAt": "2026-12-08T06:05:15Z",
+      "mergedAtCST": "2026-12-08 00:05 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/382",
+      "agent": "codex",
+      "explanation": "Extend the past-fixes inventory through merged PR #380, recording existing property coverage for #373 and #377 and the properties added by #378.",
+      "highlights": [
+        "Extend the past-fixes inventory through merged PR #380, recording existing property coverage for #373 and #377 and the properties added by #378.",
+        "Add a reader-friendly What's New entry."
+      ]
+    },
+    {
+      "number": 381,
+      "title": "Add discrete explainers, batch 16 (b054, the last 4)",
+      "headRefName": "discrete-b16",
+      "mergedAt": "2026-12-08T02:46:53Z",
+      "mergedAtCST": "2026-12-07 20:46 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/381",
+      "agent": "claude",
+      "explanation": "This PR adds the last 4 discrete math explainers (b054). With #380, every one of the 304 discrete problems has an explainer.",
+      "highlights": [
+        "This PR adds the last 4 discrete math explainers (b054). With #380, every one of the 304 discrete problems has an explainer.",
+        "the cost of breadth-first search: 2V + 2E, so Θ(V + E)",
+        "matrix Dijkstra: 2V², so Θ(V²)",
+        "directed reachability: in P, with a path certificate"
+      ]
+    },
+    {
+      "number": 379,
+      "title": "Card prerequisites, batch 4: Nos. 170 to 214, and every card covered",
+      "headRefName": "card-prereqs-b4",
+      "mergedAt": "2026-12-08T02:38:24Z",
+      "mergedAtCST": "2026-12-07 20:38 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/379",
+      "agent": "claude",
+      "explanation": "This PR adds card prerequisites for the final batch (Nos. 170 to 214). After it, all 200 cards are covered.",
+      "highlights": [
+        "This PR adds card prerequisites for the final batch (Nos. 170 to 214). After it, all 200 cards are covered.",
+        "5 cards are tagged: 4 medium (box volume, composite numbers, rectangle area, triangle area) and 1 low.",
+        "40 cards have no prerequisite topic, each with a reason.",
+        "Why so many have no topic. Most cards in this batch are band 8 Dudeney puzzles. Their ideas are above Algebra 1: sums of two squares, sums of cubes, square pyramids, nim, and symmetry counts. Or the named tool is the card's own method: the repeating decimal…"
+      ]
+    },
+    {
+      "number": 380,
+      "title": "Add discrete explainers, batch 15 (b053 81 to 100)",
+      "headRefName": "discrete-b15",
+      "mergedAt": "2026-12-08T00:08:27Z",
+      "mergedAtCST": "2026-12-07 18:08 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/380",
+      "agent": "claude",
+      "explanation": "This PR adds 20 discrete math explainers (b053, problems 81 to 100).",
+      "highlights": [
+        "This PR adds 20 discrete math explainers (b053, problems 81 to 100).",
+        "ordering growth rates with little-o",
+        "prime factorization",
+        "primality by trial division"
+      ]
+    },
+    {
+      "number": 378,
+      "title": "test: expand gate and offline scope properties",
+      "headRefName": "codex/goal3-batch2",
+      "mergedAt": "2026-12-07T23:43:04Z",
+      "mergedAtCST": "2026-12-07 17:43 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/378",
+      "agent": "codex",
+      "explanation": "Strengthen #359 gate-count coverage with seeded round trips across every gate format, last-summary selection, and threshold rejection for generated counts.",
+      "highlights": [
+        "Strengthen #359 gate-count coverage with seeded round trips across every gate format, last-summary selection, and threshold rejection for generated counts.",
+        "Extend #360 offline scope isolation with 40 seeded ancestor/descendant app-scope pairs on the same origin.",
+        "Update the past-fix inventory with the #358–#361 audit and the added properties, plus a What's New entry."
+      ]
+    },
+    {
+      "number": 377,
+      "title": "test: cover offline versions and narrow place headings",
+      "headRefName": "codex/goal3-followup",
+      "mergedAt": "2026-12-07T21:13:37Z",
+      "mergedAtCST": "2026-12-07 15:13 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/377",
+      "agent": "codex",
+      "explanation": "Add a seeded 200-case property for #373: with identical file paths and bytes, distinct generated CORE/PACKS shell manifests must not reuse a service-worker cache version.",
+      "highlights": [
+        "Add a seeded 200-case property for #373: with identical file paths and bytes, distinct generated CORE/PACKS shell manifests must not reuse a service-worker cache version.",
+        "Recheck the #373 property against the pre-fix version formula; it fails on same-file CORE reorder collisions and passes with CORE/PACKS included in the hash.",
+        "Close the remaining narrow place-value heading case from ccfcc7065c: seeded widths reproduce the district-meals 100K label overflow; constrain long headings to their columns.",
+        "Record both items in test/past-fixes-inventory.md and add the required What's New entry."
+      ]
+    },
+    {
+      "number": 376,
+      "title": "Audit whole-program reachability and prune dead code",
+      "headRefName": "codex/reachability-prune",
+      "mergedAt": "2026-12-07T18:44:15Z",
+      "mergedAtCST": "2026-12-07 12:44 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/376",
+      "agent": "codex",
+      "explanation": "Audited pages, service worker, build/scripts, test runners, lint configuration, generated bundles, and dynamic loaders from current main.",
+      "highlights": [
+        "Audited pages, service worker, build/scripts, test runners, lint configuration, generated bundles, and dynamic loaders from current main.",
+        "Removed the sole confirmed unused symbol, packMatrix (58 bytes, 0 complete lines/files). The static unused-file findings were dynamic-loader or test-root false positives; all dependencies remain used.",
+        "Added before/after evidence and retained-candidate reasons in docs/reachability-prune-report.md.",
+        "The measured safe reduction is 0.00076% of authored code bytes; 15% is not supportable without removing live published content or changing output."
+      ]
+    },
+    {
+      "number": 375,
+      "title": "Add discrete explainers, batch 14 (b053 61 to 80)",
+      "headRefName": "discrete-b14",
+      "mergedAt": "2026-12-07T15:45:40Z",
+      "mergedAtCST": "2026-12-07 09:45 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/375",
+      "agent": "claude",
+      "explanation": "This PR adds 20 discrete math explainers (b053, problems 61 to 80).",
+      "highlights": [
+        "This PR adds 20 discrete math explainers (b053, problems 61 to 80).",
+        "three-variable Karnaugh maps, including an unused bit",
+        "Kruskal's algorithm",
+        "linear congruences"
+      ]
+    },
+    {
+      "number": 374,
+      "title": "Card prerequisites, batch 3: Nos. 125 to 169",
+      "headRefName": "card-prereqs-b3",
+      "mergedAt": "2026-12-07T15:37:15Z",
+      "mergedAtCST": "2026-12-07 09:37 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/374",
+      "agent": "claude",
+      "explanation": "This PR adds card prerequisites for batch 3 (Nos. 125 to 169), in card-number order.",
+      "highlights": [
+        "This PR adds card prerequisites for batch 3 (Nos. 125 to 169), in card-number order.",
+        "23 cards are tagged, with 1 tag each: 1 high, 20 medium and 2 low. Learners see 21 of these cards.",
+        "22 cards have no prerequisite topic, each with a reason.",
+        "Tagged conservatively. Codex's reviews of batches 1 and 2 removed 12 tags that named a card's decisive step. In this batch, a card gets no topic when its named tool is also its decisive step: the Pythagorean setups (Nos. 141 to 143), the combinations and sy…"
+      ]
+    }
+  ],
   "invariantsG": [
     {
       "id": "G1",
@@ -722,6 +1326,41 @@
       "status": "Counterexample Fixed (Draft PR)",
       "risk": "Medium",
       "prNumber": 418
+    },
+    {
+      "id": "G8",
+      "title": "`hoursText(h)` minute-rounding canonicalization",
+      "status": "In Progress",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G9",
+      "title": "Make 24 rational canonicalization and solver soundness",
+      "status": "In Progress",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G10",
+      "title": "Gem Board neighbor bounds and collapse integrity",
+      "status": "In Progress",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G11",
+      "title": "Explainer `Kit.steps` and `Kit.fmt` safety",
+      "status": "In Progress",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G12",
+      "title": "Learner profile scope isolation",
+      "status": "In Progress",
+      "risk": "Medium",
+      "prNumber": null
     }
   ],
   "otherPRs": {
@@ -750,7 +1389,14 @@
         "mergedAt": "2026-12-10T17:37:01Z",
         "mergedAtCST": "2026-12-10 11:37 CST",
         "url": "https://github.com/nuocmam/interesting-math-67/pull/408",
-        "agent": "other"
+        "agent": "other",
+        "explanation": "Record the 2026-12-10 owner decision for strict TypeScript checking with zero emit in intent/decisions.md.",
+        "highlights": [
+          "Record the 2026-12-10 owner decision for strict TypeScript checking with zero emit in intent/decisions.md.",
+          "Add pinned typescript (7.0.2) as a devDependency in package.json and package-lock.json, and allow it in test/agent-rules.test.mjs.",
+          "Update scripts/lint/no-comments.mjs (and test/no-comments.test.mjs) to allow only TypeScript JSDoc type-tag block comments while keeping prose comments banned.",
+          "Add tsconfig.base.json and four isolated configs: tsconfig.build.json, tsconfig.client.json, tsconfig.worker.json, and tsconfig.explainers.json."
+        ]
       }
     ]
   }

@@ -85,10 +85,43 @@
             <button type="button" role="tab" class="tab-btn" aria-selected="false" data-filter="neon">
               Neon
             </button>
+            <button type="button" role="tab" class="tab-btn" aria-selected="false" data-filter="previous-prs">
+              Previous PRs
+            </button>
           </div>
         </section>
 
         <section id="agents-container" class="agents-stack" aria-label="Agent details"></section>
+
+        <section class="panel" id="previous-prs-section" aria-labelledby="previous-prs-heading" hidden>
+          <div class="panel-head">
+            <div>
+              <h2 id="previous-prs-heading">Previous PRs — Explanations</h2>
+              <p class="panel-sub">
+                Plain-language summaries of recently merged pull requests on <code>main</code>, ordered newest first (times in CST).
+              </p>
+            </div>
+            <span class="badge badge-neutral" id="previous-prs-count">0 PRs</span>
+          </div>
+          <div class="prev-controls">
+            <div class="chip-group" role="group" aria-label="Filter previous PRs by agent">
+              <button type="button" class="chip-btn is-active" data-prev-agent="all">All</button>
+              <button type="button" class="chip-btn" data-prev-agent="codex">Codex</button>
+              <button type="button" class="chip-btn" data-prev-agent="claude">Claude</button>
+              <button type="button" class="chip-btn" data-prev-agent="other">Other</button>
+            </div>
+            <label class="search-wrap">
+              <span class="sr-only">Search previous PRs</span>
+              <input
+                type="search"
+                id="previous-prs-search"
+                class="search-input"
+                placeholder="Search PR #, title, branch, or explanation…"
+              />
+            </label>
+          </div>
+          <div id="previous-prs-list" class="prev-prs-list"></div>
+        </section>
 
         <section class="panel other-panel" id="other-section" hidden>
           <details>
