@@ -1,8 +1,8 @@
 {
   "repo": "nuocmam/interesting-math-67",
   "repoUrl": "https://github.com/nuocmam/interesting-math-67",
-  "lastUpdatedISO": "2026-12-11T14:11:14.839Z",
-  "lastUpdatedCST": "2026-12-11 08:11 CST",
+  "lastUpdatedISO": "2026-12-11T17:57:21.008Z",
+  "lastUpdatedCST": "2026-12-11 11:57 CST",
   "mainHead": {
     "sha": "91e93a4320",
     "timeCST": "2026-12-11 08:06 CST",
@@ -1337,7 +1337,7 @@
       "status": "Standing By",
       "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "Completed Goal 4 invariants G1–G35 (32 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38. Standing by for next invariant or gate slot.",
+      "currentTask": "Completed Goal 4 invariants G1–G35 (32 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G39, G40, G41. Standing by for next invariant or gate slot.",
       "claimedItems": [
         {
           "id": "Goal 4 G1",
@@ -1595,12 +1595,33 @@
           "id": "Goal 4 G37",
           "summary": "Design token CSS generation and ownership invariants (`src/build/tokens.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "Medium"
         },
         {
           "id": "Goal 4 G38",
           "summary": "First-idea storage and daily heart-contract invariants (`src/client/progress.js`)",
+          "prNumber": null,
+          "status": "Counterexample Fixed (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G39",
+          "summary": "Paper-tile generator safety and CSS fallback bounds (`src/client/paper.js`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G40",
+          "summary": "Client bundle assembly and page-data declaration invariants (`src/build/client-files.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G41",
+          "summary": "Shared HTML escaping and card/version URL invariants (`src/render/shared.mjs`)",
           "prNumber": null,
           "status": "Unstarted (Backlog)",
           "risk": "Medium"
@@ -2815,13 +2836,34 @@
     {
       "id": "G37",
       "title": "Design token CSS generation and ownership invariants (`src/build/tokens.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "Medium",
       "prNumber": null
     },
     {
       "id": "G38",
       "title": "First-idea storage and daily heart-contract invariants (`src/client/progress.js`)",
+      "status": "Counterexample Fixed (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G39",
+      "title": "Paper-tile generator safety and CSS fallback bounds (`src/client/paper.js`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G40",
+      "title": "Client bundle assembly and page-data declaration invariants (`src/build/client-files.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G41",
+      "title": "Shared HTML escaping and card/version URL invariants (`src/render/shared.mjs`)",
       "status": "Unstarted (Backlog)",
       "risk": "Medium",
       "prNumber": null
@@ -2835,7 +2877,7 @@
         "headRefName": "feat/type-safety-phase-1",
         "isDraft": false,
         "createdAtCST": "2026-12-10 15:59 CST",
-        "updatedAtCST": "2026-12-10 20:42 CST",
+        "updatedAtCST": "2026-12-11 08:22 CST",
         "checks": {
           "label": "Local gates only",
           "state": "none"
