@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agent Orchestration Architecture — interesting-math-67</title>
+    <meta
+      name="description"
+      content="Detailed architecture diagram of the autonomous multi-agent orchestration for nuocmam/interesting-math-67 (deck.grok.me)."
+    />
+    <style>
+      :root {
+        --bg: #0b0f17;
+        --surface: #121826;
+        --surface-subtle: #182032;
+        --surface-elevated: #1c263b;
+        --border: #243047;
+        --border-strong: #334361;
+        --text: #f1f5f9;
+        --text-muted: #94a3b8;
+        --link: #60a5fa;
+        --link-hover: #93c5fd;
+
+        --owner: #fde68a;
+        --relay: #38bdf8;
+        --orch: #2dd4bf;
+        --claude: #a5b4fc;
+        --claude-bg: rgba(99, 102, 241, 0.16);
+        --claude-border: rgba(165, 180, 252, 0.38);
+
+        --codex: #fbbf24;
+        --codex-bg: rgba(245, 158, 11, 0.15);
+        --codex-border: rgba(251, 191, 36, 0.38);
+
+        --neon: #34d399;
+        --neon-bg: rgba(16, 185, 129, 0.15);
+        --neon-border: rgba(52, 211, 153, 0.38);
+
+        --neon2: #38bdf8;
+        --neon2-bg: rgba(56, 189, 248, 0.14);
+        --neon2-border: rgba(56, 189, 248, 0.38);
+
+        --danger: #f87171;
+        --danger-bg: rgba(239, 68, 68, 0.14);
+        --danger-border: rgba(248, 113, 113, 0.38);
+
+        --radius: 14px;
+        --radius-sm: 9px;
+        --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+        --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background:
+          radial-gradient(circle at 15% -10%, rgba(45, 212, 191, 0.08), transparent 40%),
+          radial-gradient(circle at 85% 0%, rgba(99, 102, 241, 0.1), transparent 42%),
+          var(--bg);
+        color: var(--text);
+        font-family: var(--font-sans);
+        line-height: 1.55;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      a {
+        color: var(--link);
+        text-decoration: none;
+      }
+
+      a:hover,
+      a:focus-visible {
+        color: var(--link-hover);
+        text-decoration: underline;
+      }
+
+      code {
+        font-family: var(--font-mono);
+        font-size: 0.85em;
+        background: var(--surface-subtle);
+        border: 1px solid var(--border);
+        border-radius: 5px;
+        padding: 0.1em 0.35em;
+        color: #e2e8f0;
+      }
+
+      .page-shell {
+        max-width: 1220px;
+        margin: 0 auto;
+        padding: 1.5rem 1.25rem 3.5rem;
+      }
+
+      /* Header */
+      .site-header {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 1.25rem;
+        margin-bottom: 1.75rem;
+        padding-bottom: 1.25rem;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.45rem;
+        font-size: 0.78rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.07em;
+        color: var(--text-muted);
+        margin-bottom: 0.35rem;
+      }
+
+      .dot-live {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: #2dd4bf;
+        box-shadow: 0 0 0 3px rgba(45, 212, 191, 0.22);
+      }
+
+      .site-header h1 {
+        margin: 0;
+        font-size: clamp(1.5rem, 2.8vw, 2.15rem);
+        letter-spacing: -0.025em;
+        line-height: 1.18;
+      }
+
+      .subtitle {
+        margin: 0.45rem 0 0;
+        color: var(--text-muted);
+        font-size: 0.96rem;
+        max-width: 68ch;
+      }
+
+      .header-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.65rem;
+        align-items: center;
+      }
+
+      .nav-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        background: var(--surface);
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-sm);
+        padding: 0.6rem 0.95rem;
+        color: var(--text);
+        font-size: 0.88rem;
+        font-weight: 600;
+        transition: border-color 0.15s ease, background 0.15s ease;
+      }
+
+      .nav-pill:hover {
+        background: var(--surface-subtle);
+        border-color: var(--link);
+        color: var(--link-hover);
+        text-decoration: none;
+      }
+
+      /* Panels */
+      .panel {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 1.25rem;
+        margin-bottom: 1.35rem;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      }
+
+      .panel-head {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 0.75rem;
+        margin-bottom: 1rem;
+      }
+
+      .panel-head h2 {
+        margin: 0;
+        font-size: 1.15rem;
+        letter-spacing: -0.015em;
+      }
+
+      .panel-sub {
+        margin: 0.25rem 0 0;
+        color: var(--text-muted);
+        font-size: 0.9rem;
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        font-size: 0.76rem;
+        font-weight: 600;
+        padding: 0.24rem 0.62rem;
+        border-radius: 999px;
+        border: 1px solid var(--border-strong);
+        background: var(--surface-subtle);
+        color: var(--text-muted);
+        white-space: nowrap;
+      }
+
+      .badge-teal {
+        color: var(--orch);
+        background: rgba(45, 212, 191, 0.14);
+        border-color: rgba(45, 212, 191, 0.35);
+      }
+
+      .badge-danger {
+        color: var(--danger);
+        background: var(--danger-bg);
+        border-color: var(--danger-border);
+      }
+
+      /* SVG Container */
+      .diagram-scroll {
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        border-radius: 10px;
+        border: 1px solid var(--border);
+        background: #0d1320;
+      }
+
+      .diagram-scroll svg {
+        display: block;
+        width: 100%;
+        height: auto;
+        min-width: 740px;
+      }
+
+      .mobile-hint {
+        display: none;
+        margin: 0.55rem 0 0;
+        font-size: 0.78rem;
+        color: var(--text-muted);
+        text-align: right;
+      }
+
+      /* Grids */
+      .goals-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+        gap: 0.9rem;
+      }
+
+      .goal-card {
+        background: var(--surface-subtle);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-sm);
+        padding: 1rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.45rem;
+      }
+
+      .goal-num {
+        font-size: 0.73rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--orch);
+      }
+
+      .goal-card h3 {
+        margin: 0;
+        font-size: 1rem;
+        line-height: 1.3;
+      }
+
+      .goal-card p {
+        margin: 0;
+        font-size: 0.87rem;
+        color: var(--text-muted);
+      }
+
+      .goal-lead {
+        margin-top: auto;
+        padding-top: 0.5rem;
+        font-size: 0.78rem;
+        color: var(--text-muted);
+      }
+
+      .workers-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(255px, 1fr));
+        gap: 0.9rem;
+      }
+
+      .worker-card {
+        background: var(--surface-subtle);
+        border: 1px solid var(--border);
+        border-top-width: 3px;
+        border-radius: var(--radius-sm);
+        padding: 1rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.55rem;
+      }
+
+      .worker-card.claude { border-top-color: var(--claude); }
+      .worker-card.codex { border-top-color: var(--codex); }
+      .worker-card.neon { border-top-color: var(--neon); }
+      .worker-card.neon2 { border-top-color: var(--neon2); }
+
+      .worker-title {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 0.5rem;
+      }
+
+      .worker-title h3 {
+        margin: 0;
+        font-size: 1.02rem;
+      }
+
+      .tag {
+        font-size: 0.72rem;
+        font-weight: 600;
+        padding: 0.16rem 0.52rem;
+        border-radius: 999px;
+      }
+
+      .tag-claude { color: var(--claude); background: var(--claude-bg); border: 1px solid var(--claude-border); }
+      .tag-codex { color: var(--codex); background: var(--codex-bg); border: 1px solid var(--codex-border); }
+      .tag-neon { color: var(--neon); background: var(--neon-bg); border: 1px solid var(--neon-border); }
+      .tag-neon2 { color: var(--neon2); background: var(--neon2-bg); border: 1px solid var(--neon2-border); }
+
+      .worker-list {
+        margin: 0;
+        padding-left: 1.05rem;
+        font-size: 0.86rem;
+        color: var(--text-muted);
+        display: flex;
+        flex-direction: column;
+        gap: 0.3rem;
+      }
+
+      .worker-list strong {
+        color: var(--text);
+        font-weight: 600;
+      }
+
+      /* Two-column split for Guardrails & Rules */
+      .split-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 1rem;
+      }
+
+      .rule-box {
+        background: var(--surface-subtle);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-sm);
+        padding: 1rem 1.1rem;
+      }
+
+      .rule-box.danger {
+        border-color: var(--danger-border);
+        background: linear-gradient(180deg, rgba(239, 68, 68, 0.08), rgba(24, 32, 50, 0.95));
+      }
+
+      .rule-box h3 {
+        margin: 0 0 0.65rem;
+        font-size: 0.98rem;
+        display: flex;
+        align-items: center;
+        gap: 0.45rem;
+      }
+
+      .rule-box ul {
+        margin: 0;
+        padding-left: 1.15rem;
+        font-size: 0.87rem;
+        color: var(--text-muted);
+        display: flex;
+        flex-direction: column;
+        gap: 0.38rem;
+      }
+
+      .rule-box li strong {
+        color: var(--text);
+      }
+
+      /* Queue Pills */
+      .queue-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.5rem;
+        margin-top: 0.85rem;
+        padding: 0.8rem 0.95rem;
+        background: #0d1320;
+        border: 1px solid var(--border);
+        border-radius: var(--radius-sm);
+      }
+
+      .queue-step {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        padding: 0.34rem 0.7rem;
+        border-radius: 7px;
+        font-size: 0.82rem;
+        font-weight: 600;
+        background: var(--surface-subtle);
+        border: 1px solid var(--border-strong);
+      }
+
+      .queue-arrow {
+        color: var(--text-muted);
+        font-weight: 700;
+      }
+
+      /* Footer */
+      .site-footer {
+        margin-top: 2rem;
+        padding-top: 1.15rem;
+        border-top: 1px solid var(--border);
+        color: var(--text-muted);
+        font-size: 0.84rem;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 0.75rem;
+      }
+
+      @media (max-width: 780px) {
+        .page-shell {
+          padding: 1.1rem 0.85rem 2.5rem;
+        }
+        .panel {
+          padding: 1rem 0.85rem;
+        }
+        .mobile-hint {
+          display: block;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="header-main">
+          <div class="eyebrow">
+            <span class="dot-live" aria-hidden="true"></span>
+            Autonomous Agent Operations · Architecture
+          </div>
+          <h1>Agent Orchestration Map</h1>
+          <p class="subtitle">
+            End-to-end control loop, worktree isolation, exclusive gate queue, and human-in-the-loop
+            guardrails for
+            <a href="https://github.com/nuocmam/interesting-math-67" target="_blank" rel="noopener noreferrer">
+              nuocmam/interesting-math-67
+            </a>
+            (<code>deck.grok.me</code>).
+          </p>
+        </div>
+        <div class="header-actions">
+          <a class="nav-pill" href="../">← Back to Live Dashboard</a>
+        </div>
+      </header>
+
+      <!-- 1. Main Architecture Diagram -->
+      <section class="panel" aria-labelledby="arch-heading">
+        <div class="panel-head">
+          <div>
+            <h2 id="arch-heading">System Topology &amp; Control Loop</h2>
+            <p class="panel-sub">
+              <strong>Jack</strong> sets goals and owns final approvals; <strong>mini tmux</strong> relays reports and deploy pings;
+              <strong>neon3</strong> steers three coding workers plus the read-only dashboard agent.
+            </p>
+          </div>
+          <span class="badge badge-teal">2-Hour Check Cadence</span>
+        </div>
+
+        <div class="diagram-scroll" role="img" aria-label="Architecture diagram showing Jack, mini tmux relay, neon3 orchestrator, claude, codex, neon, neon2, claims.md, single gate slot, and live GitHub Pages.">
+          <svg viewBox="0 0 1120 820" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Helvetica, Arial, sans-serif">
+            <defs>
+              <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+                <circle cx="2" cy="2" r="1" fill="#1e293b" />
+              </pattern>
+              <linearGradient id="ownerGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#292112" />
+                <stop offset="100%" stop-color="#171d2c" />
+              </linearGradient>
+              <linearGradient id="relayGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#0f2336" />
+                <stop offset="100%" stop-color="#141c2c" />
+              </linearGradient>
+              <linearGradient id="orchGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#0d292a" />
+                <stop offset="100%" stop-color="#141e2e" />
+              </linearGradient>
+              <marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#60a5fa" />
+              </marker>
+              <marker id="arrowTeal" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2dd4bf" />
+              </marker>
+              <marker id="arrowAmber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#fbbf24" />
+              </marker>
+              <marker id="arrowViolet" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#c084fc" />
+              </marker>
+              <marker id="arrowSlate" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#94a3b8" />
+              </marker>
+            </defs>
+
+            <!-- Background -->
+            <rect width="1120" height="820" rx="10" fill="#0d1320" />
+            <rect width="1120" height="820" rx="10" fill="url(#dotGrid)" />
+
+            <!-- Tier labels (subtle left edge) -->
+            <text x="18" y="68" fill="#64748b" font-size="11" font-weight="700" letter-spacing="1.2">OWNER</text>
+            <text x="18" y="208" fill="#64748b" font-size="11" font-weight="700" letter-spacing="1.2">RELAY</text>
+            <text x="18" y="360" fill="#64748b" font-size="11" font-weight="700" letter-spacing="1.2">CONTROL</text>
+            <text x="18" y="458" fill="#64748b" font-size="11" font-weight="700" letter-spacing="1.2">WORKERS</text>
+            <text x="18" y="668" fill="#64748b" font-size="11" font-weight="700" letter-spacing="1.2">SHARED</text>
+
+            <!-- TIER 1: JACK -->
+            <rect x="330" y="24" width="420" height="80" rx="12" fill="url(#ownerGrad)" stroke="#fbbf24" stroke-width="1.8" />
+            <text x="540" y="54" text-anchor="middle" fill="#fde68a" font-size="17" font-weight="700">Jack — Owner &amp; Decision Maker</text>
+            <text x="540" y="76" text-anchor="middle" fill="#cbd5e1" font-size="12.5">Sets 4 standing goals · Decides FOR JACK questions</text>
+            <text x="540" y="93" text-anchor="middle" fill="#94a3b8" font-size="11.5">Sole authority for deploys, restarts, deps, paid CI &amp; branch cleanup</text>
+
+            <!-- Arrow: Jack <-> mini tmux -->
+            <line x1="540" y1="104" x2="540" y2="152" stroke="#fbbf24" stroke-width="1.8" marker-start="url(#arrowAmber)" marker-end="url(#arrowAmber)" />
+            <rect x="556" y="116" width="218" height="22" rx="6" fill="#121826" stroke="#334361" />
+            <text x="665" y="131" text-anchor="middle" fill="#e2e8f0" font-size="11">2h updates · FOR JACK / decisions</text>
+
+            <!-- TIER 2: MINI TMUX (RELAY) -->
+            <rect x="300" y="154" width="480" height="98" rx="12" fill="url(#relayGrad)" stroke="#38bdf8" stroke-width="1.8" />
+            <text x="540" y="183" text-anchor="middle" fill="#7dd3fc" font-size="16" font-weight="700">mini tmux — Grok Bot Relay</text>
+            <text x="540" y="205" text-anchor="middle" fill="#e2e8f0" font-size="12.5">Reads status.md every 2h · Relays updates &amp; FOR JACK to Jack</text>
+            <text x="540" y="224" text-anchor="middle" fill="#94a3b8" font-size="12">Sends deploy pings on merges · Stops steering coding workers</text>
+            <text x="540" y="241" text-anchor="middle" fill="#64748b" font-size="11">Provides weekly audit prompt on Monday Dec 14 after 6 AM CST</text>
+
+            <!-- Arrow: mini tmux -> deck.grok.me bot -->
+            <line x1="780" y1="203" x2="854" y2="203" stroke="#c084fc" stroke-width="1.8" marker-end="url(#arrowViolet)" />
+            <rect x="786" y="176" width="64" height="20" rx="5" fill="#121826" stroke="#334361" />
+            <text x="818" y="190" text-anchor="middle" fill="#d8b4fe" font-size="10.5" font-weight="600">Deploy ping</text>
+
+            <!-- DECK.GROK.ME DEPLOY BOT -->
+            <rect x="858" y="162" width="238" height="82" rx="12" fill="#1a162c" stroke="#c084fc" stroke-width="1.6" />
+            <text x="977" y="190" text-anchor="middle" fill="#e9d5ff" font-size="14.5" font-weight="700">deck.grok.me Bot</text>
+            <text x="977" y="211" text-anchor="middle" fill="#cbd5e1" font-size="12">Receives merge deploy pings</text>
+            <text x="977" y="229" text-anchor="middle" fill="#94a3b8" font-size="11.5">Handles production rollouts</text>
+
+            <!-- Arrow: neon3 -> mini tmux (via status.md) -->
+            <line x1="540" y1="304" x2="540" y2="255" stroke="#2dd4bf" stroke-width="1.8" marker-end="url(#arrowTeal)" />
+            <rect x="556" y="268" width="234" height="22" rx="6" fill="#121826" stroke="#2dd4bf" stroke-opacity="0.5" />
+            <text x="673" y="283" text-anchor="middle" fill="#99f6e4" font-size="11">Writes status.md (workers, merges, FOR JACK)</text>
+
+            <!-- TIER 3: NEON3 (ORCHESTRATOR) -->
+            <rect x="260" y="306" width="560" height="98" rx="12" fill="url(#orchGrad)" stroke="#2dd4bf" stroke-width="2" />
+            <text x="540" y="335" text-anchor="middle" fill="#5eead4" font-size="17" font-weight="700">neon3 — Orchestrator</text>
+            <text x="540" y="357" text-anchor="middle" fill="#e2e8f0" font-size="12.5">Checks claude, codex, neon &amp; neon2 every ≤2h · Captures pane before sending</text>
+            <text x="540" y="376" text-anchor="middle" fill="#cbd5e1" font-size="12">Keeps all 3 coding workers busy in parallel · Enforces single gate slot &amp; claims</text>
+            <text x="540" y="393" text-anchor="middle" fill="#94a3b8" font-size="11.5">Never touches grok session · Never approves prompts, force pushes, or deploys</text>
+
+            <!-- Control Bus from neon3 to 4 agents -->
+            <line x1="540" y1="404" x2="540" y2="436" stroke="#2dd4bf" stroke-width="1.8" />
+            <line x1="150" y1="436" x2="970" y2="436" stroke="#2dd4bf" stroke-width="1.8" />
+            <line x1="150" y1="436" x2="150" y2="464" stroke="#2dd4bf" stroke-width="1.8" marker-end="url(#arrowTeal)" />
+            <line x1="423" y1="436" x2="423" y2="464" stroke="#2dd4bf" stroke-width="1.8" marker-end="url(#arrowTeal)" />
+            <line x1="696" y1="436" x2="696" y2="464" stroke="#2dd4bf" stroke-width="1.8" marker-end="url(#arrowTeal)" />
+            <line x1="970" y1="436" x2="970" y2="464" stroke="#60a5fa" stroke-width="1.8" marker-end="url(#arrowBlue)" />
+
+            <rect x="200" y="424" width="212" height="22" rx="6" fill="#0d1320" stroke="#243047" />
+            <text x="306" y="439" text-anchor="middle" fill="#99f6e4" font-size="10.5">Steer when idle (chunks &lt;400 chars)</text>
+            <rect x="850" y="424" width="110" height="22" rx="6" fill="#0d1320" stroke="#243047" />
+            <text x="905" y="439" text-anchor="middle" fill="#93c5fd" font-size="10.5">Refresh if idle</text>
+
+            <!-- TIER 4: FOUR AGENTS -->
+            <!-- Card 1: claude -->
+            <rect x="24" y="468" width="252" height="158" rx="12" fill="#141a2e" stroke="#818cf8" stroke-width="1.8" />
+            <rect x="24" y="468" width="252" height="32" rx="12" fill="rgba(99,102,241,0.22)" />
+            <text x="40" y="489" fill="#c7d2fe" font-size="14.5" font-weight="700">claude</text>
+            <text x="260" y="489" text-anchor="end" fill="#a5b4fc" font-size="11" font-weight="600">Claude Code</text>
+            <text x="40" y="520" fill="#e2e8f0" font-size="12" font-weight="600">Lane:</text>
+            <text x="40" y="537" fill="#cbd5e1" font-size="11.5">• Phase 3 mistake-proofing roadmap</text>
+            <text x="40" y="554" fill="#cbd5e1" font-size="11.5">• Goal 1 speed &amp; no-comments sweep</text>
+            <text x="40" y="571" fill="#cbd5e1" font-size="11.5">• Approved explainer-gate-scope PR</text>
+            <line x1="40" y1="585" x2="260" y2="585" stroke="#243047" />
+            <text x="40" y="602" fill="#94a3b8" font-size="11">Worktrees: im67-* (feature branches)</text>
+            <text x="40" y="617" fill="#64748b" font-size="10.5">Session: default tmux · claude</text>
+
+            <!-- Card 2: codex -->
+            <rect x="297" y="468" width="252" height="158" rx="12" fill="#1d1a14" stroke="#fbbf24" stroke-width="1.8" />
+            <rect x="297" y="468" width="252" height="32" rx="12" fill="rgba(245,158,11,0.2)" />
+            <text x="313" y="489" fill="#fde68a" font-size="14.5" font-weight="700">codex</text>
+            <text x="533" y="489" text-anchor="end" fill="#fbbf24" font-size="11" font-weight="600">Codex</text>
+            <text x="313" y="520" fill="#e2e8f0" font-size="12" font-weight="600">Lane:</text>
+            <text x="313" y="537" fill="#cbd5e1" font-size="11.5">• Goal 3 bug → property tests</text>
+            <text x="313" y="554" fill="#cbd5e1" font-size="11.5">• Goal 2 dead/duplicate code pruning</text>
+            <text x="313" y="571" fill="#cbd5e1" font-size="11.5">• Phase 2/3 items &amp; read-only reviews</text>
+            <line x1="313" y1="585" x2="533" y2="585" stroke="#243047" />
+            <text x="313" y="602" fill="#94a3b8" font-size="11">Worktrees: im67-codex · codex/*</text>
+            <text x="313" y="617" fill="#64748b" font-size="10.5">Session: default tmux · codex</text>
+
+            <!-- Card 3: neon -->
+            <rect x="570" y="468" width="252" height="158" rx="12" fill="#10201d" stroke="#34d399" stroke-width="1.8" />
+            <rect x="570" y="468" width="252" height="32" rx="12" fill="rgba(16,185,129,0.2)" />
+            <text x="586" y="489" fill="#a7f3d0" font-size="14.5" font-weight="700">neon</text>
+            <text x="806" y="489" text-anchor="end" fill="#34d399" font-size="11" font-weight="600">Antigravity</text>
+            <text x="586" y="520" fill="#e2e8f0" font-size="12" font-weight="600">Lane:</text>
+            <text x="586" y="537" fill="#cbd5e1" font-size="11.5">• Goal 4 implicit invariants</text>
+            <text x="586" y="554" fill="#cbd5e1" font-size="11.5">• Section G (invariants-candidates)</text>
+            <text x="586" y="571" fill="#cbd5e1" font-size="11.5">• Prove invariants or fix counterex.</text>
+            <line x1="586" y1="585" x2="806" y2="585" stroke="#243047" />
+            <text x="586" y="602" fill="#94a3b8" font-size="11">Worktree: im67-neon · neon/*</text>
+            <text x="586" y="617" fill="#64748b" font-size="10.5">Session: dedicated tmux socket · neon</text>
+
+            <!-- Card 4: neon2 -->
+            <rect x="844" y="468" width="252" height="158" rx="12" fill="#101d2d" stroke="#38bdf8" stroke-width="1.8" />
+            <rect x="844" y="468" width="252" height="32" rx="12" fill="rgba(56,189,248,0.18)" />
+            <text x="860" y="489" fill="#bae6fd" font-size="14.5" font-weight="700">neon2</text>
+            <text x="1080" y="489" text-anchor="end" fill="#38bdf8" font-size="11" font-weight="600">Dashboard Agent</text>
+            <text x="860" y="520" fill="#e2e8f0" font-size="12" font-weight="600">Role:</text>
+            <text x="860" y="537" fill="#cbd5e1" font-size="11.5">• Runs refresh-and-push.sh on check</text>
+            <text x="860" y="554" fill="#cbd5e1" font-size="11.5">• Read-only against repo &amp; tmux</text>
+            <text x="860" y="571" fill="#cbd5e1" font-size="11.5">• Enforces public-safety scanner</text>
+            <line x1="860" y1="585" x2="1080" y2="585" stroke="#243047" />
+            <text x="860" y="602" fill="#94a3b8" font-size="11">Repo: nuocmam/agents-dashboard</text>
+            <text x="860" y="617" fill="#64748b" font-size="10.5">Session: default tmux · neon2</text>
+
+            <!-- Lower bus connecting coding workers to Shared Layer -->
+            <line x1="150" y1="626" x2="150" y2="652" stroke="#94a3b8" stroke-width="1.6" />
+            <line x1="423" y1="626" x2="423" y2="652" stroke="#94a3b8" stroke-width="1.6" />
+            <line x1="696" y1="626" x2="696" y2="652" stroke="#94a3b8" stroke-width="1.6" />
+            <line x1="150" y1="652" x2="696" y2="652" stroke="#94a3b8" stroke-width="1.6" />
+            <line x1="214" y1="652" x2="214" y2="678" stroke="#94a3b8" stroke-width="1.6" marker-end="url(#arrowSlate)" />
+            <line x1="624" y1="652" x2="624" y2="678" stroke="#fbbf24" stroke-width="1.6" marker-end="url(#arrowAmber)" />
+
+            <!-- Arrow neon2 -> GitHub Pages -->
+            <line x1="970" y1="626" x2="970" y2="678" stroke="#60a5fa" stroke-width="1.8" marker-end="url(#arrowBlue)" />
+
+            <!-- TIER 5: SHARED COORDINATION LAYER -->
+            <!-- Shared claims.md -->
+            <rect x="24" y="680" width="380" height="114" rx="12" fill="#141b2d" stroke="#818cf8" stroke-width="1.5" />
+            <text x="42" y="707" fill="#c7d2fe" font-size="14.5" font-weight="700">Shared claims.md Backlogs</text>
+            <text x="42" y="730" fill="#cbd5e1" font-size="12">• Each worker keeps ≥3 claimed unstarted items</text>
+            <text x="42" y="749" fill="#cbd5e1" font-size="12">• Nobody takes an item claimed by another worker</text>
+            <text x="42" y="768" fill="#94a3b8" font-size="11.5">• Logs gate-slot reservations, releases &amp; merges</text>
+            <text x="42" y="784" fill="#64748b" font-size="11">• Repo: interesting-math-67 (im67-rewrite-tools)</text>
+
+            <!-- Exclusive Single Gate Slot -->
+            <rect x="424" y="680" width="400" height="114" rx="12" fill="#1b1815" stroke="#fbbf24" stroke-width="1.5" />
+            <text x="442" y="707" fill="#fde68a" font-size="14.5" font-weight="700">Exclusive Single Gate Slot &amp; Queue</text>
+            <text x="442" y="730" fill="#cbd5e1" font-size="12">• Only ONE full gate run on the machine at a time</text>
+            <text x="442" y="749" fill="#cbd5e1" font-size="12">• check, lint &amp; builds run in parallel (avoid heavy load)</text>
+            <text x="442" y="768" fill="#fbbf24" font-size="11.5" font-weight="600">Queue: Claude PRs → Codex #405 → Neon drafts → New</text>
+            <text x="442" y="784" fill="#64748b" font-size="11">Nightly gate run stays off · #410 untouched</text>
+
+            <!-- Live GitHub Pages -->
+            <rect x="844" y="680" width="252" height="114" rx="12" fill="#101d2d" stroke="#38bdf8" stroke-width="1.5" />
+            <text x="862" y="707" fill="#bae6fd" font-size="14.5" font-weight="700">Live GitHub Pages</text>
+            <text x="862" y="730" fill="#cbd5e1" font-size="12">• Agents Task Dashboard</text>
+            <text x="862" y="749" fill="#cbd5e1" font-size="12">• Orchestration Map (this page)</text>
+            <text x="862" y="768" fill="#94a3b8" font-size="11.5">• Public &amp; scanned before push</text>
+            <text x="862" y="784" fill="#64748b" font-size="11">nuocmam.github.io/agents-dashboard</text>
+          </svg>
+        </div>
+        <p class="mobile-hint">Swipe horizontally to inspect the full diagram →</p>
+      </section>
+
+      <!-- 2. PR Lifecycle & Gate Queue -->
+      <section class="panel" aria-labelledby="flow-heading">
+        <div class="panel-head">
+          <div>
+            <h2 id="flow-heading">PR Lifecycle &amp; Gate Queue</h2>
+            <p class="panel-sub">
+              Every PR requires a learner-facing <strong>What's New</strong> entry and <strong>zero code comments</strong>.
+              Workers self-merge only when every gate passes and <code>main</code> has not moved.
+            </p>
+          </div>
+          <span class="badge">1 Full Gate Run at a Time</span>
+        </div>
+
+        <div class="diagram-scroll" role="img" aria-label="Six-step pull request flow: Claim, Local Checks, Draft PR, Single Gate Slot, Self-Merge, and Deploy Ping.">
+          <svg viewBox="0 0 1120 154" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Helvetica, Arial, sans-serif">
+            <defs>
+              <marker id="flowArr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
+                <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#60a5fa" />
+              </marker>
+            </defs>
+            <rect width="1120" height="154" rx="10" fill="#0d1320" />
+
+            <!-- Step 1 -->
+            <rect x="16" y="20" width="160" height="114" rx="10" fill="#151d30" stroke="#818cf8" stroke-width="1.5" />
+            <text x="30" y="42" fill="#a5b4fc" font-size="11" font-weight="700">STEP 1</text>
+            <text x="30" y="63" fill="#f1f5f9" font-size="14" font-weight="700">Claim Item</text>
+            <text x="30" y="84" fill="#94a3b8" font-size="11.5">Add to claims.md</text>
+            <text x="30" y="101" fill="#94a3b8" font-size="11.5">Keep ≥3 unstarted</text>
+            <text x="30" y="118" fill="#64748b" font-size="11">No overlap allowed</text>
+
+            <line x1="176" y1="77" x2="200" y2="77" stroke="#60a5fa" stroke-width="1.8" marker-end="url(#flowArr)" />
+
+            <!-- Step 2 -->
+            <rect x="202" y="20" width="160" height="114" rx="10" fill="#151d30" stroke="#38bdf8" stroke-width="1.5" />
+            <text x="216" y="42" fill="#7dd3fc" font-size="11" font-weight="700">STEP 2</text>
+            <text x="216" y="63" fill="#f1f5f9" font-size="14" font-weight="700">Local Check</text>
+            <text x="216" y="84" fill="#94a3b8" font-size="11.5">check, lint &amp; build</text>
+            <text x="216" y="101" fill="#94a3b8" font-size="11.5">+ What's New entry</text>
+            <text x="216" y="118" fill="#64748b" font-size="11">Zero code comments</text>
+
+            <line x1="362" y1="77" x2="386" y2="77" stroke="#60a5fa" stroke-width="1.8" marker-end="url(#flowArr)" />
+
+            <!-- Step 3 -->
+            <rect x="388" y="20" width="160" height="114" rx="10" fill="#151d30" stroke="#34d399" stroke-width="1.5" />
+            <text x="402" y="42" fill="#6ee7b7" font-size="11" font-weight="700">STEP 3</text>
+            <text x="402" y="63" fill="#f1f5f9" font-size="14" font-weight="700">Draft / Open PR</text>
+            <text x="402" y="84" fill="#94a3b8" font-size="11.5">Push isolated branch</text>
+            <text x="402" y="101" fill="#94a3b8" font-size="11.5">Join gate queue</text>
+            <text x="402" y="118" fill="#64748b" font-size="11">Start next claim</text>
+
+            <line x1="548" y1="77" x2="572" y2="77" stroke="#60a5fa" stroke-width="1.8" marker-end="url(#flowArr)" />
+
+            <!-- Step 4 -->
+            <rect x="574" y="20" width="160" height="114" rx="10" fill="#1e1a13" stroke="#fbbf24" stroke-width="1.7" />
+            <text x="588" y="42" fill="#fde68a" font-size="11" font-weight="700">STEP 4</text>
+            <text x="588" y="63" fill="#f1f5f9" font-size="14" font-weight="700">Full Gates</text>
+            <text x="588" y="84" fill="#cbd5e1" font-size="11.5">Exclusive machine slot</text>
+            <text x="588" y="101" fill="#94a3b8" font-size="11.5">Sync main before run</text>
+            <text x="588" y="118" fill="#64748b" font-size="11">Browser + explainers</text>
+
+            <line x1="734" y1="77" x2="758" y2="77" stroke="#60a5fa" stroke-width="1.8" marker-end="url(#flowArr)" />
+
+            <!-- Step 5 -->
+            <rect x="760" y="20" width="160" height="114" rx="10" fill="#10211d" stroke="#2dd4bf" stroke-width="1.5" />
+            <text x="774" y="42" fill="#5eead4" font-size="11" font-weight="700">STEP 5</text>
+            <text x="774" y="63" fill="#f1f5f9" font-size="14" font-weight="700">Self-Merge</text>
+            <text x="774" y="84" fill="#cbd5e1" font-size="11.5">Every gate PASSED</text>
+            <text x="774" y="101" fill="#94a3b8" font-size="11.5">main still unchanged</text>
+            <text x="774" y="118" fill="#64748b" font-size="11">Release slot in claims</text>
+
+            <line x1="920" y1="77" x2="944" y2="77" stroke="#60a5fa" stroke-width="1.8" marker-end="url(#flowArr)" />
+
+            <!-- Step 6 -->
+            <rect x="946" y="20" width="158" height="114" rx="10" fill="#1b162d" stroke="#c084fc" stroke-width="1.5" />
+            <text x="960" y="42" fill="#e9d5ff" font-size="11" font-weight="700">STEP 6</text>
+            <text x="960" y="63" fill="#f1f5f9" font-size="14" font-weight="700">Deploy Ping</text>
+            <text x="960" y="84" fill="#cbd5e1" font-size="11.5">Logged in status.md</text>
+            <text x="960" y="101" fill="#94a3b8" font-size="11.5">mini tmux reads (2h)</text>
+            <text x="960" y="118" fill="#64748b" font-size="11">Pings deck.grok.me bot</text>
+          </svg>
+        </div>
+
+        <div class="queue-bar" aria-label="Gate queue priority order">
+          <span class="badge">Gate Queue Order</span>
+          <span class="queue-step" style="border-color: var(--claude-border); color: var(--claude);">1. Claude PRs (in order)</span>
+          <span class="queue-arrow" aria-hidden="true">→</span>
+          <span class="queue-step" style="border-color: var(--codex-border); color: var(--codex);">2. Codex #405 retry</span>
+          <span class="queue-arrow" aria-hidden="true">→</span>
+          <span class="queue-step" style="border-color: var(--neon-border); color: var(--neon);">3. Neon Goal 4 drafts</span>
+          <span class="queue-arrow" aria-hidden="true">→</span>
+          <span class="queue-step">4. New PRs</span>
+        </div>
+      </section>
+
+      <!-- 3. Four Standing Goals -->
+      <section class="panel" aria-labelledby="goals-heading">
+        <div class="panel-head">
+          <div>
+            <h2 id="goals-heading">Four Standing Goals</h2>
+            <p class="panel-sub">
+              Every task claimed by coding workers maps directly to Jack's four standing goals for <code>interesting-math-67</code>.
+            </p>
+          </div>
+          <span class="badge">No Invented Goals</span>
+        </div>
+
+        <div class="goals-grid">
+          <article class="goal-card">
+            <span class="goal-num">Goal 1</span>
+            <h3>Make It 100× Faster</h3>
+            <p>
+              Cut build, test, runtime, and gate-verification latency without sacrificing coverage
+              (including fast-feedback hooks and byte-identical explainer gate scoping).
+            </p>
+            <div class="goal-lead">Primary lane: <span class="tag tag-claude">claude</span></div>
+          </article>
+
+          <article class="goal-card">
+            <span class="goal-num">Goal 2</span>
+            <h3>Delete Half the Codebase</h3>
+            <p>
+              Audit whole-program reachability, dead exports, and duplicated helpers; prune aggressively
+              while proving generated site output and behavior stay unchanged.
+            </p>
+            <div class="goal-lead">Primary lane: <span class="tag tag-codex">codex</span></div>
+          </article>
+
+          <article class="goal-card">
+            <span class="goal-num">Goal 3</span>
+            <h3>Every Fixed Bug → Property Test</h3>
+            <p>
+              Audit merged fixes against <code>test/past-fixes-inventory.md</code> and convert uncovered
+              regressions into failing-first seeded property tests.
+            </p>
+            <div class="goal-lead">Primary lane: <span class="tag tag-codex">codex</span></div>
+          </article>
+
+          <article class="goal-card">
+            <span class="goal-num">Goal 4</span>
+            <h3>Find &amp; Prove Implicit Invariants</h3>
+            <p>
+              Discover unstated invariants across client and build code, record candidates in
+              <code>invariants-candidates.md</code>, and prove them or fix reproducible counterexamples.
+            </p>
+            <div class="goal-lead">Primary lane: <span class="tag tag-neon">neon</span></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. Worker Isolation & Lanes -->
+      <section class="panel" aria-labelledby="workers-heading">
+        <div class="panel-head">
+          <div>
+            <h2 id="workers-heading">Workers, Lanes &amp; Worktree Isolation</h2>
+            <p class="panel-sub">
+              Isolated worktrees and branch prefixes let three coding agents work in parallel without stepping on each other's files.
+            </p>
+          </div>
+        </div>
+
+        <div class="workers-grid">
+          <article class="worker-card claude">
+            <div class="worker-title">
+              <h3>claude</h3>
+              <span class="tag tag-claude">Claude Code</span>
+            </div>
+            <ul class="worker-list">
+              <li><strong>Lane:</strong> Phase 3 mistake-proofing roadmap, Goal 1 speed, no-comments sweep, approved explainer-gate-scope PR.</li>
+              <li><strong>Isolation:</strong> Dedicated <code>im67-*</code> worktrees and feature branches.</li>
+              <li><strong>Session:</strong> Default tmux server, session <code>claude</code>.</li>
+            </ul>
+          </article>
+
+          <article class="worker-card codex">
+            <div class="worker-title">
+              <h3>codex</h3>
+              <span class="tag tag-codex">Codex</span>
+            </div>
+            <ul class="worker-list">
+              <li><strong>Lane:</strong> Goal 3 property tests, Goal 2 pruning, Phase 2/3 items, read-only reviews, and <code>#405</code> gate retry.</li>
+              <li><strong>Isolation:</strong> Works only in <code>im67-codex</code> and <code>codex/*</code> worktrees/branches.</li>
+              <li><strong>Session:</strong> Default tmux server, session <code>codex</code>.</li>
+            </ul>
+          </article>
+
+          <article class="worker-card neon">
+            <div class="worker-title">
+              <h3>neon</h3>
+              <span class="tag tag-neon">Antigravity</span>
+            </div>
+            <ul class="worker-list">
+              <li><strong>Lane:</strong> Goal 4 invariants, Section G of <code>invariants-candidates.md</code> (G27+ and continuing).</li>
+              <li><strong>Isolation:</strong> Works only in <code>im67-neon</code> on <code>neon/*</code> branches.</li>
+              <li><strong>Session:</strong> Isolated dedicated tmux socket, session <code>neon</code>.</li>
+            </ul>
+          </article>
+
+          <article class="worker-card neon2">
+            <div class="worker-title">
+              <h3>neon2</h3>
+              <span class="tag tag-neon2">Dashboard Agent</span>
+            </div>
+            <ul class="worker-list">
+              <li><strong>Lane:</strong> Runs <code>refresh-and-push.sh</code> on every 2-hour check when idle; receives no other tasks.</li>
+              <li><strong>Isolation:</strong> Read-only on <code>interesting-math-67</code> and tmux; commits only to <code>agents-dashboard</code>.</li>
+              <li><strong>Session:</strong> Default tmux server, session <code>neon2</code>.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- 5. Guardrails & Human-in-the-Loop -->
+      <section class="panel" aria-labelledby="guardrails-heading">
+        <div class="panel-head">
+          <div>
+            <h2 id="guardrails-heading">Guardrails &amp; What Needs Jack</h2>
+            <p class="panel-sub">
+              Strict safety boundaries prevent autonomous drift, destructive git operations, or unapproved deploys.
+            </p>
+          </div>
+          <span class="badge badge-danger">Human-in-the-Loop Required</span>
+        </div>
+
+        <div class="split-grid">
+          <div class="rule-box danger">
+            <h3>Never Approve or Execute Without Jack</h3>
+            <ul>
+              <li><strong>Destructive git / data:</strong> No history rewrites, force pushes, or deleting branches, worktrees, or data.</li>
+              <li><strong>Production &amp; spending:</strong> No deploys/publishing, no paid CI or evals, and no new dependencies (only TypeScript approved).</li>
+              <li><strong>Agent lifecycle:</strong> Never approve permission prompts, restart/update/quit any agent, kill sessions, or send <code>/clear</code> or <code>/restart</code>.</li>
+              <li><strong>Session boundaries &amp; privacy:</strong> Never touch <code>grok</code> or unrelated sessions; never copy or relay PINs or secrets.</li>
+              <li><strong>Input safety:</strong> Always capture pane first; send nothing if a worker is active or has unsent text in its input box.</li>
+            </ul>
+          </div>
+
+          <div class="rule-box">
+            <h3>Held in <code>FOR JACK</code> (Owner Decisions)</h3>
+            <ul>
+              <li><strong>Product semantics:</strong> B1 daily hearts refill behavior when a learner's time zone changes.</li>
+              <li><strong>Content review:</strong> Low-confidence prerequisite tags on specific puzzle cards.</li>
+              <li><strong>Cleanup &amp; triage:</strong> Deleting old prerequisite worktrees and closing held PRs (e.g., <code>#386</code>).</li>
+              <li><strong>Maintenance &amp; billing:</strong> Restarting Claude Code for updates and deciding on paid GitHub Actions minutes.</li>
+              <li><strong>Scheduled handoffs:</strong> Weekly audit rerun prompt requested from mini tmux on Monday Dec 14 after 6 AM CST.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <span>
+          Orchestration architecture for <strong>nuocmam/interesting-math-67</strong> · Static public page (zero secrets, tokens, or local paths).
+        </span>
+        <a href="../">← Return to Agents Task Dashboard</a>
+      </footer>
+    </div>
+  </body>
+</html>
