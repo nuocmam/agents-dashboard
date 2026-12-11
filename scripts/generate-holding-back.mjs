@@ -22,6 +22,31 @@ const SECTION_DIR = path.join(ROOT_DIR, "holding-back");
 const INDEX_PATH = path.join(SECTION_DIR, "index.html");
 const VERSIONS_PATH = path.join(SECTION_DIR, "versions.json");
 const OUT_PATH = path.join(ROOT_DIR, "data", "holding-back.json");
+const VOTES_PATH = path.join(os.homedir(), "neon3-orchestrator", "votes.json");
+
+function readLatestVotes() {
+  if (!fs.existsSync(VOTES_PATH)) return null;
+  try {
+    const arr = JSON.parse(fs.readFileSync(VOTES_PATH, "utf8"));
+    if (!Array.isArray(arr) || !arr.length) return null;
+    const latest = arr[arr.length - 1];
+    const byRank = new Map();
+    for (const v of latest.votes || []) {
+      if (typeof v.rank === "number") {
+        byRank.set(v.rank, {
+          choice: v.choice || "",
+          priority: v.priority ?? null,
+        });
+      }
+    }
+    return {
+      submittedAtCST: latest.submittedAtCST || null,
+      byRank,
+    };
+  } catch {
+    return null;
+  }
+}
 
 function runReadOnly(cmd, args, maxBuffer = 50 * 1024 * 1024) {
   try {
@@ -385,17 +410,34 @@ function main() {
     },
   ];
 
+  const latestVotes = readLatestVotes();
+  for (const item of items) {
+    const v = latestVotes?.byRank.get(item.rank);
+    if (v && v.choice) {
+      item.jackVote = v.choice;
+      item.jackPriority = v.priority;
+      if (v.choice === "Delete" || v.choice === "Simplify") {
+        item.needsJack = false;
+        item.jackNote = `Approved by Jack (${latestVotes.submittedAtCST}): ${v.choice}${v.priority ? ` (P${v.priority})` : ""} — claimed in claims.md for ${item.owner}.`;
+      } else if (v.choice === "Keep") {
+        item.needsJack = false;
+        item.jackNote = `Kept by Jack (${latestVotes.submittedAtCST}) — dropped from removal list.`;
+      }
+    }
+  }
+
   const payload = {
     version: nextVersion,
     generatedAtCST: nowCST,
+    votesAppliedAtCST: latestVotes?.submittedAtCST || null,
     repo: REPO,
     repoUrl: `https://github.com/${REPO}`,
     mainHeadSha: mainHeadSha || "unknown",
     summary: {
       totalItems: items.length,
       topTenCount: 10,
-      deleteOrSimplify: items.filter((i) => i.verdict === "delete" || i.verdict === "simplify").length,
-      keepWithReason: items.filter((i) => i.verdict === "keep").length,
+      deleteOrSimplify: items.filter((i) => (i.jackVote ? i.jackVote === "Delete" || i.jackVote === "Simplify" : i.verdict === "delete" || i.verdict === "simplify")).length,
+      keepWithReason: items.filter((i) => (i.jackVote ? i.jackVote === "Keep" : i.verdict === "keep")).length,
       needsJackCount: items.filter((i) => i.needsJack).length,
       repoTotalMB: Number((totalBytes / 1048576).toFixed(2)),
       repoTotalFiles: totalFiles,

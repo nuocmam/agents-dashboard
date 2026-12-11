@@ -1,10 +1,15 @@
 {
-  "latest": 1,
+  "latest": 2,
   "versions": [
     {
       "version": 1,
       "updatedAtCST": "2026-12-11 07:06 CST",
       "note": "Initial friction audit of past decisions, features, repo size (663 MB), and measured gate stages; Top 10 ranked by payoff vs risk."
+    },
+    {
+      "version": 2,
+      "updatedAtCST": "2026-12-11 08:06 CST",
+      "note": "Applied Jack's 07:26 CST votes (6 Delete, 5 Simplify, 2 Keep) with verdicts and claimed owners; archived v1."
     }
   ],
   "section": "holding-back"

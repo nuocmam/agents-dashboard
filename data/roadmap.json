@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "generatedAtCST": "2026-12-11 06:47 CST",
+  "version": 3,
+  "generatedAtCST": "2026-12-11 08:06 CST",
   "repo": "nuocmam/interesting-math-67",
   "repoUrl": "https://github.com/nuocmam/interesting-math-67",
   "mainHead": {
@@ -8,17 +8,17 @@
     "atCST": "2026-12-11 06:00 CST"
   },
   "summary": {
-    "openPRs": 52,
-    "draftPRs": 33,
-    "readyOpenPRs": 19,
+    "openPRs": 55,
+    "draftPRs": 34,
+    "readyOpenPRs": 21,
     "mergedPRsSampled": 100,
     "testFilesOnMain": 270,
     "propertyTestFilesOnMain": 12,
     "siteFilesOnMain": 6006,
-    "sectionGTotal": 35,
-    "sectionGProven": 14,
-    "sectionGCountered": 17,
-    "sectionGUnstarted": 4
+    "sectionGTotal": 38,
+    "sectionGProven": 15,
+    "sectionGCountered": 20,
+    "sectionGUnstarted": 3
   },
   "standingGoals": [
     {
@@ -58,8 +58,9 @@
         "Skip explainers stage when built explainer pages & verifier equal main (#453, approved by Jack 05:43 CST)"
       ],
       "next": [
-        "Backlog 5: measure and cut smoke-offline timing (waits for free gate lock)",
-        "Drain queued tool PRs once #453 merges (~22 hours saved across Claude's 14 queued PRs)"
+        "Jack vote #2 (DELETE): replace full 5,969-file smoke-offline sweep on every PR with scoped/sampled check (extends Backlog 5)",
+        "Jack vote #3 (DELETE): skip 69,885-element contrast gate when HTML/CSS/tokens equal origin/main",
+        "Jack vote #5/#6/#12: scope whats-new.mjs to learner PRs, simplify committed site/ workflow, and remove/replace single gate lock (#387) once gate load drops"
       ],
       "prs": [
         {
@@ -134,8 +135,9 @@
         "Opening draft PRs for staged local cuts: SAT graph packing (~219 lines), SAT bounds checks (~430 lines), shared gcd (12 lines), duplicate SAT module"
       ],
       "next": [
-        "Full-site byte-diff verification (Backlog 18) and full gates after #405 & #450",
-        "Evaluate whether deeper structural consolidation of topic-problem generators can safely unlock larger reductions"
+        "Jack vote #4 (DELETE, in progress): replace 534.76 MB of committed JSON fixtures in test/fixtures/ with compact seeded generators / boundary fixtures (codex/delete-giant-fixtures)",
+        "Jack vote #9 (DELETE): remove 5 WebGL 3D backdrops (src/bg3d/*.frag) & backdrop test surface (Claude)",
+        "Jack vote #7/#8 (SIMPLIFY): consolidate SAT/probstat/ML duplicates & simplify legacy redirects + 200 frozen src/versions/ snapshots"
       ],
       "prs": [
         {
@@ -285,17 +287,17 @@
         },
         {
           "label": "Section G counterexamples found & fixed",
-          "value": "17 bugs reproduced & fixed in draft PRs",
+          "value": "20 bugs reproduced & fixed in draft PRs",
           "source": "invariants-candidates.md Section G"
         },
         {
           "label": "Section G invariants proven",
-          "value": "14 proven in draft PRs",
+          "value": "15 proven in draft PRs",
           "source": "invariants-candidates.md Section G"
         },
         {
           "label": "Section G unstarted backlog",
-          "value": "4 claimed unstarted (G32–G35)",
+          "value": "3 claimed unstarted (G36–G38)",
           "source": "invariants-candidates.md & claims.md"
         }
       ],
@@ -303,12 +305,12 @@
         "Sections A–F closed on main: A1 (#385), A2/A3 (#357), A4 (#353), C4/E1/E3 (#359), F2 (#373), F3 (#372), contracts (#395), summary (#383)"
       ],
       "inProgress": [
-        "31 Section G draft PRs open and queued for full gates (#409–#454: 17 counterexample fixes + 14 proofs)",
+        "35 Section G draft PRs open and queued for full gates (#409–#454: 20 counterexample fixes + 15 proofs)",
         "Active work on G31–G32 in im67-neon"
       ],
       "next": [
-        "G33–G35 (learner lock gating, gentler-card/choice-shuffle, progress summary bar bounds)",
-        "Scan remaining client/build modules to keep ≥3 unstarted claims ahead"
+        "G33–G36+ (learner lock gating, gentler-card/choice-shuffle, progress summary bar bounds)",
+        "Jack vote #10 (SIMPLIFY): verify two-tab linearizability once Claude consolidates localStorage into one atomic compare-and-merge store"
       ],
       "prs": [
         {
@@ -798,7 +800,7 @@
     "queueOrder": [
       "Claude PRs in order (#406, #407, #412, #413, #420–#448, #453)",
       "Codex #405 retry (two prior 90s explainers timeouts under load/low disk)",
-      "Neon Goal 4 drafts (31 open: #409–#454)",
+      "Neon Goal 4 drafts (35 open: #409–#454)",
       "New PRs (#450, staged Goal 2 cuts)"
     ]
   },
@@ -883,9 +885,14 @@
   ],
   "waitingOnJack": [
     {
-      "topic": "All 6 Previous Items Resolved (06:37 CST)",
-      "question": "Paid CI: NO (local-only) · #386: closed · im67-prereqs3/4: removed cleanly · 9 low card tags: decided by neon3 (4 keep, 5 revise) · B1 hearts refill: local day + 12h UTC guard assigned to Claude · Claude /restart: approved and queued once idle.",
-      "scope": "Cleared 2026-12-11"
+      "topic": "Stacked Rename PRs (#445, #448, #455, #457, #458, #460)",
+      "question": "Each of Claude's 6 stacked rename PRs needs a ~130-min full gate run on its own; approve running them through one combined gate run instead?",
+      "scope": "Gate Queue"
+    },
+    {
+      "topic": "Jack's 07:26 CST Votes Applied (11 Actionable, 2 Kept)",
+      "question": "All 6 Delete (#1–#4, #9, #12) and 5 Simplify (#5–#8, #10) votes are now claimed in claims.md for claude, codex, and neon; #11 (no-comments) and #13 (zero runtime deps) kept.",
+      "scope": "Applied 2026-12-11"
     },
     {
       "topic": "Next Scheduled Handoff (Mon Dec 14)",
@@ -1144,34 +1151,58 @@
     },
     {
       "id": "G32",
-      "pr": null,
-      "status": "unstarted",
+      "pr": 459,
+      "status": "countered",
       "title": "Class-mode toggle and progress-reset confirmation gating (src/client/play.js)",
-      "settle": "Seeded property in `test/reset-class.test.mjs`.",
+      "settle": "Counterexample reproduced, fixed in draft PR #459 (awaiting gates). `initReset` wrote `out.textContent` without checking `if (out)`, throwing `TypeError` and skipping `initProgressPage()` when `[data-reset-out]` was missing. Now guarded; regression test + two 200-run seeded properties pass (`test/reset-class.test.mjs`).",
       "risk": "Medium."
     },
     {
       "id": "G33",
-      "pr": null,
-      "status": "unstarted",
+      "pr": 406,
+      "status": "proven",
       "title": "Learner lock gating and path normalization (src/client/profiles.js)",
-      "settle": "Seeded property in `test/profiles-lock.test.mjs`.",
+      "settle": "Proven locally on `neon/g33-profiles-lock` (push held while #406 gates run). Seeded properties in `test/profiles-lock.test.mjs` verify `pinHash` 8-hex determinism, `profileById` prototype rejection, `lockOn` `?lock=1`/local-host rules (200 runs), `pageName` normalization (200 runs), and `logExplainer` malformed-URI safety.",
       "risk": "Medium."
     },
     {
       "id": "G34",
-      "pr": null,
-      "status": "unstarted",
+      "pr": 406,
+      "status": "countered",
       "title": "Gentler-card recommendation and choice-shuffle invariants (src/client/play.js)",
-      "settle": "Seeded property in `test/play-gentler-shuffle.test.mjs`.",
+      "settle": "Counterexamples reproduced, fixed locally on `neon/g34-gentler-shuffle` (push held while #406 gates run). Missing `[data-gentler-offer]` threw `TypeError` on wrong answers, and prototype keys (`toString`/`constructor`) matched `CARD_ROUTES` via `Object.prototype`. Now guarded with `!gentlerOffer` and `hasOwnProperty`; regression tests + two 150-run seeded properties pass (`test/play-gentler-shuffle.test.mjs`).",
       "risk": "Medium."
     },
     {
       "id": "G35",
+      "pr": 406,
+      "status": "countered",
+      "title": "Progress summary and bar-width bounds (src/client/progress.js)",
+      "settle": "Counterexamples reproduced, fixed locally on `neon/g35-progress-summary` (push held while #406 gates run). `fillScore` wrote `\"NaN%\"` on `t.total === 0`, and `initProgressPage` turned `data-nos=\"\"` into `[\"\"]` (adding a phantom card and `\"NaN%\"` width). Both guarded with `t.total ? ... : 0` and `.filter(Boolean)`; regression tests + two 150-run seeded properties pass (`test/progress-summary.test.mjs`).",
+      "risk": "Medium."
+    },
+    {
+      "id": "G36",
       "pr": null,
       "status": "unstarted",
-      "title": "Progress summary and bar-width bounds (src/client/progress.js)",
-      "settle": "Seeded property in `test/progress-summary.test.mjs`.",
+      "title": "Ambient canvas animation bounds and zero-viewport safety (src/client/ambient.js)",
+      "settle": "Seeded property in `test/ambient.test.mjs`.",
+      "risk": "Medium."
+    },
+    {
+      "id": "G37",
+      "pr": null,
+      "status": "unstarted",
+      "title": "Design token CSS generation and ownership invariants (src/build/tokens.mjs)",
+      "settle": "Seeded property in `test/tokens-invariants.test.mjs`.",
+      "risk": "Medium."
+    },
+    {
+      "id": "G38",
+      "pr": null,
+      "status": "unstarted",
+      "title": "First-idea storage and daily heart-contract invariants (src/client/progress.js)",
+      "settle": "Seeded property in `test/ideas-hearts.test.mjs`.",
       "risk": "Medium."
     }
   ]

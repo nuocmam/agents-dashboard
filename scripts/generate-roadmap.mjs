@@ -400,8 +400,9 @@ function main() {
           "Skip explainers stage when built explainer pages & verifier equal main (#453, approved by Jack 05:43 CST)",
         ],
         next: [
-          "Backlog 5: measure and cut smoke-offline timing (waits for free gate lock)",
-          "Drain queued tool PRs once #453 merges (~22 hours saved across Claude's 14 queued PRs)",
+          "Jack vote #2 (DELETE): replace full 5,969-file smoke-offline sweep on every PR with scoped/sampled check (extends Backlog 5)",
+          "Jack vote #3 (DELETE): skip 69,885-element contrast gate when HTML/CSS/tokens equal origin/main",
+          "Jack vote #5/#6/#12: scope whats-new.mjs to learner PRs, simplify committed site/ workflow, and remove/replace single gate lock (#387) once gate load drops",
         ],
         prs: [384, 392, 403, 453].map((n) => prRef(prMap, n)),
       },
@@ -444,8 +445,9 @@ function main() {
           "Opening draft PRs for staged local cuts: SAT graph packing (~219 lines), SAT bounds checks (~430 lines), shared gcd (12 lines), duplicate SAT module",
         ],
         next: [
-          "Full-site byte-diff verification (Backlog 18) and full gates after #405 & #450",
-          "Evaluate whether deeper structural consolidation of topic-problem generators can safely unlock larger reductions",
+          "Jack vote #4 (DELETE, in progress): replace 534.76 MB of committed JSON fixtures in test/fixtures/ with compact seeded generators / boundary fixtures (codex/delete-giant-fixtures)",
+          "Jack vote #9 (DELETE): remove 5 WebGL 3D backdrops (src/bg3d/*.frag) & backdrop test surface (Claude)",
+          "Jack vote #7/#8 (SIMPLIFY): consolidate SAT/probstat/ML duplicates & simplify legacy redirects + 200 frozen src/versions/ snapshots",
         ],
         prs: [367, 376, 399, 400].map((n) => prRef(prMap, n)),
       },
@@ -529,8 +531,8 @@ function main() {
           "Active work on G31–G32 in im67-neon",
         ],
         next: [
-          "G33–G35 (learner lock gating, gentler-card/choice-shuffle, progress summary bar bounds)",
-          "Scan remaining client/build modules to keep ≥3 unstarted claims ahead",
+          "G33–G36+ (learner lock gating, gentler-card/choice-shuffle, progress summary bar bounds)",
+          "Jack vote #10 (SIMPLIFY): verify two-tab linearizability once Claude consolidates localStorage into one atomic compare-and-merge store",
         ],
         prs: [357, 359, 373, 383, 385, 395, 409, 411, 414, 452, 454].map((n) => prRef(prMap, n)),
       },
@@ -635,9 +637,14 @@ function main() {
     ],
     waitingOnJack: [
       {
-        topic: "All 6 Previous Items Resolved (06:37 CST)",
-        question: "Paid CI: NO (local-only) · #386: closed · im67-prereqs3/4: removed cleanly · 9 low card tags: decided by neon3 (4 keep, 5 revise) · B1 hearts refill: local day + 12h UTC guard assigned to Claude · Claude /restart: approved and queued once idle.",
-        scope: "Cleared 2026-12-11",
+        topic: "Stacked Rename PRs (#445, #448, #455, #457, #458, #460)",
+        question: "Each of Claude's 6 stacked rename PRs needs a ~130-min full gate run on its own; approve running them through one combined gate run instead?",
+        scope: "Gate Queue",
+      },
+      {
+        topic: "Jack's 07:26 CST Votes Applied (11 Actionable, 2 Kept)",
+        question: "All 6 Delete (#1–#4, #9, #12) and 5 Simplify (#5–#8, #10) votes are now claimed in claims.md for claude, codex, and neon; #11 (no-comments) and #13 (zero runtime deps) kept.",
+        scope: "Applied 2026-12-11",
       },
       {
         topic: "Next Scheduled Handoff (Mon Dec 14)",

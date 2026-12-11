@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Engineering Roadmap (v2) — interesting-math-67</title>
+    <meta
+      name="description"
+      content="Live data-backed roadmap of the four standing goals, agent-mistake phases 1-3, gate bottleneck, milestones, and owner decisions for nuocmam/interesting-math-67."
+    />
+    <style>
+      :root {
+        --bg: #0b0f17;
+        --surface: #121826;
+        --surface-subtle: #182032;
+        --surface-deep: #0d1320;
+        --border: #243047;
+        --border-strong: #334361;
+        --text: #f1f5f9;
+        --text-muted: #94a3b8;
+        --text-dim: #64748b;
+        --link: #60a5fa;
+        --link-hover: #93c5fd;
+
+        --teal: #2dd4bf;
+        --teal-bg: rgba(45, 212, 191, 0.14);
+        --teal-border: rgba(45, 212, 191, 0.36);
+
+        --claude: #a5b4fc;
+        --claude-bg: rgba(99, 102, 241, 0.16);
+        --claude-border: rgba(165, 180, 252, 0.38);
+
+        --codex: #fbbf24;
+        --codex-bg: rgba(245, 158, 11, 0.15);
+        --codex-border: rgba(251, 191, 36, 0.38);
+
+        --neon: #34d399;
+        --neon-bg: rgba(16, 185, 129, 0.15);
+        --neon-border: rgba(52, 211, 153, 0.38);
+
+        --merged: #c084fc;
+        --merged-bg: rgba(168, 85, 247, 0.16);
+        --merged-border: rgba(192, 132, 252, 0.38);
+
+        --danger: #f87171;
+        --danger-bg: rgba(239, 68, 68, 0.14);
+        --danger-border: rgba(248, 113, 113, 0.38);
+
+        --radius: 14px;
+        --radius-sm: 9px;
+        --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+        --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background:
+          radial-gradient(circle at 12% -8%, rgba(45, 212, 191, 0.08), transparent 38%),
+          radial-gradient(circle at 88% 0%, rgba(168, 85, 247, 0.09), transparent 40%),
+          var(--bg);
+        color: var(--text);
+        font-family: var(--font-sans);
+        line-height: 1.55;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      a {
+        color: var(--link);
+        text-decoration: none;
+      }
+
+      a:hover,
+      a:focus-visible {
+        color: var(--link-hover);
+        text-decoration: underline;
+      }
+
+      code {
+        font-family: var(--font-mono);
+        font-size: 0.85em;
+        background: var(--surface-subtle);
+        border: 1px solid var(--border);
+        border-radius: 5px;
+        padding: 0.1em 0.35em;
+        color: #e2e8f0;
+      }
+
+      .page-shell {
+        max-width: 1220px;
+        margin: 0 auto;
+        padding: 1.5rem 1.25rem 3.5rem;
+      }
+
+      /* Header */
+      .site-header {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 1.25rem;
+        margin-bottom: 1.5rem;
+        padding-bottom: 1.25rem;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.45rem;
+        font-size: 0.78rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.07em;
+        color: var(--text-muted);
+        margin-bottom: 0.35rem;
+      }
+
+      .dot-live {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--teal);
+        box-shadow: 0 0 0 3px rgba(45, 212, 191, 0.22);
+      }
+
+      .site-header h1 {
+        margin: 0;
+        font-size: clamp(1.5rem, 2.8vw, 2.15rem);
+        letter-spacing: -0.025em;
+        line-height: 1.18;
+      }
+
+      .subtitle {
+        margin: 0.45rem 0 0;
+        color: var(--text-muted);
+        font-size: 0.95rem;
+        max-width: 68ch;
+      }
+
+      .header-right {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        gap: 0.65rem;
+      }
+
+      .nav-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.55rem;
+      }
+
+      .nav-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.45rem;
+        background: var(--surface);
+        border: 1px solid var(--border-strong);
+        border-radius: var(--radius-sm);
+        padding: 0.52rem 0.88rem;
+        color: var(--text);
+        font-size: 0.85rem;
+        font-weight: 600;
+        transition: border-color 0.15s ease, background 0.15s ease;
+      }
+
+      .nav-pill:hover {
+        background: var(--surface-subtle);
+        border-color: var(--link);
+        color: var(--link-hover);
+        text-decoration: none;
+      }
+
+      .meta-strip {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+        font-size: 0.78rem;
+        color: var(--text-muted);
+      }
+
+      .meta-chip {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        padding: 0.25rem 0.55rem;
+        font-variant-numeric: tabular-nums;
+      }
+
+      .ver-pill {
+        display: inline-block;
+        vertical-align: middle;
+        margin-left: 0.4rem;
+        font-family: var(--font-mono);
+        font-size: 0.78rem;
+        font-weight: 700;
+        padding: 0.18rem 0.55rem;
+        border-radius: 999px;
+        color: var(--teal);
+        background: var(--teal-bg);
+        border: 1px solid var(--teal-border);
+      }
+
+      /* KPI Grid */
+      .kpi-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+        gap: 0.85rem;
+        margin-bottom: 1.35rem;
+      }
+
+      .kpi-card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-sm);
+        padding: 0.95rem 1.05rem;
+      }
+
+      .kpi-label {
+        font-size: 0.74rem;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--text-muted);
+        font-weight: 600;
+      }
+
+      .kpi-value {
+        margin: 0.25rem 0 0.15rem;
+        font-size: 1.55rem;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        font-variant-numeric: tabular-nums;
+      }
+
+      .kpi-sub {
+        font-size: 0.8rem;
+        color: var(--text-muted);
+      }
+
+      /* Panels */
+      .panel {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 1.25rem;
+        margin-bottom: 1.35rem;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.24);
+      }
+
+      .panel-head {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 0.75rem;
+        margin-bottom: 1rem;
+      }
+
+      .panel-head h2 {
+        margin: 0;
+        font-size: 1.15rem;
+        letter-spacing: -0.015em;
+      }
+
+      .panel-sub {
+        margin: 0.25rem 0 0;
+        color: var(--text-muted);
+        font-size: 0.9rem;
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.35rem;
+        font-size: 0.75rem;
+        font-weight: 600;
+        padding: 0.22rem 0.6rem;
+        border-radius: 999px;
+        border: 1px solid var(--border-strong);
+        background: var(--surface-subtle);
+        color: var(--text-muted);
+        white-space: nowrap;
+      }
+
+      .badge-teal { color: var(--teal); background: var(--teal-bg); border-color: var(--teal-border); }
+      .badge-claude { color: var(--claude); background: var(--claude-bg); border-color: var(--claude-border); }
+      .badge-codex { color: var(--codex); background: var(--codex-bg); border-color: var(--codex-border); }
+      .badge-neon { color: var(--neon); background: var(--neon-bg); border-color: var(--neon-border); }
+      .badge-merged { color: var(--merged); background: var(--merged-bg); border-color: var(--merged-border); }
+      .badge-danger { color: var(--danger); background: var(--danger-bg); border-color: var(--danger-border); }
+
+      /* Goal Cards */
+      .goals-stack {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+        gap: 1rem;
+      }
+
+      .goal-card {
+        background: var(--surface-subtle);
+        border: 1px solid var(--border);
+        border-top-width: 3px;
+        border-radius: var(--radius-sm);
+        padding: 1.05rem 1.1rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+      }
+
+      .goal-card.owner-claude { border-top-color: var(--claude); }
+      .goal-card.owner-codex { border-top-color: var(--codex); }
+      .goal-card.owner-neon { border-top-color: var(--neon); }
+
+      .card-top {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 0.5rem;
+      }
+
+      .card-top h3 {
+        margin: 0;
+        font-size: 1.05rem;
+      }
+
+      .card-desc {
+        margin: 0;
+        font-size: 0.87rem;
+        color: var(--text-muted);
+      }
+
+      .measures-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.82rem;
+        background: var(--surface-deep);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        overflow: hidden;
+      }
+
+      .measures-table td {
+        padding: 0.45rem 0.65rem;
+        border-bottom: 1px solid var(--border);
+        vertical-align: top;
+      }
+
+      .measures-table tr:last-child td {
+        border-bottom: none;
+      }
+
+      .m-label {
+        color: var(--text-muted);
+        width: 40%;
+      }
+
+      .m-val {
+        color: var(--text);
+        font-weight: 600;
+      }
+
+      .m-src {
+        display: block;
+        font-weight: 400;
+        font-size: 0.74rem;
+        color: var(--text-dim);
+        margin-top: 0.1rem;
+      }
+
+      .lane-cols {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 0.65rem;
+      }
+
+      .lane-box {
+        background: rgba(11, 15, 23, 0.5);
+        border: 1px solid var(--border);
+        border-radius: 7px;
+        padding: 0.65rem 0.75rem;
+      }
+
+      .lane-box h4 {
+        margin: 0 0 0.4rem;
+        font-size: 0.73rem;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--text-muted);
+      }
+
+      .lane-box.done h4 { color: var(--neon); }
+      .lane-box.prog h4 { color: var(--codex); }
+      .lane-box.next h4 { color: var(--link); }
+
+      .lane-box ul {
+        margin: 0;
+        padding-left: 1rem;
+        font-size: 0.8rem;
+        color: #cbd5e1;
+        display: flex;
+        flex-direction: column;
+        gap: 0.3rem;
+      }
+
+      .pr-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.38rem;
+        margin-top: auto;
+        padding-top: 0.25rem;
+      }
+
+      .pr-chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.25rem;
+        font-family: var(--font-mono);
+        font-size: 0.75rem;
+        font-weight: 600;
+        padding: 0.18rem 0.5rem;
+        border-radius: 6px;
+        border: 1px solid var(--border-strong);
+        background: var(--surface);
+        color: var(--text);
+      }
+
+      .pr-chip.merged {
+        color: var(--merged);
+        background: var(--merged-bg);
+        border-color: var(--merged-border);
+      }
+
+      .pr-chip.open {
+        color: var(--neon);
+        background: var(--neon-bg);
+        border-color: var(--neon-border);
+      }
+
+      .pr-chip.draft {
+        color: var(--text-muted);
+        background: rgba(148, 163, 184, 0.12);
+        border-color: var(--border-strong);
+      }
+
+      /* Phases */
+      .phases-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 1rem;
+      }
+
+      .phase-card {
+        background: var(--surface-subtle);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-sm);
+        padding: 1rem 1.05rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.65rem;
+      }
+
+      /* Bottleneck SVG & Queue */
+      .diagram-scroll {
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        border-radius: 10px;
+        border: 1px solid var(--border);
+        background: var(--surface-deep);
+        margin-bottom: 0.9rem;
+      }
+
+      .diagram-scroll svg {
+        display: block;
+        width: 100%;
+        height: auto;
+        min-width: 680px;
+      }
+
+      .queue-list {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.75rem 0.9rem;
+        background: var(--surface-deep);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-sm);
+      }
+
+      .queue-item {
+        font-size: 0.81rem;
+        font-weight: 600;
+        padding: 0.3rem 0.65rem;
+        border-radius: 7px;
+        background: var(--surface-subtle);
+        border: 1px solid var(--border-strong);
+      }
+
+      /* Section G Grid */
+      .inv-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(215px, 1fr));
+        gap: 0.55rem;
+      }
+
+      .inv-chip {
+        background: var(--surface-subtle);
+        border: 1px solid var(--border);
+        border-left-width: 3px;
+        border-radius: 7px;
+        padding: 0.5rem 0.65rem;
+        font-size: 0.79rem;
+        display: flex;
+        flex-direction: column;
+        gap: 0.2rem;
+      }
+
+      .inv-chip.countered { border-left-color: var(--danger); }
+      .inv-chip.proven { border-left-color: var(--neon); }
+      .inv-chip.unstarted { border-left-color: var(--text-dim); opacity: 0.85; }
+
+      .inv-head {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 0.4rem;
+        font-weight: 700;
+      }
+
+      .inv-title {
+        color: var(--text-muted);
+        font-size: 0.76rem;
+        line-height: 1.35;
+      }
+
+      /* Timeline */
+      .timeline {
+        position: relative;
+        padding-left: 1.4rem;
+        border-left: 2px solid var(--border-strong);
+        display: flex;
+        flex-direction: column;
+        gap: 0.9rem;
+      }
+
+      .tl-item {
+        position: relative;
+        background: var(--surface-subtle);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 0.7rem 0.9rem;
+      }
+
+      .tl-item::before {
+        content: "";
+        position: absolute;
+        left: -1.82rem;
+        top: 0.95rem;
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: var(--teal);
+        border: 2px solid var(--bg);
+      }
+
+      .tl-date {
+        font-family: var(--font-mono);
+        font-size: 0.76rem;
+        font-weight: 700;
+        color: var(--teal);
+      }
+
+      .tl-title {
+        margin: 0.2rem 0 0.45rem;
+        font-size: 0.9rem;
+        font-weight: 600;
+      }
+
+      /* Waiting on Jack */
+      .jack-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+        gap: 0.85rem;
+      }
+
+      .jack-card {
+        background: linear-gradient(180deg, rgba(239, 68, 68, 0.08), rgba(24, 32, 50, 0.96));
+        border: 1px solid var(--danger-border);
+        border-radius: var(--radius-sm);
+        padding: 0.9rem 1rem;
+      }
+
+      .jack-card h3 {
+        margin: 0 0 0.3rem;
+        font-size: 0.95rem;
+        display: flex;
+        justify-content: space-between;
+        gap: 0.5rem;
+        align-items: center;
+      }
+
+      .jack-card p {
+        margin: 0;
+        font-size: 0.85rem;
+        color: #cbd5e1;
+      }
+
+      .site-footer {
+        margin-top: 2rem;
+        padding-top: 1.15rem;
+        border-top: 1px solid var(--border);
+        color: var(--text-muted);
+        font-size: 0.83rem;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 0.75rem;
+      }
+
+      @media (max-width: 780px) {
+        .page-shell {
+          padding: 1.1rem 0.85rem 2.5rem;
+        }
+        .panel {
+          padding: 1rem 0.85rem;
+        }
+        .goals-stack {
+          grid-template-columns: 1fr;
+        }
+        .header-right {
+          align-items: flex-start;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="archive-banner" role="region" aria-label="Archived version notice" style="background:linear-gradient(90deg,rgba(245,158,11,0.18),rgba(180,83,9,0.22));border-bottom:1px solid rgba(251,191,36,0.45);color:#fde68a;padding:0.7rem 1.25rem;font-size:0.86rem;text-align:center;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Inter,Helvetica,Arial,sans-serif;">
+      <strong>Archived Version — v2 (2026-12-11 06:47 CST)</strong> · Historical snapshot for walkback.
+      <a href="../../" style="color:#93c5fd;font-weight:700;margin-left:0.55rem;text-decoration:underline;">View Latest →</a>
+      <span style="opacity:0.55;margin:0 0.4rem;">|</span>
+      <a href="../" style="color:#e2e8f0;text-decoration:underline;">All Previous Versions</a>
+    </div>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="header-main">
+          <div class="eyebrow">
+            <span class="dot-live" aria-hidden="true"></span>
+            Autonomous Agent Operations · Roadmap
+          </div>
+          <h1>Engineering Roadmap <span class="ver-pill">v2</span></h1>
+          <p class="subtitle">
+            Data-backed progress across Jack's four standing goals, agent-mistake phases 1–3,
+            the single gate-slot bottleneck, milestones, and owner decisions on
+            <a href="https://github.com/nuocmam/interesting-math-67" target="_blank" rel="noopener noreferrer">
+              nuocmam/interesting-math-67
+            </a>.
+          </p>
+        </div>
+        <div class="header-right">
+          <div class="nav-row">
+            <a class="nav-pill" href="../../../">← Live Dashboard</a>
+            <a class="nav-pill" href="../../../orchestration/">Orchestration Map →</a>
+            <a class="nav-pill" href="../holding-back/">Holding Us Back</a>
+            <a class="nav-pill" href="../">Previous versions</a>
+          </div>
+          <div class="meta-strip">
+            <span class="meta-chip">Version: <strong id="page-version">v2</strong></span>
+            <span class="meta-chip">Updated: <strong id="generated-at">2026-12-11 06:47 CST</strong></span>
+            <span class="meta-chip">main: <strong id="main-head">…</strong></span>
+          </div>
+        </div>
+      </header>
+
+      <main id="roadmap-root" aria-live="polite">
+        <section class="kpi-grid" id="kpi-grid" aria-label="Roadmap summary metrics"></section>
+
+        <section class="panel" aria-labelledby="goals-heading">
+          <div class="panel-head">
+            <div>
+              <h2 id="goals-heading">Four Standing Goals</h2>
+              <p class="panel-sub">
+                Honest, source-cited measures only — unknown or unmeasured targets are labeled explicitly.
+              </p>
+            </div>
+            <span class="badge badge-teal">Regenerable via scripts/generate-roadmap.mjs</span>
+          </div>
+          <div class="goals-stack" id="goals-container"></div>
+        </section>
+
+        <section class="panel" aria-labelledby="phases-heading">
+          <div class="panel-head">
+            <div>
+              <h2 id="phases-heading">Agent-Mistake Roadmap (Phases 1–3)</h2>
+              <p class="panel-sub">
+                Systemic safeguards so repeated agent mistakes become impossible or caught before gates.
+              </p>
+            </div>
+            <span class="badge badge-claude">Claude + Codex</span>
+          </div>
+          <div class="phases-grid" id="phases-container"></div>
+        </section>
+
+        <section class="panel" aria-labelledby="bottleneck-heading">
+          <div class="panel-head">
+            <div>
+              <h2 id="bottleneck-heading">Gate-Slot Bottleneck &amp; Approved Explainer-Skip Fix</h2>
+              <p class="panel-sub" id="bottleneck-sub"></p>
+            </div>
+            <span class="badge badge-codex" id="bottleneck-badge">Approved 2026-12-11 05:43 CST</span>
+          </div>
+          <div class="diagram-scroll" id="bottleneck-chart"></div>
+          <div class="queue-list" id="gate-queue-list"></div>
+        </section>
+
+        <section class="panel" aria-labelledby="section-g-heading">
+          <div class="panel-head">
+            <div>
+              <h2 id="section-g-heading">Goal 4 — Section G Invariant Ledger (Neon)</h2>
+              <p class="panel-sub">
+                Every candidate from <code>invariants-candidates.md</code> Section G: reproduced counterexamples fixed (red), proven invariants (green), and unstarted claims (slate).
+              </p>
+            </div>
+            <span class="badge badge-neon" id="section-g-badge">Loading…</span>
+          </div>
+          <div class="inv-grid" id="section-g-grid"></div>
+        </section>
+
+        <section class="panel" aria-labelledby="timeline-heading">
+          <div class="panel-head">
+            <div>
+              <h2 id="timeline-heading">Milestone Timeline (CST)</h2>
+              <p class="panel-sub">Key merged milestones and operational shifts from Dec 3 through today.</p>
+            </div>
+          </div>
+          <div class="timeline" id="timeline-list"></div>
+        </section>
+
+        <section class="panel" aria-labelledby="jack-heading">
+          <div class="panel-head">
+            <div>
+              <h2 id="jack-heading">Waiting on Jack (Owner Decisions)</h2>
+              <p class="panel-sub">
+                Held items that orchestrators and workers never decide autonomously.
+              </p>
+            </div>
+            <span class="badge badge-danger">Human Decision Required</span>
+          </div>
+          <div class="jack-grid" id="jack-grid"></div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>
+          Generated read-only from <code>claims.md</code>, <code>invariants-candidates.md</code>,
+          <code>past-fixes-inventory.md</code>, <code>goal2-prune-report.md</code>,
+          <code>reachability-prune-report.md</code>, <code>proposal-explainer-gate-scope.md</code>, and GitHub PR metadata.
+        </span>
+        <span>
+          <a href="../../../">Live Dashboard</a> · <a href="../../../orchestration/">Orchestration Map</a>
+        </span>
+      </footer>
+    </div>
+
+    <script type="module">
+      const esc = (s) =>
+        String(s ?? "")
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+
+      function ownerBadge(owner) {
+        if (owner === "claude") return `<span class="badge badge-claude">claude</span>`;
+        if (owner === "codex") return `<span class="badge badge-codex">codex</span>`;
+        if (owner === "neon") return `<span class="badge badge-neon">neon</span>`;
+        return `<span class="badge">${esc(owner)}</span>`;
+      }
+
+      function prChip(pr) {
+        const cls = pr.state === "merged" ? "merged" : pr.isDraft ? "draft" : "open";
+        const suffix = pr.state === "merged" ? "✓" : pr.isDraft ? "draft" : "open";
+        return `<a class="pr-chip ${cls}" href="${esc(pr.url)}" target="_blank" rel="noopener noreferrer" title="${esc(pr.title)}">#${pr.number} <span>${suffix}</span></a>`;
+      }
+
+      function renderKPIs(d) {
+        const s = d.summary;
+        const latestPass = d.bottleneck.recentRuns.filter((r) => r.result === "PASSED").slice(-1)[0];
+        const kpis = [
+          {
+            label: "Open PRs in Queue",
+            value: String(s.openPRs),
+            sub: `${s.readyOpenPRs} ready · ${s.draftPRs} draft`,
+          },
+          {
+            label: "Goal 4 Section G",
+            value: `${s.sectionGCountered + s.sectionGProven} / ${s.sectionGTotal}`,
+            sub: `${s.sectionGCountered} bugs fixed · ${s.sectionGProven} proven · ${s.sectionGUnstarted} next`,
+          },
+          {
+            label: "Test Files on main",
+            value: s.testFilesOnMain ? String(s.testFilesOnMain) : "Unknown",
+            sub: `${s.propertyTestFilesOnMain ?? "?"} property-*.test.mjs · ${s.siteFilesOnMain ?? "?"} built site files`,
+          },
+          {
+            label: "Latest Full Gate (#403)",
+            value: latestPass ? `${latestPass.minutes} min` : "Unknown",
+            sub: `~35 min projected for tool PRs after #453`,
+          },
+        ];
+        document.getElementById("kpi-grid").innerHTML = kpis
+          .map(
+            (k) => `
+          <article class="kpi-card">
+            <div class="kpi-label">${esc(k.label)}</div>
+            <div class="kpi-value">${esc(k.value)}</div>
+            <div class="kpi-sub">${esc(k.sub)}</div>
+          </article>`
+          )
+          .join("");
+      }
+
+      function renderGoals(d) {
+        document.getElementById("goals-container").innerHTML = d.standingGoals
+          .map((g) => {
+            const measures = g.measures
+              .map(
+                (m) => `
+              <tr>
+                <td class="m-label">${esc(m.label)}</td>
+                <td class="m-val">${esc(m.value)}<span class="m-src">Source: ${esc(m.source)}</span></td>
+              </tr>`
+              )
+              .join("");
+            const listHtml = (arr) =>
+              arr.length ? arr.map((x) => `<li>${esc(x)}</li>`).join("") : `<li>None currently</li>`;
+            return `
+            <article class="goal-card owner-${esc(g.owner)}">
+              <div class="card-top">
+                <h3>Goal ${g.number}: ${esc(g.title)}</h3>
+                ${ownerBadge(g.owner)}
+              </div>
+              <p class="card-desc">${esc(g.summary)}</p>
+              <table class="measures-table"><tbody>${measures}</tbody></table>
+              <div class="lane-cols">
+                <div class="lane-box done"><h4>Done</h4><ul>${listHtml(g.done)}</ul></div>
+                <div class="lane-box prog"><h4>In Progress</h4><ul>${listHtml(g.inProgress)}</ul></div>
+                <div class="lane-box next"><h4>Next</h4><ul>${listHtml(g.next)}</ul></div>
+              </div>
+              <div class="pr-row">${g.prs.map(prChip).join("")}</div>
+            </article>`;
+          })
+          .join("");
+      }
+
+      function renderPhases(d) {
+        document.getElementById("phases-container").innerHTML = d.mistakeRoadmap
+          .map((p) => {
+            const statusBadge =
+              p.status === "done"
+                ? `<span class="badge badge-neon">Complete</span>`
+                : `<span class="badge badge-codex">In Progress</span>`;
+            const section = (label, cls, items) =>
+              items.length
+                ? `<div class="lane-box ${cls}"><h4>${label}</h4><ul>${items.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`
+                : "";
+            return `
+            <article class="phase-card">
+              <div class="card-top">
+                <h3>${esc(p.phase)}: ${esc(p.title)}</h3>
+                <div style="display:flex;gap:0.35rem;flex-wrap:wrap;">${statusBadge}${ownerBadge(p.owner)}</div>
+              </div>
+              <p class="card-desc">${esc(p.summary)}</p>
+              ${section("Done (Merged)", "done", p.done)}
+              ${section("In Progress (Open PRs)", "prog", p.inProgress)}
+              ${section("Next", "next", p.next)}
+              <div class="pr-row">${p.prs.map(prChip).join("")}</div>
+            </article>`;
+          })
+          .join("");
+      }
+
+      function renderBottleneck(d) {
+        const b = d.bottleneck;
+        document.getElementById("bottleneck-sub").textContent = b.slotRule;
+        document.getElementById("bottleneck-badge").textContent = `Approved ${b.approvedAtCST}`;
+
+        const runs = b.recentRuns;
+        const maxMin = Math.max(140, ...runs.map((r) => r.minutes));
+        const barW = 540;
+        const scale = (m) => Math.round((m / maxMin) * barW);
+
+        const recentBars = runs
+          .map((r, i) => {
+            const y = 166 + i * 26;
+            const w = scale(r.minutes);
+            const color = r.result === "PASSED" ? "#34d399" : "#f87171";
+            const label = `${r.branch.replace(/^codex\//, "")} (${r.atCST.slice(5, 16)})`;
+            return `
+              <text x="18" y="${y + 13}" fill="#94a3b8" font-size="11">${esc(label.slice(0, 34))}</text>
+              <rect x="275" y="${y}" width="${w}" height="17" rx="4" fill="${color}" fill-opacity="0.82" />
+              <text x="${283 + w}" y="${y + 13}" fill="#e2e8f0" font-size="11" font-weight="600">${r.minutes}m ${r.result}</text>
+            `;
+          })
+          .join("");
+
+        const svgH = 180 + runs.length * 26;
+        const expW = scale(b.explainersMinutes);
+        const otherW = scale(b.fullRunMinutes - b.explainersMinutes);
+
+        document.getElementById("bottleneck-chart").innerHTML = `
+          <svg viewBox="0 0 920 ${svgH}" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, Helvetica, Arial, sans-serif">
+            <rect width="920" height="${svgH}" rx="10" fill="#0d1320" />
+            <text x="18" y="28" fill="#f1f5f9" font-size="13.5" font-weight="700">Full Gate Time Breakdown vs. Approved Explainer-Skip (#453)</text>
+
+            <text x="18" y="61" fill="#cbd5e1" font-size="11.5">Current tool PR (~130m)</text>
+            <rect x="275" y="46" width="${otherW}" height="22" rx="4" fill="#38bdf8" />
+            <rect x="${275 + otherW + 3}" y="46" width="${expW}" height="22" rx="4" fill="#f59e0b" />
+            <text x="${275 + otherW / 2}" y="61" text-anchor="middle" fill="#0b0f17" font-size="10.5" font-weight="700">35m</text>
+            <text x="${275 + otherW + 3 + expW / 2}" y="61" text-anchor="middle" fill="#0b0f17" font-size="10.5" font-weight="700">95m explainers (${b.explainersCount})</text>
+
+            <text x="18" y="96" fill="#cbd5e1" font-size="11.5">Tool PR after #453 (~35m)</text>
+            <rect x="275" y="81" width="${otherW}" height="22" rx="4" fill="#2dd4bf" />
+            <rect x="${275 + otherW + 3}" y="81" width="${expW}" height="22" rx="4" fill="none" stroke="#334361" stroke-dasharray="5 4" />
+            <text x="${275 + otherW / 2}" y="96" text-anchor="middle" fill="#0b0f17" font-size="10.5" font-weight="700">35m</text>
+            <text x="${275 + otherW + 3 + expW / 2}" y="96" text-anchor="middle" fill="#5eead4" font-size="10.5" font-weight="600">Skipped when byte-identical (~95m saved · ~22h on 14 PRs)</text>
+
+            <line x1="18" y1="126" x2="902" y2="126" stroke="#243047" />
+            <text x="18" y="150" fill="#f1f5f9" font-size="13" font-weight="700">Recent Logged Gate-Slot Runs (from claims.md)</text>
+            ${recentBars}
+          </svg>`;
+
+        document.getElementById("gate-queue-list").innerHTML =
+          `<span class="badge">Gate Queue</span>` +
+          b.queueOrder
+            .map(
+              (item, idx) =>
+                `<span class="queue-item">${idx + 1}. ${esc(item)}</span>` +
+                (idx < b.queueOrder.length - 1 ? `<span style="color:var(--text-muted)">→</span>` : "")
+            )
+            .join("");
+      }
+
+      function renderSectionG(d) {
+        const s = d.summary;
+        document.getElementById("section-g-badge").textContent =
+          `${s.sectionGCountered} fixed · ${s.sectionGProven} proven · ${s.sectionGUnstarted} next`;
+        document.getElementById("section-g-grid").innerHTML = d.sectionGDetail
+          .map((item) => {
+            const label =
+              item.status === "countered" ? "Fixed" : item.status === "proven" ? "Proven" : "Queued";
+            const prLink = item.pr
+              ? `<a href="${esc(d.repoUrl)}/pull/${item.pr}" target="_blank" rel="noopener noreferrer">#${item.pr}</a>`
+              : `<span style="color:var(--text-dim)">next</span>`;
+            return `
+            <div class="inv-chip ${item.status}">
+              <div class="inv-head">
+                <span>${esc(item.id)} · ${label}</span>
+                ${prLink}
+              </div>
+              <div class="inv-title">${esc(item.title)}</div>
+            </div>`;
+          })
+          .join("");
+      }
+
+      function renderTimeline(d) {
+        document.getElementById("timeline-list").innerHTML = d.timeline
+          .map((t) => {
+            const links = t.prs
+              .map(
+                (n) =>
+                  `<a class="pr-chip merged" href="${esc(d.repoUrl)}/pull/${n}" target="_blank" rel="noopener noreferrer">#${n}</a>`
+              )
+              .join("");
+            return `
+            <div class="tl-item">
+              <div class="tl-date">${esc(t.dateCST)} CST</div>
+              <div class="tl-title">${esc(t.title)}</div>
+              ${links ? `<div class="pr-row">${links}</div>` : ""}
+            </div>`;
+          })
+          .join("");
+      }
+
+      function renderJack(d) {
+        document.getElementById("jack-grid").innerHTML = d.waitingOnJack
+          .map(
+            (w) => `
+          <article class="jack-card">
+            <h3><span>${esc(w.topic)}</span><span class="badge">${esc(w.scope)}</span></h3>
+            <p>${esc(w.question)}</p>
+          </article>`
+          )
+          .join("");
+      }
+
+      async function boot() {
+        try {
+          const res = await fetch("./roadmap.json", { cache: "no-store" });
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          const d = await res.json();
+          document.getElementById("generated-at").textContent = d.generatedAtCST;
+          document.getElementById("main-head").textContent = `${d.mainHead.sha} (${d.mainHead.atCST})`;
+          renderKPIs(d);
+          renderGoals(d);
+          renderPhases(d);
+          renderBottleneck(d);
+          renderSectionG(d);
+          renderTimeline(d);
+          renderJack(d);
+        } catch (err) {
+          document.getElementById("roadmap-root").innerHTML = `<section class="panel"><p>Could not load roadmap data (${esc(err.message)}).</p></section>`;
+        }
+      }
+
+      boot();
+    </script>
+  </body>
+</html>

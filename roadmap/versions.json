@@ -1,6 +1,6 @@
 {
   "section": "roadmap",
-  "latest": 2,
+  "latest": 3,
   "versions": [
     {
       "version": 1,
@@ -11,6 +11,11 @@
       "version": 2,
       "updatedAtCST": "2026-12-11 06:47 CST",
       "note": "Added visible v2 version badge, CST timestamp, Previous versions archive link, automatic v1 self-contained archiving, and updated Waiting on Jack with Jack's 06:37 CST decisions."
+    },
+    {
+      "version": 3,
+      "updatedAtCST": "2026-12-11 08:06 CST",
+      "note": "Refreshed live PR/invariant counts and integrated Jack's 07:26 CST voted backlog items across Goals 1, 2, and 4; archived v2."
     }
   ]
 }

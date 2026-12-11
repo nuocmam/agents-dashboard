@@ -1,6 +1,6 @@
 {
   "section": "orchestration",
-  "latest": 2,
+  "latest": 3,
   "versions": [
     {
       "version": 1,
@@ -11,6 +11,11 @@
       "version": 2,
       "updatedAtCST": "2026-12-11 06:47 CST",
       "note": "Added visible v2 version badge, CST last-updated timestamp, Previous versions archive link, and automatic v1 snapshot archiving."
+    },
+    {
+      "version": 3,
+      "updatedAtCST": "2026-12-11 08:06 CST",
+      "note": "Synced v3 header cross-links including Holding Us Back audit page and refreshed CST timestamp; archived v2."
     }
   ]
 }

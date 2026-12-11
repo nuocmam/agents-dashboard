@@ -1,15 +1,16 @@
 {
-  "version": 1,
-  "generatedAtCST": "2026-12-11 07:06 CST",
+  "version": 2,
+  "generatedAtCST": "2026-12-11 08:06 CST",
+  "votesAppliedAtCST": "2026-12-11 07:26:02 CST",
   "repo": "nuocmam/interesting-math-67",
   "repoUrl": "https://github.com/nuocmam/interesting-math-67",
   "mainHeadSha": "99f025d01c",
   "summary": {
     "totalItems": 13,
     "topTenCount": 10,
-    "deleteOrSimplify": 10,
-    "keepWithReason": 3,
-    "needsJackCount": 4,
+    "deleteOrSimplify": 11,
+    "keepWithReason": 2,
+    "needsJackCount": 0,
     "repoTotalMB": 669.36,
     "repoTotalFiles": 25125
   },
@@ -161,10 +162,12 @@
       "source": "im67-rewrite-tools/proposal-explainer-gate-scope.md",
       "verdict": "simplify",
       "needsJack": false,
-      "jackNote": "Already approved by Jack on 2026-12-11 05:43 CST (#453 open).",
+      "jackNote": "Approved by Jack (2026-12-11 07:26:02 CST): Delete — claimed in claims.md for claude.",
       "blastRadius": "Low — skips only when site/, src/, vendor/, verifier, and browser scripts are byte-identical to origin/main; --all unchanged.",
       "proof": "Unit test in #453 proves a single changed byte forces a full explainer run and verifies the verifier imports nothing outside the checked list.",
-      "owner": "claude"
+      "owner": "claude",
+      "jackVote": "Delete",
+      "jackPriority": null
     },
     {
       "rank": 2,
@@ -181,7 +184,10 @@
       "needsJack": false,
       "blastRadius": "Low–Medium — keep full 5,969-file sweep for --all and offline/worker/build PRs; run sampled card set + manifest contract on ordinary PRs.",
       "proof": "test/offline.test.mjs + test/offline-smoke-state.test.mjs + differential run confirming identical failure detection on worker/cache mutations.",
-      "owner": "claude (Backlog 5)"
+      "owner": "claude (Backlog 5)",
+      "jackVote": "Delete",
+      "jackPriority": null,
+      "jackNote": "Approved by Jack (2026-12-11 07:26:02 CST): Delete — claimed in claims.md for claude (Backlog 5)."
     },
     {
       "rank": 3,
@@ -198,7 +204,10 @@
       "needsJack": false,
       "blastRadius": "Low — if built HTML, CSS, tokens.json, and contrast script are byte-identical to origin/main, computed contrast cannot change.",
       "proof": "Same byte-identity proof pattern as #453; --all and --themes still force full contrast runs.",
-      "owner": "claude"
+      "owner": "claude",
+      "jackVote": "Delete",
+      "jackPriority": null,
+      "jackNote": "Approved by Jack (2026-12-11 07:26:02 CST): Delete — claimed in claims.md for claude."
     },
     {
       "rank": 4,
@@ -216,7 +225,10 @@
       "needsJack": false,
       "blastRadius": "Medium — affects 25 deep SAT/ML test suites; zero impact on published site/ output.",
       "proof": "Replace giant snapshots with compact seeded generators + boundary fixtures; verify via npm run differential and identical assertion coverage.",
-      "owner": "codex"
+      "owner": "codex",
+      "jackVote": "Delete",
+      "jackPriority": null,
+      "jackNote": "Approved by Jack (2026-12-11 07:26:02 CST): Delete — claimed in claims.md for codex."
     },
     {
       "rank": 5,
@@ -231,11 +243,13 @@
       "evidence": "100% of PRs touch src/whats-new.mjs, site/whats-new.html, and site/sw.js; exact merge-conflict rework hours unknown (unmeasured).",
       "source": "claims.md:28, CLAUDE.md, scripts/gate-whats-new.mjs",
       "verdict": "simplify",
-      "needsJack": true,
-      "jackNote": "User-visible policy: should internal/test PRs skip What's New, or keep learner-facing notes only for product/content PRs?",
+      "needsJack": false,
+      "jackNote": "Approved by Jack (2026-12-11 07:26:02 CST): Simplify — claimed in claims.md for Jack (policy) → claude.",
       "blastRadius": "Low — update scripts/gate-whats-new.mjs and test/whats-new.test.mjs; existing release history stays intact.",
       "proof": "Unit tests on gate-whats-new.mjs verifying product/content diffs still require a What's New entry.",
-      "owner": "Jack (policy) → claude"
+      "owner": "Jack (policy) → claude",
+      "jackVote": "Simplify",
+      "jackPriority": null
     },
     {
       "rank": 6,
@@ -250,11 +264,13 @@
       "evidence": "6006 files, 57.11 MB committed in site/; build takes 8.7s–15.5s per commit hook.",
       "source": "git ls-tree origin/main, package.json, docs/goal2-prune-report.md",
       "verdict": "simplify",
-      "needsJack": true,
-      "jackNote": "Deployment workflow change: moving site/ out of git (build at deploy/test time) changes how the deploy bot publishes.",
+      "needsJack": false,
+      "jackNote": "Approved by Jack (2026-12-11 07:26:02 CST): Simplify — claimed in claims.md for Jack (deploy decision) → claude.",
       "blastRadius": "High — touches deploy pipeline, check-generated.mjs, live-smoke, and docs/deploy.md.",
       "proof": "Verify deterministic build SHA-256 manifest + deploy preview smoke before removing site/ from git tracking.",
-      "owner": "Jack (deploy decision) → claude"
+      "owner": "Jack (deploy decision) → claude",
+      "jackVote": "Simplify",
+      "jackPriority": null
     },
     {
       "rank": 7,
@@ -272,7 +288,10 @@
       "needsJack": false,
       "blastRadius": "Medium — behavior-preserving refactors only; must not alter published exercise text or layouts.",
       "proof": "Byte-identical check-generated.mjs (all 6,006 site files unchanged) + full SAT/ML deep suites.",
-      "owner": "codex (pruning) + claude (renames)"
+      "owner": "codex (pruning) + claude (renames)",
+      "jackVote": "Simplify",
+      "jackPriority": null,
+      "jackNote": "Approved by Jack (2026-12-11 07:26:02 CST): Simplify — claimed in claims.md for codex (pruning) + claude (renames)."
     },
     {
       "rank": 8,
@@ -287,11 +306,13 @@
       "evidence": "200 files (1.48 MB) in src/versions/ + 6 legacy decks/<id>.html forwards; exact live traffic to legacy URLs is unknown (no server analytics).",
       "source": "git ls-tree origin/main, intent/decisions.md, docs/sitemap.md",
       "verdict": "delete",
-      "needsJack": true,
-      "jackNote": "User-visible URL compatibility: confirm whether old pre-Oct 2026 deck/problem links or frozen v1 pages still need to stay live.",
+      "needsJack": false,
+      "jackNote": "Approved by Jack (2026-12-11 07:26:02 CST): Simplify — claimed in claims.md for Jack (product decision) → codex.",
       "blastRadius": "Medium — breaks old external bookmarks if any exist; zero impact on current learners using card/ paths.",
       "proof": "Update sitemap.test.mjs, site.test.mjs, go-further.test.mjs, and offline.test.mjs after Jack approves.",
-      "owner": "Jack (product decision) → codex"
+      "owner": "Jack (product decision) → codex",
+      "jackVote": "Simplify",
+      "jackPriority": null
     },
     {
       "rank": 9,
@@ -306,11 +327,13 @@
       "evidence": "7 files in src/bg3d/ (0.03 MB) + 24,696 backdrop contrast measurements per run; isolated smoke-offline time for backdrops alone is unknown (unmeasured separately).",
       "source": "output/gates/*/summary.json & invariants-candidates.md (G23)",
       "verdict": "simplify",
-      "needsJack": true,
-      "jackNote": "User-visible visual feature: keep if learners love the 3D shaders (just scope contrast checks), or simplify to static CSS/SVG scenes.",
+      "needsJack": false,
+      "jackNote": "Approved by Jack (2026-12-11 07:26:02 CST): Delete — claimed in claims.md for Jack (product decision).",
       "blastRadius": "Medium — changes visual backdrops in Settings; requires Jack's product call.",
       "proof": "If simplified/removed, verify via contrast, verify, verify-phone, and offline smoke.",
-      "owner": "Jack (product decision)"
+      "owner": "Jack (product decision)",
+      "jackVote": "Delete",
+      "jackPriority": null
     },
     {
       "rank": 10,
@@ -328,7 +351,10 @@
       "needsJack": false,
       "blastRadius": "High — core client state (progress.js, shop.js, play.js); must preserve missing-pieces:* storage key contracts per CLAUDE.md.",
       "proof": "Exhaustive two-tab model checks (two-tab-model.test.mjs, tabs.test.mjs) + progress-recovery.test.mjs + full browser gates.",
-      "owner": "claude + neon"
+      "owner": "claude + neon",
+      "jackVote": "Simplify",
+      "jackPriority": null,
+      "jackNote": "Approved by Jack (2026-12-11 07:26:02 CST): Simplify — claimed in claims.md for claude + neon."
     },
     {
       "rank": 11,
@@ -345,7 +371,10 @@
       "needsJack": false,
       "blastRadius": "None — keeping as-is.",
       "proof": "Already enforced by scripts/lint-comments.mjs; keeps code self-documenting.",
-      "owner": "claude"
+      "owner": "claude",
+      "jackVote": "Keep",
+      "jackPriority": null,
+      "jackNote": "Kept by Jack (2026-12-11 07:26:02 CST) — dropped from removal list."
     },
     {
       "rank": 12,
@@ -362,7 +391,10 @@
       "needsJack": false,
       "blastRadius": "None — keep the lock and solve queue throughput by cutting per-PR gate time (items #1–#4).",
       "proof": "Already proven by #403 passing cleanly once run serially.",
-      "owner": "claude"
+      "owner": "claude",
+      "jackVote": "Delete",
+      "jackPriority": null,
+      "jackNote": "Approved by Jack (2026-12-11 07:26:02 CST): Delete — claimed in claims.md for claude."
     },
     {
       "rank": 13,
@@ -379,7 +411,10 @@
       "needsJack": false,
       "blastRadius": "None — keep as-is.",
       "proof": "Verified in Codex backlog 2 audit (claims.md:571).",
-      "owner": "all"
+      "owner": "all",
+      "jackVote": "Keep",
+      "jackPriority": null,
+      "jackNote": "Kept by Jack (2026-12-11 07:26:02 CST) — dropped from removal list."
     }
   ]
 }

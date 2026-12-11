@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>What Is Holding Us Back (v1) — interesting-math-67</title>
+    <title>What Is Holding Us Back (v2) — interesting-math-67</title>
     <meta
       name="description"
       content="Read-only audit of past decisions, features, repo bloat, and gate bottlenecks holding back the four standing goals on nuocmam/interesting-math-67."
@@ -419,7 +419,7 @@
             <span class="dot-live" aria-hidden="true"></span>
             Autonomous Agent Operations · Friction Audit
           </div>
-          <h1>What Is Holding Us Back <span class="ver-pill">v1</span></h1>
+          <h1>What Is Holding Us Back <span class="ver-pill">v2</span></h1>
           <p class="subtitle">
             Read-only audit of past decisions, features, repo weight, and gate stages that slow down
             Jack's four standing goals on
@@ -436,8 +436,8 @@
             <a class="nav-pill" href="./archive/">Previous versions</a>
           </div>
           <div class="meta-strip">
-            <span class="meta-chip">Version: <strong id="page-version">v1</strong></span>
-            <span class="meta-chip">Updated: <strong id="generated-at">2026-12-11 07:06 CST</strong></span>
+            <span class="meta-chip">Version: <strong id="page-version">v2</strong></span>
+            <span class="meta-chip">Updated: <strong id="generated-at">2026-12-11 08:06 CST</strong></span>
           </div>
         </div>
       </header>
@@ -573,17 +573,21 @@
         document.getElementById("audit-list").innerHTML = items
           .map((i) => {
             const vLabel = i.verdict === "delete" ? "DELETE" : i.verdict === "simplify" ? "SIMPLIFY" : "KEEP WITH REASON";
-            const vBadge = `<span class="badge badge-${i.verdict}">${vLabel}</span>`;
+            const vBadge = `<span class="badge badge-${i.verdict}">Rec: ${vLabel}</span>`;
+            const jvCls = i.jackVote === "Delete" ? "delete" : i.jackVote === "Simplify" ? "simplify" : "keep";
+            const jackVoteBadge = i.jackVote
+              ? `<span class="badge badge-${jvCls}">Jack: ${esc(i.jackVote.toUpperCase())}${i.jackPriority ? ` P${i.jackPriority}` : ""}</span>`
+              : "";
             const jackBadge = i.needsJack ? `<span class="badge badge-jack">FOR JACK</span>` : "";
             const goalBadges = i.hurts.map((g) => `<span class="badge badge-goal">${esc(g)}</span>`).join("");
             return `
-            <article class="audit-card v-${i.verdict}">
+            <article class="audit-card v-${i.jackVote ? jvCls : i.verdict}">
               <div class="audit-head">
                 <div class="audit-title-wrap">
                   <span class="rank-num">#${i.rank}</span>
                   <h3>${esc(i.title)}</h3>
                 </div>
-                <div class="tag-row">${vBadge}${jackBadge}<span class="badge">Owner: ${esc(i.owner)}</span></div>
+                <div class="tag-row">${jackVoteBadge}${vBadge}${jackBadge}<span class="badge">Owner: ${esc(i.owner)}</span></div>
               </div>
               <div class="audit-meta">
                 <strong>Introduced:</strong> ${esc(i.introduced)} · <strong>PR/Ref:</strong> <code>${esc(i.pr)}</code>
