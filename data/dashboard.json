@@ -1,17 +1,17 @@
 {
   "repo": "nuocmam/interesting-math-67",
   "repoUrl": "https://github.com/nuocmam/interesting-math-67",
-  "lastUpdatedISO": "2026-12-11T18:11:18.134Z",
-  "lastUpdatedCST": "2026-12-11 12:11 CST",
+  "lastUpdatedISO": "2026-12-11T20:01:51.823Z",
+  "lastUpdatedCST": "2026-12-11 14:01 CST",
   "mainHead": {
-    "sha": "91e93a4320",
-    "timeCST": "2026-12-11 08:06 CST",
-    "subject": "Check five card answers by computer search (T1, batch 1) (#406)"
+    "sha": "111f81dcfc",
+    "timeCST": "2026-12-11 12:45 CST",
+    "subject": "Type domain, build, and validator modules (Phase 1) (#410)"
   },
   "summary": {
-    "totalOpenPRs": 54,
-    "workerOpenPRs": 53,
-    "queuedForGates": 53,
+    "totalOpenPRs": 53,
+    "workerOpenPRs": 52,
+    "queuedForGates": 52,
     "recentMergesTracked": 30,
     "activeGateHolder": "claude"
   },
@@ -23,9 +23,9 @@
       "prTitle": "Skip the explainers stage when its inputs equal main",
       "prUrl": "https://github.com/nuocmam/interesting-math-67/pull/453",
       "branch": "phase2-explainer-skip",
-      "commit": "b62c8f647",
-      "sinceCST": "2026-12-11 12:02 CST",
-      "stage": "Holding the exclusive gate slot for PR #453 (Skip the explainers stage when its inputs equal main) since 2026-12-11 12:02 CST. 19 open PRs through #460. Backlog 18 (diff-aware explainer skip, 7 tests passing) is ready to open once this gate run finishes."
+      "commit": "1161619ba",
+      "sinceCST": "2026-12-11 13:35 CST",
+      "stage": "Holding the exclusive gate slot for PR #453 (Skip the explainers stage when its inputs equal main) since 2026-12-11 13:35 CST. 18 open PRs through #463. Backlog 18 (diff-aware explainer skip, 7 tests passing) is ready to open once this gate run finishes."
     },
     "queue": [
       {
@@ -37,7 +37,7 @@
         "isDraft": false,
         "url": "https://github.com/nuocmam/interesting-math-67/pull/453",
         "role": "active",
-        "statusText": "Holding slot since 2026-12-11 12:02 CST"
+        "statusText": "Holding slot since 2026-12-11 13:35 CST"
       },
       {
         "position": 2,
@@ -207,7 +207,7 @@
       {
         "position": 17,
         "prNumber": 448,
-        "title": "Name the ML batch modules by topic",
+        "title": "Move tool and topic names for batch-named modules (combined: #445, #448, #455, #457, #458, #460)",
         "branch": "phase3-topic-names",
         "agent": "claude",
         "isDraft": false,
@@ -217,50 +217,39 @@
       },
       {
         "position": 18,
-        "prNumber": 455,
-        "title": "Name the ML test files and fixtures by topic",
-        "branch": "phase3-test-names",
+        "prNumber": 461,
+        "title": "Card prerequisites: Jack's second review of the low tags",
+        "branch": "phase3-prereq-low",
         "agent": "claude",
         "isDraft": false,
-        "url": "https://github.com/nuocmam/interesting-math-67/pull/455",
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/461",
         "role": "queued",
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
         "position": 19,
-        "prNumber": 457,
-        "title": "Name the mathml batch modules by topic",
-        "branch": "phase3-mathml-names",
+        "prNumber": 462,
+        "title": "Hearts refill on a later day, at least 12 hours after the last refill",
+        "branch": "phase3-hearts-refill",
         "agent": "claude",
         "isDraft": false,
-        "url": "https://github.com/nuocmam/interesting-math-67/pull/457",
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/462",
         "role": "queued",
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
         "position": 20,
-        "prNumber": 458,
-        "title": "Name the discrete and probstat final modules by topic",
-        "branch": "phase3-discrete-probstat-names",
+        "prNumber": 463,
+        "title": "Gates: skip the contrast stage when its inputs match main",
+        "branch": "phase2-contrast-skip",
         "agent": "claude",
         "isDraft": false,
-        "url": "https://github.com/nuocmam/interesting-math-67/pull/458",
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/463",
         "role": "queued",
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
         "position": 21,
-        "prNumber": 460,
-        "title": "Name the SAT final geometry modules by topic",
-        "branch": "phase3-sat-names",
-        "agent": "claude",
-        "isDraft": false,
-        "url": "https://github.com/nuocmam/interesting-math-67/pull/460",
-        "role": "queued",
-        "statusText": "Queued (Claude — sync main before gates)"
-      },
-      {
-        "position": 22,
         "prNumber": 409,
         "title": "Preserve recatch gold across concurrent tabs (Goal 4 G1)",
         "branch": "neon/g1-recatch-gold-reconcile",
@@ -271,7 +260,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 23,
+        "position": 22,
         "prNumber": 411,
         "title": "Preserve caught card status, due date and version in reconcile (Goal 4 G2)",
         "branch": "neon/g2-reconciled-card-integrity",
@@ -282,7 +271,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 24,
+        "position": 23,
         "prNumber": 414,
         "title": "Clear orphaned peek on away removal to preserve progress backups (Goal 4 G3)",
         "branch": "neon/g3-progress-backup-preservation",
@@ -293,7 +282,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 25,
+        "position": 24,
         "prNumber": 415,
         "title": "Prove gentler-card DAG and Go further live rendering across all 200 cards (Goal 4 G4)",
         "branch": "neon/g4-graph-integrity",
@@ -304,7 +293,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 26,
+        "position": 25,
         "prNumber": 416,
         "title": "Prevent duplicating given numbers in Magic Square (Goal 4 G5)",
         "branch": "neon/g5-magicsquare-uniqueness",
@@ -315,7 +304,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 27,
+        "position": 26,
         "prNumber": 417,
         "title": "Bound Fifteen shuffle steps so shuffle always terminates (Goal 4 G6)",
         "branch": "neon/g6-fifteen-shuffle-termination",
@@ -326,7 +315,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 28,
+        "position": 27,
         "prNumber": 418,
         "title": "Require integer k in Balance Scale moves to preserve integer pans (Goal 4 G7)",
         "branch": "neon/g7-balance-integer-invariant",
@@ -337,7 +326,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 29,
+        "position": 28,
         "prNumber": 419,
         "title": "Round total minutes in hoursText so 60 min carries into hours (Goal 4 G8)",
         "branch": "neon/g8-hours-text-rounding",
@@ -348,7 +337,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 30,
+        "position": 29,
         "prNumber": 421,
         "title": "Canonicalize Make 24 fractions and guard zero denominator (Goal 4 G9)",
         "branch": "neon/g9-make24-rational-canonicalization",
@@ -359,7 +348,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 31,
+        "position": 30,
         "prNumber": 423,
         "title": "Reject out-of-bounds indices in Gem Board gemNeighbours (Goal 4 G10)",
         "branch": "neon/g10-gemboard-bounds",
@@ -370,7 +359,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 32,
+        "position": 31,
         "prNumber": 425,
         "title": "Guard Kit.steps toggle-off step lookup across step numberings (Goal 4 G11)",
         "branch": "neon/g11-explainer-kit-safety",
@@ -381,7 +370,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 33,
+        "position": 32,
         "prNumber": 430,
         "title": "Prove profile scopeKey injectivity and learnerData isolation (Goal 4 G12)",
         "branch": "neon/g12-profile-scope-isolation",
@@ -392,7 +381,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 34,
+        "position": 33,
         "prNumber": 431,
         "title": "Fix scratchpad timestamp and odd-length simplification bounds (Goal 4 G13)",
         "branch": "neon/g13-scratchpad-bounds",
@@ -403,7 +392,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 35,
+        "position": 34,
         "prNumber": 432,
         "title": "Settle in-flight saveDeck workers before throwing on error (Goal 4 G14)",
         "branch": "neon/g14-offline-pack-isolation",
@@ -414,7 +403,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 36,
+        "position": 35,
         "prNumber": 433,
         "title": "Prove collection filter, sort, and tally invariants (Goal 4 G15)",
         "branch": "neon/g15-collection-filter-sort",
@@ -425,7 +414,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 37,
+        "position": 36,
         "prNumber": 434,
         "title": "Prove encounter pool exclusion and grade-filter fallback invariants (Goal 4 G16)",
         "branch": "neon/g16-encounter-pool-fallback",
@@ -436,7 +425,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 38,
+        "position": 37,
         "prNumber": 435,
         "title": "Prove validateImport idempotence and prototype-key safety (Goal 4 G17)",
         "branch": "neon/g17-imported-deck-idempotence",
@@ -447,7 +436,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 39,
+        "position": 38,
         "prNumber": 436,
         "title": "Prove theme selection and theme-color fallback invariants (Goal 4 G18)",
         "branch": "neon/g18-theme-fallback",
@@ -458,7 +447,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 40,
+        "position": 39,
         "prNumber": 437,
         "title": "Reject bare query/hash delimiters in normalizeSiteUrl (Goal 4 G19)",
         "branch": "neon/g19-sitemap-invariants",
@@ -469,7 +458,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 41,
+        "position": 40,
         "prNumber": 438,
         "title": "Prove sceneChoice fallback and radioGroup roving-tabindex invariants (Goal 4 G20)",
         "branch": "neon/g20-scene-picker-invariants",
@@ -480,7 +469,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 42,
+        "position": 41,
         "prNumber": 439,
         "title": "Settle reloadLatest immediately on already-installed/redundant worker (Goal 4 G21)",
         "branch": "neon/g21-reload-settlement",
@@ -491,7 +480,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 43,
+        "position": 42,
         "prNumber": 440,
         "title": "Prove stage fullscreen toggle and Escape-exit invariants (Goal 4 G22)",
         "branch": "neon/g22-fullscreen-invariants",
@@ -502,7 +491,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 44,
+        "position": 43,
         "prNumber": 441,
         "title": "Reject whitespace-only bg3d-time in bg3dFrozen (Goal 4 G23)",
         "branch": "neon/g23-bg3d-invariants",
@@ -513,7 +502,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 45,
+        "position": 44,
         "prNumber": 443,
         "title": "Prove guide widget tuck, ARIA, and caught-count invariants (Goal 4 G24)",
         "branch": "neon/g24-guide-invariants",
@@ -524,7 +513,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 46,
+        "position": 45,
         "prNumber": 444,
         "title": "Prove shop UI state exclusivity and gameRng seed safety (Goal 4 G25)",
         "branch": "neon/g25-shop-ui-invariants",
@@ -535,7 +524,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 47,
+        "position": 46,
         "prNumber": 446,
         "title": "Prove onboarding coach gating and dismissal persistence (Goal 4 G26)",
         "branch": "neon/g26-onboarding-invariants",
@@ -546,7 +535,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 48,
+        "position": 47,
         "prNumber": 449,
         "title": "Prove mutilated chessboard domino-tiling invariant (Goal 4 G27)",
         "branch": "neon/g27-chessboard-invariant",
@@ -557,7 +546,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 49,
+        "position": 48,
         "prNumber": 451,
         "title": "Prove hint-ladder progression and reset invariants (Goal 4 G28)",
         "branch": "neon/g28-hint-ladder-invariants",
@@ -568,7 +557,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 50,
+        "position": 49,
         "prNumber": 452,
         "title": "Guard non-positive distance in initSpeed average-speed widget (Goal 4 G29)",
         "branch": "neon/g29-speed-widget-invariant",
@@ -579,7 +568,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 51,
+        "position": 50,
         "prNumber": 454,
         "title": "Prove G30 solution-page peek gating invariants",
         "branch": "neon/g30-peek-gating",
@@ -590,7 +579,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 52,
+        "position": 51,
         "prNumber": 456,
         "title": "Fix G31 initSwipe touch and keydown guards",
         "branch": "neon/g31-swipe-guards",
@@ -601,7 +590,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 53,
+        "position": 52,
         "prNumber": 459,
         "title": "Fix G32 initReset optional output guard and verify class-mode toggle",
         "branch": "neon/g32-reset-class-gating",
@@ -803,7 +792,7 @@
       "status": "Running Full Gates",
       "statusTone": "active",
       "sessionActive": true,
-      "currentTask": "Holding the exclusive gate slot for PR #453 (Skip the explainers stage when its inputs equal main) since 2026-12-11 12:02 CST. 19 open PRs through #460. Backlog 18 (diff-aware explainer skip, 7 tests passing) is ready to open once this gate run finishes.",
+      "currentTask": "Holding the exclusive gate slot for PR #453 (Skip the explainers stage when its inputs equal main) since 2026-12-11 13:35 CST. 18 open PRs through #463. Backlog 18 (diff-aware explainer skip, 7 tests passing) is ready to open once this gate run finishes.",
       "claimedItems": [
         {
           "id": "card-checks-2",
@@ -885,7 +874,7 @@
         },
         {
           "id": "phase3-topic-names",
-          "summary": "Name the ML batch modules by topic",
+          "summary": "Move tool and topic names for batch-named modules (combined: #445, #448, #455, #457, #458, #460)",
           "prNumber": 448,
           "status": "Open — queued for gates"
         },
@@ -896,88 +885,67 @@
           "status": "Holding gate slot"
         },
         {
-          "id": "phase3-test-names",
-          "summary": "Name the ML test files and fixtures by topic",
-          "prNumber": 455,
+          "id": "phase3-prereq-low",
+          "summary": "Card prerequisites: Jack's second review of the low tags",
+          "prNumber": 461,
           "status": "Open — queued for gates"
         },
         {
-          "id": "phase3-mathml-names",
-          "summary": "Name the mathml batch modules by topic",
-          "prNumber": 457,
+          "id": "phase3-hearts-refill",
+          "summary": "Hearts refill on a later day, at least 12 hours after the last refill",
+          "prNumber": 462,
           "status": "Open — queued for gates"
         },
         {
-          "id": "phase3-discrete-probstat-names",
-          "summary": "Name the discrete and probstat final modules by topic",
-          "prNumber": 458,
-          "status": "Open — queued for gates"
-        },
-        {
-          "id": "phase3-sat-names",
-          "summary": "Name the SAT final geometry modules by topic",
-          "prNumber": 460,
+          "id": "phase2-contrast-skip",
+          "summary": "Gates: skip the contrast stage when its inputs match main",
+          "prNumber": 463,
           "status": "Open — queued for gates"
         }
       ],
       "openPRs": [
         {
-          "number": 460,
-          "title": "Name the SAT final geometry modules by topic",
-          "headRefName": "phase3-sat-names",
+          "number": 463,
+          "title": "Gates: skip the contrast stage when its inputs match main",
+          "headRefName": "phase2-contrast-skip",
           "isDraft": false,
-          "createdAtCST": "2026-12-11 06:59 CST",
-          "updatedAtCST": "2026-12-11 07:01 CST",
+          "createdAtCST": "2026-12-11 12:45 CST",
+          "updatedAtCST": "2026-12-11 12:45 CST",
           "checks": {
             "label": "Local gates only",
             "state": "none"
           },
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/460",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/463",
           "agent": "claude",
           "superseded": false
         },
         {
-          "number": 458,
-          "title": "Name the discrete and probstat final modules by topic",
-          "headRefName": "phase3-discrete-probstat-names",
+          "number": 462,
+          "title": "Hearts refill on a later day, at least 12 hours after the last refill",
+          "headRefName": "phase3-hearts-refill",
           "isDraft": false,
-          "createdAtCST": "2026-12-11 06:51 CST",
-          "updatedAtCST": "2026-12-11 06:51 CST",
+          "createdAtCST": "2026-12-11 12:33 CST",
+          "updatedAtCST": "2026-12-11 12:33 CST",
           "checks": {
             "label": "Local gates only",
             "state": "none"
           },
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/458",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/462",
           "agent": "claude",
           "superseded": false
         },
         {
-          "number": 457,
-          "title": "Name the mathml batch modules by topic",
-          "headRefName": "phase3-mathml-names",
+          "number": 461,
+          "title": "Card prerequisites: Jack's second review of the low tags",
+          "headRefName": "phase3-prereq-low",
           "isDraft": false,
-          "createdAtCST": "2026-12-11 06:43 CST",
-          "updatedAtCST": "2026-12-11 06:46 CST",
+          "createdAtCST": "2026-12-11 12:23 CST",
+          "updatedAtCST": "2026-12-11 12:23 CST",
           "checks": {
             "label": "Local gates only",
             "state": "none"
           },
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/457",
-          "agent": "claude",
-          "superseded": false
-        },
-        {
-          "number": 455,
-          "title": "Name the ML test files and fixtures by topic",
-          "headRefName": "phase3-test-names",
-          "isDraft": false,
-          "createdAtCST": "2026-12-11 06:33 CST",
-          "updatedAtCST": "2026-12-11 06:33 CST",
-          "checks": {
-            "label": "Local gates only",
-            "state": "none"
-          },
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/455",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/461",
           "agent": "claude",
           "superseded": false
         },
@@ -987,7 +955,7 @@
           "headRefName": "phase2-explainer-skip",
           "isDraft": false,
           "createdAtCST": "2026-12-11 06:20 CST",
-          "updatedAtCST": "2026-12-11 12:02 CST",
+          "updatedAtCST": "2026-12-11 13:35 CST",
           "checks": {
             "label": "Local gates only",
             "state": "none"
@@ -998,11 +966,11 @@
         },
         {
           "number": 448,
-          "title": "Name the ML batch modules by topic",
+          "title": "Move tool and topic names for batch-named modules (combined: #445, #448, #455, #457, #458, #460)",
           "headRefName": "phase3-topic-names",
           "isDraft": false,
           "createdAtCST": "2026-12-11 04:14 CST",
-          "updatedAtCST": "2026-12-11 04:41 CST",
+          "updatedAtCST": "2026-12-11 12:11 CST",
           "checks": {
             "label": "Local gates only",
             "state": "none"
@@ -1032,7 +1000,7 @@
           "headRefName": "phase3-codemod",
           "isDraft": false,
           "createdAtCST": "2026-12-11 02:32 CST",
-          "updatedAtCST": "2026-12-11 03:00 CST",
+          "updatedAtCST": "2026-12-11 12:12 CST",
           "checks": {
             "label": "Local gates only",
             "state": "none"
@@ -1209,6 +1177,70 @@
       ],
       "recentMerges": [
         {
+          "number": 460,
+          "title": "Name the SAT final geometry modules by topic",
+          "headRefName": "phase3-sat-names",
+          "mergedAt": "2026-12-11T18:11:43Z",
+          "mergedAtCST": "2026-12-11 12:11 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/460",
+          "agent": "claude",
+          "explanation": "Backlog 14 part 4 (phase 3, A3 step 3), the last part. It is stacked on #448.",
+          "highlights": [
+            "Backlog 14 part 4 (phase 3, A3 step 3), the last part. It is stacked on #448.",
+            "npm run move renamed 37 files. sat-final-geometry-* becomes sat-triangles-circles-*:",
+            "22 modules in src/;",
+            "3 tests (test/sat-triangles-circles*.test.mjs);"
+          ]
+        },
+        {
+          "number": 458,
+          "title": "Name the discrete and probstat final modules by topic",
+          "headRefName": "phase3-discrete-probstat-names",
+          "mergedAt": "2026-12-11T18:11:43Z",
+          "mergedAtCST": "2026-12-11 12:11 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/458",
+          "agent": "claude",
+          "explanation": "Backlog 14 part 3 (phase 3, A3 step 3). It is stacked on #448.",
+          "highlights": [
+            "Backlog 14 part 3 (phase 3, A3 step 3). It is stacked on #448.",
+            "npm run move renamed 27 files:",
+            "| Old | New | Topics |",
+            "|---|---|---|"
+          ]
+        },
+        {
+          "number": 457,
+          "title": "Name the mathml batch modules by topic",
+          "headRefName": "phase3-mathml-names",
+          "mergedAt": "2026-12-11T18:11:43Z",
+          "mergedAtCST": "2026-12-11 12:11 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/457",
+          "agent": "claude",
+          "explanation": "Backlog 14 part 2 (phase 3, A3 step 3). It is stacked on #448, because it uses the move tool fixes in #448.",
+          "highlights": [
+            "Backlog 14 part 2 (phase 3, A3 step 3). It is stacked on #448, because it uses the move tool fixes in #448.",
+            "npm run move renamed 27 modules and 8 fixtures. Each batch gets a name from its task list:",
+            "| Old | New | Tasks (examples) |",
+            "|---|---|---|"
+          ]
+        },
+        {
+          "number": 455,
+          "title": "Name the ML test files and fixtures by topic",
+          "headRefName": "phase3-test-names",
+          "mergedAt": "2026-12-11T18:11:43Z",
+          "mergedAtCST": "2026-12-11 12:11 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/455",
+          "agent": "claude",
+          "explanation": "Backlog 17 (phase 3 A3). It is stacked on #448, and uses npm run move from #445.",
+          "highlights": [
+            "Backlog 17 (phase 3 A3). It is stacked on #448, and uses npm run move from #445.",
+            "npm run move renamed 13 ML fixtures and 1 test file. The tool changed each new URL('./fixtures/...', import.meta.url).",
+            "The one-batch subfamilies drop the batch suffix. For example, ml-margin-059-fourth20.json becomes ml-margin-059.json.",
+            "The ml-foundation fixtures use the topic names from #448: ml-foundation-regression-capacity-058.json, ml-foundation-validation-regularization-058.json and ml-foundation-linear-classifiers-058.json."
+          ]
+        },
+        {
           "number": 406,
           "title": "Check five card answers by computer search (T1, batch 1)",
           "headRefName": "card-checks",
@@ -1271,70 +1303,6 @@
             "Kit.expr (src/explainers/kit.js) reads expressions in explainer data. The test makes 600 inputs: half from a small expression grammar, half random tokens, and 5% deeply nested brackets.",
             "Each input must give one of two results, within 200 ms:"
           ]
-        },
-        {
-          "number": 394,
-          "title": "Format the Node-side code with a pinned Prettier (S5)",
-          "headRefName": "prettier",
-          "mergedAt": "2026-12-09T03:13:18Z",
-          "mergedAtCST": "2026-12-08 21:13 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/394",
-          "agent": "claude",
-          "explanation": "Jack approved Prettier on 2026-12-08 (intent/decisions.md, recorded in #393).",
-          "highlights": [
-            "Jack approved Prettier on 2026-12-08 (intent/decisions.md, recorded in #393).",
-            "Prettier 3.3.3 is pinned as a dev dependency. The dependency test now allows it as a format tool.",
-            "It formats the code that runs in Node: build.mjs, the build-time modules in src/, scripts/, test/ and the skill scripts. The settings are single quotes, 160 columns, and quoted keys kept as written.",
-            "npm run format writes the format. npm run lint (and so the pre-commit hook) checks it."
-          ]
-        },
-        {
-          "number": 393,
-          "title": "Live smoke for any address; publish to a preview first (R5)",
-          "headRefName": "live-smoke",
-          "mergedAt": "2026-12-09T00:06:58Z",
-          "mergedAtCST": "2026-12-08 18:06 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/393",
-          "agent": "claude",
-          "explanation": "Jack approved the preview step on 2026-12-08. intent/decisions.md records it, and also records his yes to Prettier.",
-          "highlights": [
-            "Jack approved the preview step on 2026-12-08. intent/decisions.md records it, and also records his yes to Prettier.",
-            "npm run live -- --drive [--same-build] [--base <address>]:",
-            "It runs the existing file and header checks.",
-            "It opens 10 pages: front page, card 1 and its solution, collection, cards, progress, What's new, a math practice page, an explainer, and imports. Any page error, console error or failed request to the site fails it."
-          ]
-        },
-        {
-          "number": 392,
-          "title": "Contrast gate: measure after animations end, so results repeat (L4)",
-          "headRefName": "contrast-speed",
-          "mergedAt": "2026-12-08T22:54:36Z",
-          "mergedAtCST": "2026-12-08 16:54 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/392",
-          "agent": "claude",
-          "explanation": "The fault: the contrast gate gave different results on the same page states. In 3 runs on the same 7 card-problem states, the \"Answer choices\" minimum was 10.80, 11.27 and 10.80. The gate measured some states while an animation still ran. Every value was fa…",
-          "highlights": [
-            "The fault: the contrast gate gave different results on the same page states. In 3 runs on the same 7 card-problem states, the \"Answer choices\" minimum was 10.80, 11.27 and 10.80. The gate measured some states while an animation still ran. Every value was fa…",
-            "The fix: after its fixed 150 ms wait, each state now also waits for its finite animations to end (at most 3 s). Endless animations, such as the backgrounds, are not waited for. After the fix, 3 runs on the same states gave byte-identical output.",
-            "Speed: this PR started as a speed change. The 156 stateless practice pages ran on 3 more browsers per view. Over all 211 states, the output was IDENTICAL to the old script with the same fix. But the run took 2,242 s instead of 1,428 s: each browser renders…",
-            "Cost: the fixed gate took 1,428 s, against 1,386–1,404 s in recent gate runs (about +2%)."
-          ]
-        },
-        {
-          "number": 391,
-          "title": "Add npm run differential: prove a change keeps a command's output (T3)",
-          "headRefName": "differential",
-          "mergedAt": "2026-12-08T21:42:10Z",
-          "mergedAtCST": "2026-12-08 15:42 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/391",
-          "agent": "claude",
-          "explanation": "npm run differential -- [options] -- <command> runs one command 2 times and compares the output:",
-          "highlights": [
-            "npm run differential -- [options] -- <command> runs one command 2 times and compares the output:",
-            "--base <ref> (default origin/main): at the base, in a temporary worktree, and in this checkout.",
-            "--nodes <node1>,<node2>: in this checkout, under two Node binaries.",
-            "--serve starts each checkout's own site server and sets BASE_URL, so browser gates compare like for like."
-          ]
         }
       ]
     },
@@ -1346,7 +1314,7 @@
       "status": "Standing By",
       "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "Completed Goal 4 invariants G1–G35 (32 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G39, G40, G41. Standing by for next invariant or gate slot.",
+      "currentTask": "Completed Goal 4 invariants G1–G41 (32 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G42, G43, G44. Standing by for next invariant or gate slot.",
       "claimedItems": [
         {
           "id": "Goal 4 G1",
@@ -1617,20 +1585,41 @@
         {
           "id": "Goal 4 G39",
           "summary": "Paper-tile generator safety and CSS fallback bounds (`src/client/paper.js`)",
-          "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "prNumber": 453,
+          "status": "Proven (Draft PR)",
           "risk": "Medium"
         },
         {
           "id": "Goal 4 G40",
           "summary": "Client bundle assembly and page-data declaration invariants (`src/build/client-files.mjs`)",
-          "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "prNumber": 453,
+          "status": "Proven (Draft PR)",
           "risk": "Medium"
         },
         {
           "id": "Goal 4 G41",
           "summary": "Shared HTML escaping and card/version URL invariants (`src/render/shared.mjs`)",
+          "prNumber": 453,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G42",
+          "summary": "Card stats, HP, and rarity monotonicity (`src/cards.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G43",
+          "summary": "Motif PRNG determinism and range invariants (`src/motifs.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G44",
+          "summary": "Source text stripping and fraction/tally markup invariants (`src/sources.mjs`)",
           "prNumber": null,
           "status": "Unstarted (Backlog)",
           "risk": "Medium"
@@ -2123,6 +2112,86 @@
   ],
   "previousPRs": [
     {
+      "number": 410,
+      "title": "Type domain, build, and validator modules (Phase 1)",
+      "headRefName": "feat/type-safety-phase-1",
+      "mergedAt": "2026-12-11T18:45:50Z",
+      "mergedAtCST": "2026-12-11 12:45 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/410",
+      "agent": "other",
+      "explanation": "This pull request completes Phase 1 of the zero-emit TypeScript rollout.",
+      "highlights": [
+        "This pull request completes Phase 1 of the zero-emit TypeScript rollout.",
+        "Add shared type definitions in src/types/brands.d.ts, src/types/domain.d.ts, src/types/node-builtins.d.ts, and src/topic-problems.d.mts.",
+        "Add JSDoc types to domain, validator, and build modules and include them in tsconfig.build.json.",
+        "Add a What's new entry for #410."
+      ]
+    },
+    {
+      "number": 460,
+      "title": "Name the SAT final geometry modules by topic",
+      "headRefName": "phase3-sat-names",
+      "mergedAt": "2026-12-11T18:11:43Z",
+      "mergedAtCST": "2026-12-11 12:11 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/460",
+      "agent": "claude",
+      "explanation": "Backlog 14 part 4 (phase 3, A3 step 3), the last part. It is stacked on #448.",
+      "highlights": [
+        "Backlog 14 part 4 (phase 3, A3 step 3), the last part. It is stacked on #448.",
+        "npm run move renamed 37 files. sat-final-geometry-* becomes sat-triangles-circles-*:",
+        "22 modules in src/;",
+        "3 tests (test/sat-triangles-circles*.test.mjs);"
+      ]
+    },
+    {
+      "number": 458,
+      "title": "Name the discrete and probstat final modules by topic",
+      "headRefName": "phase3-discrete-probstat-names",
+      "mergedAt": "2026-12-11T18:11:43Z",
+      "mergedAtCST": "2026-12-11 12:11 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/458",
+      "agent": "claude",
+      "explanation": "Backlog 14 part 3 (phase 3, A3 step 3). It is stacked on #448.",
+      "highlights": [
+        "Backlog 14 part 3 (phase 3, A3 step 3). It is stacked on #448.",
+        "npm run move renamed 27 files:",
+        "| Old | New | Topics |",
+        "|---|---|---|"
+      ]
+    },
+    {
+      "number": 457,
+      "title": "Name the mathml batch modules by topic",
+      "headRefName": "phase3-mathml-names",
+      "mergedAt": "2026-12-11T18:11:43Z",
+      "mergedAtCST": "2026-12-11 12:11 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/457",
+      "agent": "claude",
+      "explanation": "Backlog 14 part 2 (phase 3, A3 step 3). It is stacked on #448, because it uses the move tool fixes in #448.",
+      "highlights": [
+        "Backlog 14 part 2 (phase 3, A3 step 3). It is stacked on #448, because it uses the move tool fixes in #448.",
+        "npm run move renamed 27 modules and 8 fixtures. Each batch gets a name from its task list:",
+        "| Old | New | Tasks (examples) |",
+        "|---|---|---|"
+      ]
+    },
+    {
+      "number": 455,
+      "title": "Name the ML test files and fixtures by topic",
+      "headRefName": "phase3-test-names",
+      "mergedAt": "2026-12-11T18:11:43Z",
+      "mergedAtCST": "2026-12-11 12:11 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/455",
+      "agent": "claude",
+      "explanation": "Backlog 17 (phase 3 A3). It is stacked on #448, and uses npm run move from #445.",
+      "highlights": [
+        "Backlog 17 (phase 3 A3). It is stacked on #448, and uses npm run move from #445.",
+        "npm run move renamed 13 ML fixtures and 1 test file. The tool changed each new URL('./fixtures/...', import.meta.url).",
+        "The one-batch subfamilies drop the batch suffix. For example, ml-margin-059-fourth20.json becomes ml-margin-059.json.",
+        "The ml-foundation fixtures use the topic names from #448: ml-foundation-regression-capacity-058.json, ml-foundation-validation-regularization-058.json and ml-foundation-linear-classifiers-058.json."
+      ]
+    },
+    {
       "number": 406,
       "title": "Check five card answers by computer search (T1, batch 1)",
       "headRefName": "card-checks",
@@ -2508,85 +2577,6 @@
         "matrix Dijkstra: 2V², so Θ(V²)",
         "directed reachability: in P, with a path certificate"
       ]
-    },
-    {
-      "number": 379,
-      "title": "Card prerequisites, batch 4: Nos. 170 to 214, and every card covered",
-      "headRefName": "card-prereqs-b4",
-      "mergedAt": "2026-12-08T02:38:24Z",
-      "mergedAtCST": "2026-12-07 20:38 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/379",
-      "agent": "claude",
-      "explanation": "This PR adds card prerequisites for the final batch (Nos. 170 to 214). After it, all 200 cards are covered.",
-      "highlights": [
-        "This PR adds card prerequisites for the final batch (Nos. 170 to 214). After it, all 200 cards are covered.",
-        "5 cards are tagged: 4 medium (box volume, composite numbers, rectangle area, triangle area) and 1 low.",
-        "40 cards have no prerequisite topic, each with a reason.",
-        "Why so many have no topic. Most cards in this batch are band 8 Dudeney puzzles. Their ideas are above Algebra 1: sums of two squares, sums of cubes, square pyramids, nim, and symmetry counts. Or the named tool is the card's own method: the repeating decimal…"
-      ]
-    },
-    {
-      "number": 380,
-      "title": "Add discrete explainers, batch 15 (b053 81 to 100)",
-      "headRefName": "discrete-b15",
-      "mergedAt": "2026-12-08T00:08:27Z",
-      "mergedAtCST": "2026-12-07 18:08 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/380",
-      "agent": "claude",
-      "explanation": "This PR adds 20 discrete math explainers (b053, problems 81 to 100).",
-      "highlights": [
-        "This PR adds 20 discrete math explainers (b053, problems 81 to 100).",
-        "ordering growth rates with little-o",
-        "prime factorization",
-        "primality by trial division"
-      ]
-    },
-    {
-      "number": 378,
-      "title": "test: expand gate and offline scope properties",
-      "headRefName": "codex/goal3-batch2",
-      "mergedAt": "2026-12-07T23:43:04Z",
-      "mergedAtCST": "2026-12-07 17:43 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/378",
-      "agent": "codex",
-      "explanation": "Strengthen #359 gate-count coverage with seeded round trips across every gate format, last-summary selection, and threshold rejection for generated counts.",
-      "highlights": [
-        "Strengthen #359 gate-count coverage with seeded round trips across every gate format, last-summary selection, and threshold rejection for generated counts.",
-        "Extend #360 offline scope isolation with 40 seeded ancestor/descendant app-scope pairs on the same origin.",
-        "Update the past-fix inventory with the #358–#361 audit and the added properties, plus a What's New entry."
-      ]
-    },
-    {
-      "number": 377,
-      "title": "test: cover offline versions and narrow place headings",
-      "headRefName": "codex/goal3-followup",
-      "mergedAt": "2026-12-07T21:13:37Z",
-      "mergedAtCST": "2026-12-07 15:13 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/377",
-      "agent": "codex",
-      "explanation": "Add a seeded 200-case property for #373: with identical file paths and bytes, distinct generated CORE/PACKS shell manifests must not reuse a service-worker cache version.",
-      "highlights": [
-        "Add a seeded 200-case property for #373: with identical file paths and bytes, distinct generated CORE/PACKS shell manifests must not reuse a service-worker cache version.",
-        "Recheck the #373 property against the pre-fix version formula; it fails on same-file CORE reorder collisions and passes with CORE/PACKS included in the hash.",
-        "Close the remaining narrow place-value heading case from ccfcc7065c: seeded widths reproduce the district-meals 100K label overflow; constrain long headings to their columns.",
-        "Record both items in test/past-fixes-inventory.md and add the required What's New entry."
-      ]
-    },
-    {
-      "number": 376,
-      "title": "Audit whole-program reachability and prune dead code",
-      "headRefName": "codex/reachability-prune",
-      "mergedAt": "2026-12-07T18:44:15Z",
-      "mergedAtCST": "2026-12-07 12:44 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/376",
-      "agent": "codex",
-      "explanation": "Audited pages, service worker, build/scripts, test runners, lint configuration, generated bundles, and dynamic loaders from current main.",
-      "highlights": [
-        "Audited pages, service worker, build/scripts, test runners, lint configuration, generated bundles, and dynamic loaders from current main.",
-        "Removed the sole confirmed unused symbol, packMatrix (58 bytes, 0 complete lines/files). The static unused-file findings were dynamic-loader or test-root false positives; all dependencies remain used.",
-        "Added before/after evidence and retained-candidate reasons in docs/reachability-prune-report.md.",
-        "The measured safe reduction is 0.00076% of authored code bytes; 15% is not supportable without removing live published content or changing output."
-      ]
     }
   ],
   "invariantsG": [
@@ -2859,20 +2849,41 @@
     {
       "id": "G39",
       "title": "Paper-tile generator safety and CSS fallback bounds (`src/client/paper.js`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "Medium",
-      "prNumber": null
+      "prNumber": 453
     },
     {
       "id": "G40",
       "title": "Client bundle assembly and page-data declaration invariants (`src/build/client-files.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": 453
+    },
+    {
+      "id": "G41",
+      "title": "Shared HTML escaping and card/version URL invariants (`src/render/shared.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": 453
+    },
+    {
+      "id": "G42",
+      "title": "Card stats, HP, and rarity monotonicity (`src/cards.mjs`)",
       "status": "Unstarted (Backlog)",
       "risk": "Medium",
       "prNumber": null
     },
     {
-      "id": "G41",
-      "title": "Shared HTML escaping and card/version URL invariants (`src/render/shared.mjs`)",
+      "id": "G43",
+      "title": "Motif PRNG determinism and range invariants (`src/motifs.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G44",
+      "title": "Source text stripping and fraction/tally markup invariants (`src/sources.mjs`)",
       "status": "Unstarted (Backlog)",
       "risk": "Medium",
       "prNumber": null
@@ -2881,22 +2892,38 @@
   "otherPRs": {
     "open": [
       {
-        "number": 410,
-        "title": "Type domain, build, and validator modules (Phase 1)",
-        "headRefName": "feat/type-safety-phase-1",
+        "number": 464,
+        "title": "Type renderers, build pipeline, and DOM hook contract (Phase 2)",
+        "headRefName": "feat/type-safety-phase-2",
         "isDraft": false,
-        "createdAtCST": "2026-12-10 15:59 CST",
-        "updatedAtCST": "2026-12-11 08:22 CST",
+        "createdAtCST": "2026-12-11 12:55 CST",
+        "updatedAtCST": "2026-12-11 12:58 CST",
         "checks": {
           "label": "Local gates only",
           "state": "none"
         },
-        "url": "https://github.com/nuocmam/interesting-math-67/pull/410",
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/464",
         "agent": "other",
         "superseded": false
       }
     ],
     "recentMerges": [
+      {
+        "number": 410,
+        "title": "Type domain, build, and validator modules (Phase 1)",
+        "headRefName": "feat/type-safety-phase-1",
+        "mergedAt": "2026-12-11T18:45:50Z",
+        "mergedAtCST": "2026-12-11 12:45 CST",
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/410",
+        "agent": "other",
+        "explanation": "This pull request completes Phase 1 of the zero-emit TypeScript rollout.",
+        "highlights": [
+          "This pull request completes Phase 1 of the zero-emit TypeScript rollout.",
+          "Add shared type definitions in src/types/brands.d.ts, src/types/domain.d.ts, src/types/node-builtins.d.ts, and src/topic-problems.d.mts.",
+          "Add JSDoc types to domain, validator, and build modules and include them in tsconfig.build.json.",
+          "Add a What's new entry for #410."
+        ]
+      },
       {
         "number": 408,
         "title": "Add strict TypeScript noEmit gate (Phase 0)",
