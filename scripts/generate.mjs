@@ -81,6 +81,7 @@ function attributePR(pr, claims) {
 
   const claudePrefixes = [
     "phase2-",
+    "phase3-",
     "card-checks",
     "hermetic-browser",
     "prettier",
@@ -138,24 +139,29 @@ function parseInvariantsSectionG(invariantsText) {
     if (inSectionG && line.startsWith("## ")) break;
     if (!inSectionG || !line.startsWith("| G")) continue;
 
-    const cols = line
-      .split("|")
-      .slice(1, -1)
-      .map((c) => c.trim());
+    const trimmed = line.trim().replace(/^\|\s*/, "").replace(/\s*\|$/, "");
+    const cols = trimmed.split(/\s+\|\s+/).map((c) => c.trim());
     if (cols.length < 4) continue;
 
     const [id, candidateRaw, settleRaw, riskRaw] = cols;
     const prMatch = settleRaw.match(/#(\d+)/);
     const prNumber = prMatch ? Number(prMatch[1]) : null;
-    const isProven = settleRaw.toLowerCase().includes("proven exhaustively");
-    const isFixed = settleRaw.toLowerCase().includes("fixed in draft pr");
+    const settleLower = settleRaw.toLowerCase();
+    const isProven = settleLower.includes("proven");
+    const isFixed = settleLower.includes("fixed in draft pr") || settleLower.includes("counterexample reproduced");
     const shortTitle = candidateRaw.split(":")[0].trim();
     const risk = riskRaw.toLowerCase().includes("high") ? "High" : "Medium";
 
     items.push({
       id,
       title: shortTitle,
-      status: isProven ? "Proven (Draft PR)" : isFixed ? "Counterexample Fixed (Draft PR)" : "In Progress",
+      status: isFixed
+        ? "Counterexample Fixed (Draft PR)"
+        : isProven
+        ? "Proven (Draft PR)"
+        : prNumber
+        ? "Draft PR Open"
+        : "Unstarted (Backlog)",
       risk,
       prNumber,
     });
@@ -194,7 +200,7 @@ function detectGateLock(claims, openPRs) {
   };
 }
 
-function captureTmuxSummary(agent, openPRs, activeGate) {
+function captureTmuxSummary(agent, openPRs, activeGate, invariantsG, claims) {
   const args =
     agent === "neon"
       ? ["-S", NEON_SOCKET, "capture-pane", "-p", "-t", "neon", "-S", "-80"]
@@ -213,7 +219,8 @@ function captureTmuxSummary(agent, openPRs, activeGate) {
   }
 
   if (agent === "codex") {
-    if (lower.includes("npm run gates") || lower.includes("contrast-check") || (activeGate && activeGate.agent === "codex")) {
+    const codexOpen = openPRs.filter((p) => p.agent === "codex" && !p.superseded);
+    if (activeGate && activeGate.agent === "codex") {
       let stage = "Full gate suite running";
       if (lower.includes("verify-explainers") || lower.includes("explainers")) stage = "Running explainers gate";
       else if (lower.includes("verify-phone")) stage = "Running mobile verification gate";
@@ -222,65 +229,82 @@ function captureTmuxSummary(agent, openPRs, activeGate) {
 
       const elapsedMatch = raw.match(/background terminal\s+\(([^•)]+)/i);
       const elapsedNote = elapsedMatch ? ` (${elapsedMatch[1].trim()} elapsed)` : "";
-      const prRef = activeGate?.prNumber ? `PR #${activeGate.prNumber}` : "active PR";
+      const prRef = activeGate.prNumber ? `PR #${activeGate.prNumber}` : "active PR";
 
       return {
         sessionActive: true,
         stateLabel: "Running Full Gates",
         stateTone: "active",
-        currentTask: `Holding the exclusive gate slot for ${prRef} (Phase 2 R1 local browser problem report). ${stage}${elapsedNote}.`,
+        currentTask: `Holding the exclusive gate slot for ${prRef} (${activeGate.prTitle}). ${stage}${elapsedNote}.`,
         gateStage: stage,
       };
     }
+
+    const had405Failure = claims.some((c) => /#405.*failed|codex\/phase2-r1-error-report.*failed:\s*explainers/i.test(c.text));
+    const has450 = codexOpen.some((p) => p.number === 450);
+    if (had405Failure) {
+      const nextNote = activeGate?.prNumber
+        ? `Queued next after #${activeGate.prNumber} releases the gate slot.`
+        : "Waiting to retry #405 in the gate slot.";
+      const extra = has450
+        ? " Draft PR #450 (Goal 3 audit through #408) is queued behind #405, with local Goal 2 pruning refactors (SAT graph helper, SAT bounds, shared gcd) staged across worktrees."
+        : "";
+      return {
+        sessionActive: true,
+        stateLabel: "Queued Next (#405 Retry)",
+        stateTone: "waiting",
+        currentTask: `PR #405 hit two explainers-gate timeouts overnight (all other gates passed; left open as draft). ${nextNote}${extra}`,
+        gateStage: null,
+      };
+    }
+
     return {
       sessionActive: true,
       stateLabel: "Active / Idle",
       stateTone: "idle",
-      currentTask: "Monitoring open PRs and waiting for the next Goal 3 or Phase 2 task.",
+      currentTask: `Managing ${codexOpen.length} active draft PR(s) and Goal 2/3 backlog.`,
       gateStage: null,
     };
   }
 
   if (agent === "claude") {
     const claudeOpen = openPRs.filter((p) => p.agent === "claude");
-    if (lower.includes("waiting for #405 to merge") || lower.includes("background watch") || lower.includes("2 shells")) {
-      return {
-        sessionActive: true,
-        stateLabel: "Watching Gate Slot",
-        stateTone: "waiting",
-        currentTask: `Finished Phase 2 L5 (PR #413, gate-history tool). Idle with a background watcher waiting for Codex's #405 to merge before gating ${claudeOpen.length} queued PRs one at a time.`,
-        gateStage: null,
-      };
-    }
+    const maxPR = claudeOpen.length ? Math.max(...claudeOpen.map((p) => p.number)) : null;
     if (activeGate && activeGate.agent === "claude") {
+      const hasBacklog18 = claims.some((c) => /backlog 18/i.test(c.text)) || lower.includes("backlog 18");
+      const extra = hasBacklog18
+        ? " Backlog 18 (diff-aware explainer skip, 7 tests passing) is ready to open once this gate run finishes."
+        : "";
       return {
         sessionActive: true,
         stateLabel: "Running Full Gates",
         stateTone: "active",
-        currentTask: `Holding the exclusive gate slot for PR #${activeGate.prNumber} (${activeGate.prTitle}).`,
-        gateStage: "Full gate suite running",
+        currentTask: `Holding the exclusive gate slot for PR #${activeGate.prNumber} (${activeGate.prTitle}) since ${activeGate.sinceCST}. ${claudeOpen.length} open PRs through #${maxPR}.${extra}`,
+        gateStage: `Full gate run active for #${activeGate.prNumber}`,
       };
     }
     return {
       sessionActive: true,
-      stateLabel: "Active",
-      stateTone: "idle",
-      currentTask: `Managing ${claudeOpen.length} open Phase 2 & Phase 3 PRs queued for full gates.`,
+      stateLabel: "Watching Gate Slot",
+      stateTone: "waiting",
+      currentTask: `Managing ${claudeOpen.length} open Phase 2 & Phase 3 PRs (up to #${maxPR || "?"}) queued for full gates.`,
       gateStage: null,
     };
   }
 
   if (agent === "neon") {
     const neonOpen = openPRs.filter((p) => p.agent === "neon");
-    if (lower.includes("standing by") || lower.includes("g7 is complete")) {
-      return {
-        sessionActive: true,
-        stateLabel: "Standing By",
-        stateTone: "waiting",
-        currentTask: `Completed Goal 4 invariants G1–G7 (${neonOpen.length} locally verified draft PRs queued behind Codex and Claude). Standing by for G8 or gate-slot go-ahead.`,
-        gateStage: null,
-      };
-    }
+    const completedG = invariantsG.filter((i) => i.prNumber);
+    const unstartedG = invariantsG.filter((i) => !i.prNumber);
+    const rangeLabel =
+      completedG.length > 0
+        ? `${completedG[0].id}–${completedG[completedG.length - 1].id}`
+        : "Goal 4";
+    const backlogLabel =
+      unstartedG.length > 0
+        ? ` Unstarted backlog: ${unstartedG.map((i) => i.id).join(", ")}.`
+        : "";
+
     if (activeGate && activeGate.agent === "neon") {
       return {
         sessionActive: true,
@@ -292,9 +316,9 @@ function captureTmuxSummary(agent, openPRs, activeGate) {
     }
     return {
       sessionActive: true,
-      stateLabel: "Active",
-      stateTone: "idle",
-      currentTask: `Working on Goal 4 invariants with ${neonOpen.length} open draft PRs queued for full gates.`,
+      stateLabel: "Standing By",
+      stateTone: "waiting",
+      currentTask: `Completed Goal 4 invariants ${rangeLabel} (${neonOpen.length} locally verified draft PRs queued behind active gate holders).${backlogLabel} Standing by for next invariant or gate slot.`,
       gateStage: null,
     };
   }
@@ -334,80 +358,95 @@ function buildGateQueue(openPRs, activeGate, claims) {
     pushItem(activePR, "active", `Holding slot since ${activeGate.sinceCST}`);
   }
 
-  // 2. Claude's declared gate order from claims.md (fallback to ascending open claude PRs)
-  let claudeOrder = [];
-  for (let i = claims.length - 1; i >= 0; i--) {
-    const m = claims[i].text.match(/Claude's gate order[^:]*:\s*([^.]+)/i);
-    if (m) {
-      claudeOrder = [...m[1].matchAll(/#(\d+)/g)].map((x) => Number(x[1]));
-      break;
-    }
-  }
-  const claudePRs = openPRs.filter((p) => p.agent === "claude");
-  for (const num of claudeOrder) {
-    const pr = claudePRs.find((p) => p.number === num);
-    pushItem(pr, "queued", "Queued (Claude batch — sync main before gates)");
-  }
-  for (const pr of claudePRs.sort((a, b) => a.number - b.number)) {
-    pushItem(pr, "queued", "Queued (Claude)");
+  // 2. If #405 retry is queued immediately next after active slot, put Codex #405 then #450 next
+  const codex405Next = claims.some((c) => /#405.*next after #403|#405 full-gate retry queued immediately/i.test(c.text));
+  if (codex405Next) {
+    const pr405 = openPRs.find((p) => p.number === 405);
+    pushItem(pr405, "queued", "Next in slot — Codex #405 retry after #403 releases");
+    const pr450 = openPRs.find((p) => p.number === 450);
+    pushItem(pr450, "queued", "Queued (Codex Goal 3 audit — after #405)");
   }
 
-  // 3. Neon's Goal 4 invariant queue in ascending PR order
-  const neonPRs = openPRs.filter((p) => p.agent === "neon").sort((a, b) => a.number - b.number);
-  for (const pr of neonPRs) {
-    pushItem(pr, "queued", "Queued (Neon Goal 4 — local check & lint passed)");
+  // 3. Claude's remaining open PRs in ascending order
+  const claudePRs = openPRs.filter((p) => p.agent === "claude").sort((a, b) => a.number - b.number);
+  for (const pr of claudePRs) {
+    pushItem(pr, "queued", "Queued (Claude — sync main before gates)");
   }
 
   // 4. Any remaining active Codex PRs (excluding superseded #386)
   const codexPRs = openPRs
-    .filter((p) => p.agent === "codex" && p.number !== 386)
+    .filter((p) => p.agent === "codex" && !p.superseded)
     .sort((a, b) => a.number - b.number);
   for (const pr of codexPRs) {
     pushItem(pr, "queued", "Queued (Codex)");
   }
 
+  // 5. Neon's Goal 4 invariant queue in ascending PR order
+  const neonPRs = openPRs.filter((p) => p.agent === "neon").sort((a, b) => a.number - b.number);
+  for (const pr of neonPRs) {
+    pushItem(pr, "queued", "Queued (Neon Goal 4 — local check & lint passed)");
+  }
+
   return queue;
 }
 
-function getClaimedItems(agent, openPRs, invariantsG) {
+function getClaimedItems(agent, openPRs, invariantsG, activeGate, claims) {
   if (agent === "codex") {
-    return [
-      {
+    const items = [];
+    const pr405 = openPRs.find((p) => p.number === 405);
+    if (pr405) {
+      items.push({
         id: "Phase 2 R1",
-        summary: "Local browser error log and Settings problem report UI (no network sending or scheduling)",
+        summary: "Local browser error log and Settings problem report UI (2 overnight explainers-gate timeouts under load; retry queued next)",
         prNumber: 405,
-        status: "Full gates running",
-      },
-      {
-        id: "Goal 3 Audit",
-        summary: "Fixed-bug property coverage audit through PR #401",
-        prNumber: 404,
-        status: "Merged 2026-12-10 20:40 CST",
-      },
-      {
+        status: activeGate?.prNumber === 405 ? "Full gates running" : "Queued next (retry)",
+      });
+    }
+    const pr450 = openPRs.find((p) => p.number === 450);
+    if (pr450) {
+      items.push({
+        id: "Goal 3 Audit (#402–#408)",
+        summary: "Seeded revision-set property for #402 and fixed-bug inventory audit through #408",
+        prNumber: 450,
+        status: "Draft PR — queued after #405",
+      });
+    }
+    items.push({
+      id: "Goal 2 Pruning Backlog",
+      summary: "Local staged refactors across fresh worktrees: shared SAT graph helper (~219 lines saved), SAT bounds (~430 lines), shared gcd (12 lines), and refreshed dead-code inventory",
+      prNumber: null,
+      status: "Staged locally (gate-pending)",
+    });
+    const pr386 = openPRs.find((p) => p.number === 386);
+    if (pr386) {
+      items.push({
         id: "Draft #386",
         summary: "Earlier Goal 3 audit through #385 (superseded by merged #398; noted as closable)",
         prNumber: 386,
         status: "Superseded",
-      },
-    ];
+      });
+    }
+    return items;
   }
 
   if (agent === "claude") {
-    const items = [
-      { id: "Phase 2 L3", summary: "Fast feedback: test:changed, pre-push hook, and gates --bail", prNumber: 403 },
-      { id: "Phase 3 T1 (1)", summary: "Computer-search answer verification modules (batch 1, 5 cards)", prNumber: 406 },
-      { id: "Phase 3 T1 (2–3)", summary: "Computer-search answer verification modules (batches 2–3, 18 cards)", prNumber: 407 },
-      { id: "Phase 2 T4", summary: "Built-in coverage table (npm run coverage) and mutation tool (npm run mutate)", prNumber: 412 },
-      { id: "Phase 2 L5", summary: "Gate history & flaky-gate detector from claims.md lock notes (npm run gate-history)", prNumber: 413 },
-    ];
-    return items.map((item) => {
-      const open = openPRs.find((p) => p.number === item.prNumber);
-      return {
-        ...item,
-        status: open ? "Open — queued for gates" : "Merged / closed",
-      };
-    });
+    const claudeOpen = openPRs.filter((p) => p.agent === "claude").sort((a, b) => a.number - b.number);
+    const items = claudeOpen.map((pr) => ({
+      id: pr.headRefName,
+      summary: pr.title,
+      prNumber: pr.number,
+      status: activeGate?.prNumber === pr.number ? "Holding gate slot" : "Open — queued for gates",
+    }));
+    const hasBacklog18 = claims.some((c) => /backlog 18/i.test(c.text));
+    if (hasBacklog18 && !claudeOpen.some((p) => p.headRefName === "phase2-explainer-skip")) {
+      items.push({
+        id: "phase2-explainer-skip",
+        summary: "Backlog 18 (Goal 1 speed): skip explainers gate when built explainers, verifier, src/ and vendor/ are byte-identical to main (7 tests pass)",
+        prNumber: null,
+        status: "Ready locally — opens after #403",
+      });
+    }
+    return items;
   }
 
   if (agent === "neon") {
@@ -511,7 +550,7 @@ function main() {
     "--state",
     "open",
     "--limit",
-    "50",
+    "100",
     "--json",
     "number,title,headRefName,isDraft,createdAt,updatedAt,statusCheckRollup,url",
   ]);
@@ -600,13 +639,13 @@ function main() {
     {
       id: "neon",
       name: "Neon",
-      focus: "Goal 4 Multi-Tab & Game-State Invariants (G1–G7)",
+      focus: "Goal 4 Multi-Tab, Widget & Game-State Invariants",
       accent: "emerald",
     },
   ];
 
   const agents = agentSpecs.map((spec) => {
-    const live = captureTmuxSummary(spec.id, openPRs, activeGate);
+    const live = captureTmuxSummary(spec.id, openPRs, activeGate, invariantsG, claims);
     const agentOpen = openPRs.filter((p) => p.agent === spec.id);
     const agentMerged = mergedPRs.filter((p) => p.agent === spec.id).slice(0, 8);
     return {
@@ -615,7 +654,7 @@ function main() {
       statusTone: live.stateTone,
       sessionActive: live.sessionActive,
       currentTask: live.currentTask,
-      claimedItems: getClaimedItems(spec.id, openPRs, invariantsG),
+      claimedItems: getClaimedItems(spec.id, openPRs, invariantsG, activeGate, claims),
       openPRs: agentOpen,
       recentMerges: agentMerged,
     };
