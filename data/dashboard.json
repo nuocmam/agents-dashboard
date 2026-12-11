@@ -1,46 +1,26 @@
 {
   "repo": "nuocmam/interesting-math-67",
   "repoUrl": "https://github.com/nuocmam/interesting-math-67",
-  "lastUpdatedISO": "2026-12-11T11:57:27.135Z",
-  "lastUpdatedCST": "2026-12-11 05:57 CST",
+  "lastUpdatedISO": "2026-12-11T12:11:03.952Z",
+  "lastUpdatedCST": "2026-12-11 06:11 CST",
   "mainHead": {
-    "sha": "ce2bf50327",
-    "timeCST": "2026-12-10 20:40 CST",
-    "subject": "Audit fixed-bug coverage through PR 401 (#404)"
+    "sha": "99f025d01c",
+    "timeCST": "2026-12-11 06:00 CST",
+    "subject": "Find mistakes sooner: test:changed, pre-push hook, gates --bail (L3) (#403)"
   },
   "summary": {
-    "totalOpenPRs": 49,
-    "workerOpenPRs": 48,
-    "queuedForGates": 47,
+    "totalOpenPRs": 48,
+    "workerOpenPRs": 47,
+    "queuedForGates": 46,
     "recentMergesTracked": 30,
-    "activeGateHolder": "claude"
+    "activeGateHolder": "free"
   },
   "gateSlot": {
-    "held": true,
-    "active": {
-      "agent": "claude",
-      "prNumber": 403,
-      "prTitle": "Find mistakes sooner: test:changed, pre-push hook, gates --bail (L3)",
-      "prUrl": "https://github.com/nuocmam/interesting-math-67/pull/403",
-      "branch": "phase2-fast-feedback",
-      "commit": "5b74fa925",
-      "sinceCST": "2026-12-11 04:39 CST",
-      "stage": "Holding the exclusive gate slot for PR #403 (Find mistakes sooner: test:changed, pre-push hook, gates --bail (L3)) since 2026-12-11 04:39 CST. 16 open PRs through #448. Backlog 18 (diff-aware explainer skip, 7 tests passing) is ready to open once this gate run finishes."
-    },
+    "held": false,
+    "active": null,
     "queue": [
       {
         "position": 1,
-        "prNumber": 403,
-        "title": "Find mistakes sooner: test:changed, pre-push hook, gates --bail (L3)",
-        "branch": "phase2-fast-feedback",
-        "agent": "claude",
-        "isDraft": false,
-        "url": "https://github.com/nuocmam/interesting-math-67/pull/403",
-        "role": "active",
-        "statusText": "Holding slot since 2026-12-11 04:39 CST"
-      },
-      {
-        "position": 2,
         "prNumber": 405,
         "title": "Keep a local browser problem report",
         "branch": "codex/phase2-r1-error-report",
@@ -51,7 +31,7 @@
         "statusText": "Next in slot — Codex #405 retry after #403 releases"
       },
       {
-        "position": 3,
+        "position": 2,
         "prNumber": 450,
         "title": "test: audit fixed bugs through #408",
         "branch": "codex/goal3-audit-402-408",
@@ -62,7 +42,7 @@
         "statusText": "Queued (Codex Goal 3 audit — after #405)"
       },
       {
-        "position": 4,
+        "position": 3,
         "prNumber": 406,
         "title": "Check five card answers by computer search (T1, batch 1)",
         "branch": "card-checks",
@@ -73,7 +53,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 5,
+        "position": 4,
         "prNumber": 407,
         "title": "Check the other 18 computer-search cards (T1, batches 2 and 3)",
         "branch": "card-checks-2",
@@ -84,7 +64,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 6,
+        "position": 5,
         "prNumber": 412,
         "title": "Add npm run coverage and npm run mutate (T4)",
         "branch": "phase2-coverage-mutation",
@@ -95,7 +75,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 7,
+        "position": 6,
         "prNumber": 413,
         "title": "Add npm run gate-history: failures by gate and the flaky list (L5)",
         "branch": "phase2-gate-history",
@@ -106,7 +86,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 8,
+        "position": 7,
         "prNumber": 420,
         "title": "Check import boundaries between src, scripts, test and the skills (S1)",
         "branch": "phase3-boundaries",
@@ -117,7 +97,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 9,
+        "position": 8,
         "prNumber": 422,
         "title": "One shared way to start the browser: launchBrowser(profile) (A4)",
         "branch": "phase3-browser-helper",
@@ -128,7 +108,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 10,
+        "position": 9,
         "prNumber": 424,
         "title": "Writing checks: grade range on every site-level place; npm run pr-text (S4)",
         "branch": "phase3-writing-checks",
@@ -139,7 +119,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 11,
+        "position": 10,
         "prNumber": 426,
         "title": "Explainer data: one field list, and unknown fields are refused (A2)",
         "branch": "phase3-explainer-schema",
@@ -150,7 +130,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 12,
+        "position": 11,
         "prNumber": 427,
         "title": "No-comments sweep: hooks, shell scripts, git config and generated CSS",
         "branch": "phase3-no-comments-sweep",
@@ -161,7 +141,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 13,
+        "position": 12,
         "prNumber": 428,
         "title": "SAT figure families in one list; refuse a problem two families claim (A3, step 1)",
         "branch": "phase3-figure-registry",
@@ -172,7 +152,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 14,
+        "position": 13,
         "prNumber": 429,
         "title": "Check seven more card answers by search (T1, batch 4)",
         "branch": "card-checks-3",
@@ -183,7 +163,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 15,
+        "position": 14,
         "prNumber": 442,
         "title": "Spoiler eval data for card prerequisites (phase 3 I2)",
         "branch": "phase3-spoiler-eval",
@@ -194,7 +174,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 16,
+        "position": 15,
         "prNumber": 445,
         "title": "Move tool for modules; name the deep solution files by card range (phase 3 C1, A3 step 2)",
         "branch": "phase3-codemod",
@@ -205,7 +185,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 17,
+        "position": 16,
         "prNumber": 447,
         "title": "Card checks, batch 5: Nos. 127, 128, 132, 135, 139, 165",
         "branch": "card-checks-4",
@@ -216,7 +196,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 18,
+        "position": 17,
         "prNumber": 448,
         "title": "Name the ML batch modules by topic",
         "branch": "phase3-topic-names",
@@ -227,7 +207,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 19,
+        "position": 18,
         "prNumber": 409,
         "title": "Preserve recatch gold across concurrent tabs (Goal 4 G1)",
         "branch": "neon/g1-recatch-gold-reconcile",
@@ -238,7 +218,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 20,
+        "position": 19,
         "prNumber": 411,
         "title": "Preserve caught card status, due date and version in reconcile (Goal 4 G2)",
         "branch": "neon/g2-reconciled-card-integrity",
@@ -249,7 +229,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 21,
+        "position": 20,
         "prNumber": 414,
         "title": "Clear orphaned peek on away removal to preserve progress backups (Goal 4 G3)",
         "branch": "neon/g3-progress-backup-preservation",
@@ -260,7 +240,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 22,
+        "position": 21,
         "prNumber": 415,
         "title": "Prove gentler-card DAG and Go further live rendering across all 200 cards (Goal 4 G4)",
         "branch": "neon/g4-graph-integrity",
@@ -271,7 +251,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 23,
+        "position": 22,
         "prNumber": 416,
         "title": "Prevent duplicating given numbers in Magic Square (Goal 4 G5)",
         "branch": "neon/g5-magicsquare-uniqueness",
@@ -282,7 +262,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 24,
+        "position": 23,
         "prNumber": 417,
         "title": "Bound Fifteen shuffle steps so shuffle always terminates (Goal 4 G6)",
         "branch": "neon/g6-fifteen-shuffle-termination",
@@ -293,7 +273,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 25,
+        "position": 24,
         "prNumber": 418,
         "title": "Require integer k in Balance Scale moves to preserve integer pans (Goal 4 G7)",
         "branch": "neon/g7-balance-integer-invariant",
@@ -304,7 +284,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 26,
+        "position": 25,
         "prNumber": 419,
         "title": "Round total minutes in hoursText so 60 min carries into hours (Goal 4 G8)",
         "branch": "neon/g8-hours-text-rounding",
@@ -315,7 +295,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 27,
+        "position": 26,
         "prNumber": 421,
         "title": "Canonicalize Make 24 fractions and guard zero denominator (Goal 4 G9)",
         "branch": "neon/g9-make24-rational-canonicalization",
@@ -326,7 +306,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 28,
+        "position": 27,
         "prNumber": 423,
         "title": "Reject out-of-bounds indices in Gem Board gemNeighbours (Goal 4 G10)",
         "branch": "neon/g10-gemboard-bounds",
@@ -337,7 +317,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 29,
+        "position": 28,
         "prNumber": 425,
         "title": "Guard Kit.steps toggle-off step lookup across step numberings (Goal 4 G11)",
         "branch": "neon/g11-explainer-kit-safety",
@@ -348,7 +328,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 30,
+        "position": 29,
         "prNumber": 430,
         "title": "Prove profile scopeKey injectivity and learnerData isolation (Goal 4 G12)",
         "branch": "neon/g12-profile-scope-isolation",
@@ -359,7 +339,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 31,
+        "position": 30,
         "prNumber": 431,
         "title": "Fix scratchpad timestamp and odd-length simplification bounds (Goal 4 G13)",
         "branch": "neon/g13-scratchpad-bounds",
@@ -370,7 +350,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 32,
+        "position": 31,
         "prNumber": 432,
         "title": "Settle in-flight saveDeck workers before throwing on error (Goal 4 G14)",
         "branch": "neon/g14-offline-pack-isolation",
@@ -381,7 +361,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 33,
+        "position": 32,
         "prNumber": 433,
         "title": "Prove collection filter, sort, and tally invariants (Goal 4 G15)",
         "branch": "neon/g15-collection-filter-sort",
@@ -392,7 +372,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 34,
+        "position": 33,
         "prNumber": 434,
         "title": "Prove encounter pool exclusion and grade-filter fallback invariants (Goal 4 G16)",
         "branch": "neon/g16-encounter-pool-fallback",
@@ -403,7 +383,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 35,
+        "position": 34,
         "prNumber": 435,
         "title": "Prove validateImport idempotence and prototype-key safety (Goal 4 G17)",
         "branch": "neon/g17-imported-deck-idempotence",
@@ -414,7 +394,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 36,
+        "position": 35,
         "prNumber": 436,
         "title": "Prove theme selection and theme-color fallback invariants (Goal 4 G18)",
         "branch": "neon/g18-theme-fallback",
@@ -425,7 +405,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 37,
+        "position": 36,
         "prNumber": 437,
         "title": "Reject bare query/hash delimiters in normalizeSiteUrl (Goal 4 G19)",
         "branch": "neon/g19-sitemap-invariants",
@@ -436,7 +416,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 38,
+        "position": 37,
         "prNumber": 438,
         "title": "Prove sceneChoice fallback and radioGroup roving-tabindex invariants (Goal 4 G20)",
         "branch": "neon/g20-scene-picker-invariants",
@@ -447,7 +427,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 39,
+        "position": 38,
         "prNumber": 439,
         "title": "Settle reloadLatest immediately on already-installed/redundant worker (Goal 4 G21)",
         "branch": "neon/g21-reload-settlement",
@@ -458,7 +438,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 40,
+        "position": 39,
         "prNumber": 440,
         "title": "Prove stage fullscreen toggle and Escape-exit invariants (Goal 4 G22)",
         "branch": "neon/g22-fullscreen-invariants",
@@ -469,7 +449,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 41,
+        "position": 40,
         "prNumber": 441,
         "title": "Reject whitespace-only bg3d-time in bg3dFrozen (Goal 4 G23)",
         "branch": "neon/g23-bg3d-invariants",
@@ -480,7 +460,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 42,
+        "position": 41,
         "prNumber": 443,
         "title": "Prove guide widget tuck, ARIA, and caught-count invariants (Goal 4 G24)",
         "branch": "neon/g24-guide-invariants",
@@ -491,7 +471,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 43,
+        "position": 42,
         "prNumber": 444,
         "title": "Prove shop UI state exclusivity and gameRng seed safety (Goal 4 G25)",
         "branch": "neon/g25-shop-ui-invariants",
@@ -502,7 +482,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 44,
+        "position": 43,
         "prNumber": 446,
         "title": "Prove onboarding coach gating and dismissal persistence (Goal 4 G26)",
         "branch": "neon/g26-onboarding-invariants",
@@ -513,7 +493,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 45,
+        "position": 44,
         "prNumber": 449,
         "title": "Prove mutilated chessboard domino-tiling invariant (Goal 4 G27)",
         "branch": "neon/g27-chessboard-invariant",
@@ -524,7 +504,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 46,
+        "position": 45,
         "prNumber": 451,
         "title": "Prove hint-ladder progression and reset invariants (Goal 4 G28)",
         "branch": "neon/g28-hint-ladder-invariants",
@@ -535,7 +515,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 47,
+        "position": 46,
         "prNumber": 452,
         "title": "Guard non-positive distance in initSpeed average-speed widget (Goal 4 G29)",
         "branch": "neon/g29-speed-widget-invariant",
@@ -556,7 +536,7 @@
       "status": "Queued Next (#405 Retry)",
       "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "PR #405 hit two explainers-gate timeouts overnight (all other gates passed; left open as draft). Queued next after #403 releases the gate slot. Draft PR #450 (Goal 3 audit through #408) is queued behind #405, with local Goal 2 pruning refactors (SAT graph helper, SAT bounds, shared gcd) staged across worktrees.",
+      "currentTask": "PR #405 hit two explainers-gate timeouts overnight (all other gates passed; left open as draft). Waiting to retry #405 in the gate slot. Draft PR #450 (Goal 3 audit through #408) is queued behind #405, with local Goal 2 pruning refactors (SAT graph helper, SAT bounds, shared gcd) staged across worktrees.",
       "claimedItems": [
         {
           "id": "Phase 2 R1",
@@ -755,17 +735,11 @@
       "name": "Claude",
       "focus": "Phase 2 Feedback Loops, Phase 3 Card Checks & Gate Tooling",
       "accent": "indigo",
-      "status": "Running Full Gates",
-      "statusTone": "active",
+      "status": "Watching Gate Slot",
+      "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "Holding the exclusive gate slot for PR #403 (Find mistakes sooner: test:changed, pre-push hook, gates --bail (L3)) since 2026-12-11 04:39 CST. 16 open PRs through #448. Backlog 18 (diff-aware explainer skip, 7 tests passing) is ready to open once this gate run finishes.",
+      "currentTask": "Managing 15 open Phase 2 & Phase 3 PRs (up to #448) queued for full gates.",
       "claimedItems": [
-        {
-          "id": "phase2-fast-feedback",
-          "summary": "Find mistakes sooner: test:changed, pre-push hook, gates --bail (L3)",
-          "prNumber": 403,
-          "status": "Holding gate slot"
-        },
         {
           "id": "card-checks",
           "summary": "Check five card answers by computer search (T1, batch 1)",
@@ -1088,24 +1062,25 @@
           "url": "https://github.com/nuocmam/interesting-math-67/pull/406",
           "agent": "claude",
           "superseded": false
-        },
+        }
+      ],
+      "recentMerges": [
         {
           "number": 403,
           "title": "Find mistakes sooner: test:changed, pre-push hook, gates --bail (L3)",
           "headRefName": "phase2-fast-feedback",
-          "isDraft": false,
-          "createdAtCST": "2026-12-09 22:27 CST",
-          "updatedAtCST": "2026-12-11 03:03 CST",
-          "checks": {
-            "label": "Local gates only",
-            "state": "none"
-          },
+          "mergedAt": "2026-12-11T12:00:50Z",
+          "mergedAtCST": "2026-12-11 06:00 CST",
           "url": "https://github.com/nuocmam/interesting-math-67/pull/403",
           "agent": "claude",
-          "superseded": false
-        }
-      ],
-      "recentMerges": [
+          "explanation": "npm run test:changed runs only the quick tests whose import closure holds a file that differs from origin/main. When a changed file is imported by no quick test (a doc, package.json, a page, a client script read as text), it runs every quick test, because a…",
+          "highlights": [
+            "npm run test:changed runs only the quick tests whose import closure holds a file that differs from origin/main. When a changed file is imported by no quick test (a doc, package.json, a page, a client script read as text), it runs every quick test, because a…",
+            ".githooks/pre-push runs npm run test:changed. A push therefore waits about 5 minutes at most, and a failing test stops the push before the 75-minute gates. Deep tests stay with the gates.",
+            "npm run gates -- --bail stops at the first failed gate and marks the rest \"not run\". The run still ends in FAILED, and npm run merge still needs a full pass.",
+            "The first hook run did damage. Git sets GIT_DIR and GIT_INDEX_FILE for a hook, and test/gate-scope-sound.test.mjs makes a scratch git repository. With those variables set, its git commands ran in my real checkout: they made a branch base and 3 commits there."
+          ]
+        },
         {
           "number": 402,
           "title": "Gates use their own copy of the pinned browser (L7)",
@@ -1216,22 +1191,6 @@
             "The client files share one function scope. Each file is therefore linted inside the same bundle that the site uses (scripts/lint/client-bundle.mjs). Each error is reported at the file's own line. A name declared in two files, or a name declared nowhere, now…",
             "src/build/client-files.mjs holds the file order and the page data names. The build stops when the page data names differ.",
             "Only src/client/progress.js touches browser storage:"
-          ]
-        },
-        {
-          "number": 389,
-          "title": "Pin Node and Playwright for gate runs (R4)",
-          "headRefName": "pinned-toolchain",
-          "mergedAt": "2026-12-08T19:00:40Z",
-          "mergedAtCST": "2026-12-08 13:00 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/389",
-          "agent": "claude",
-          "explanation": ".node-version pins Node 26, and .playwright-version pins Playwright 1.63.0. Today both Claude's and Codex's gate runs use Homebrew Node 26.12.0 and Playwright 1.63.0 (Chromium build 1243).",
-          "highlights": [
-            ".node-version pins Node 26, and .playwright-version pins Playwright 1.63.0. Today both Claude's and Codex's gate runs use Homebrew Node 26.12.0 and Playwright 1.63.0 (Chromium build 1243).",
-            "npm run gates prints the toolchain after it takes the gate slot.",
-            "When a version differs, the gates stop with exit 3, free the slot, and say how to fix it.",
-            "summary.json records the toolchain, so each gate result names the tools that made it."
           ]
         }
       ]
@@ -1913,6 +1872,22 @@
   ],
   "previousPRs": [
     {
+      "number": 403,
+      "title": "Find mistakes sooner: test:changed, pre-push hook, gates --bail (L3)",
+      "headRefName": "phase2-fast-feedback",
+      "mergedAt": "2026-12-11T12:00:50Z",
+      "mergedAtCST": "2026-12-11 06:00 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/403",
+      "agent": "claude",
+      "explanation": "npm run test:changed runs only the quick tests whose import closure holds a file that differs from origin/main. When a changed file is imported by no quick test (a doc, package.json, a page, a client script read as text), it runs every quick test, because a…",
+      "highlights": [
+        "npm run test:changed runs only the quick tests whose import closure holds a file that differs from origin/main. When a changed file is imported by no quick test (a doc, package.json, a page, a client script read as text), it runs every quick test, because a…",
+        ".githooks/pre-push runs npm run test:changed. A push therefore waits about 5 minutes at most, and a failing test stops the push before the 75-minute gates. Deep tests stay with the gates.",
+        "npm run gates -- --bail stops at the first failed gate and marks the rest \"not run\". The run still ends in FAILED, and npm run merge still needs a full pass.",
+        "The first hook run did damage. Git sets GIT_DIR and GIT_INDEX_FILE for a hook, and test/gate-scope-sound.test.mjs makes a scratch git repository. With those variables set, its git commands ran in my real checkout: they made a branch base and 3 commits there."
+      ]
+    },
+    {
       "number": 404,
       "title": "Audit fixed-bug coverage through PR 401",
       "headRefName": "codex/goal3-audit-398-401",
@@ -2360,22 +2335,6 @@
         "three-variable Karnaugh maps, including an unused bit",
         "Kruskal's algorithm",
         "linear congruences"
-      ]
-    },
-    {
-      "number": 374,
-      "title": "Card prerequisites, batch 3: Nos. 125 to 169",
-      "headRefName": "card-prereqs-b3",
-      "mergedAt": "2026-12-07T15:37:15Z",
-      "mergedAtCST": "2026-12-07 09:37 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/374",
-      "agent": "claude",
-      "explanation": "This PR adds card prerequisites for batch 3 (Nos. 125 to 169), in card-number order.",
-      "highlights": [
-        "This PR adds card prerequisites for batch 3 (Nos. 125 to 169), in card-number order.",
-        "23 cards are tagged, with 1 tag each: 1 high, 20 medium and 2 low. Learners see 21 of these cards.",
-        "22 cards have no prerequisite topic, each with a reason.",
-        "Tagged conservatively. Codex's reviews of batches 1 and 2 removed 12 tags that named a card's decisive step. In this batch, a card gets no topic when its named tool is also its decisive step: the Pythagorean setups (Nos. 141 to 143), the combinations and sy…"
       ]
     }
   ],
