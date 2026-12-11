@@ -1,0 +1,757 @@
+{
+  "repo": "nuocmam/interesting-math-67",
+  "repoUrl": "https://github.com/nuocmam/interesting-math-67",
+  "lastUpdatedISO": "2026-12-11T03:37:47.443Z",
+  "lastUpdatedCST": "2026-12-10 21:37 CST",
+  "mainHead": {
+    "sha": "ce2bf50327",
+    "timeCST": "2026-12-10 20:40 CST",
+    "subject": "Audit fixed-bug coverage through PR 401 (#404)"
+  },
+  "summary": {
+    "totalOpenPRs": 15,
+    "workerOpenPRs": 14,
+    "queuedForGates": 13,
+    "recentMergesTracked": 30,
+    "activeGateHolder": "codex"
+  },
+  "gateSlot": {
+    "held": true,
+    "active": {
+      "agent": "codex",
+      "prNumber": 405,
+      "prTitle": "Keep a local browser problem report",
+      "prUrl": "https://github.com/nuocmam/interesting-math-67/pull/405",
+      "branch": "codex/phase2-r1-error-report",
+      "commit": "5299e8ee2",
+      "sinceCST": "2026-12-10 20:44 CST",
+      "stage": "Holding the exclusive gate slot for PR #405 (Phase 2 R1 local browser problem report). Running contrast check gate (check, smoke, live-smoke & offline-smoke passed) (58m 21s elapsed)."
+    },
+    "queue": [
+      {
+        "position": 1,
+        "prNumber": 405,
+        "title": "Keep a local browser problem report",
+        "branch": "codex/phase2-r1-error-report",
+        "agent": "codex",
+        "isDraft": true,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/405",
+        "role": "active",
+        "statusText": "Holding slot since 2026-12-10 20:44 CST"
+      },
+      {
+        "position": 2,
+        "prNumber": 403,
+        "title": "Find mistakes sooner: test:changed, pre-push hook, gates --bail (L3)",
+        "branch": "phase2-fast-feedback",
+        "agent": "claude",
+        "isDraft": false,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/403",
+        "role": "queued",
+        "statusText": "Queued (Claude batch — sync main before gates)"
+      },
+      {
+        "position": 3,
+        "prNumber": 406,
+        "title": "Check five card answers by computer search (T1, batch 1)",
+        "branch": "card-checks",
+        "agent": "claude",
+        "isDraft": false,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/406",
+        "role": "queued",
+        "statusText": "Queued (Claude batch — sync main before gates)"
+      },
+      {
+        "position": 4,
+        "prNumber": 407,
+        "title": "Check the other 18 computer-search cards (T1, batches 2 and 3)",
+        "branch": "card-checks-2",
+        "agent": "claude",
+        "isDraft": false,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/407",
+        "role": "queued",
+        "statusText": "Queued (Claude batch — sync main before gates)"
+      },
+      {
+        "position": 5,
+        "prNumber": 412,
+        "title": "Add npm run coverage and npm run mutate (T4)",
+        "branch": "phase2-coverage-mutation",
+        "agent": "claude",
+        "isDraft": false,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/412",
+        "role": "queued",
+        "statusText": "Queued (Claude batch — sync main before gates)"
+      },
+      {
+        "position": 6,
+        "prNumber": 413,
+        "title": "Add npm run gate-history: failures by gate and the flaky list (L5)",
+        "branch": "phase2-gate-history",
+        "agent": "claude",
+        "isDraft": false,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/413",
+        "role": "queued",
+        "statusText": "Queued (Claude batch — sync main before gates)"
+      },
+      {
+        "position": 7,
+        "prNumber": 409,
+        "title": "Preserve recatch gold across concurrent tabs (Goal 4 G1)",
+        "branch": "neon/g1-recatch-gold-reconcile",
+        "agent": "neon",
+        "isDraft": true,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/409",
+        "role": "queued",
+        "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
+      },
+      {
+        "position": 8,
+        "prNumber": 411,
+        "title": "Preserve caught card status, due date and version in reconcile (Goal 4 G2)",
+        "branch": "neon/g2-reconciled-card-integrity",
+        "agent": "neon",
+        "isDraft": true,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/411",
+        "role": "queued",
+        "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
+      },
+      {
+        "position": 9,
+        "prNumber": 414,
+        "title": "Clear orphaned peek on away removal to preserve progress backups (Goal 4 G3)",
+        "branch": "neon/g3-progress-backup-preservation",
+        "agent": "neon",
+        "isDraft": true,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/414",
+        "role": "queued",
+        "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
+      },
+      {
+        "position": 10,
+        "prNumber": 415,
+        "title": "Prove gentler-card DAG and Go further live rendering across all 200 cards (Goal 4 G4)",
+        "branch": "neon/g4-graph-integrity",
+        "agent": "neon",
+        "isDraft": true,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/415",
+        "role": "queued",
+        "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
+      },
+      {
+        "position": 11,
+        "prNumber": 416,
+        "title": "Prevent duplicating given numbers in Magic Square (Goal 4 G5)",
+        "branch": "neon/g5-magicsquare-uniqueness",
+        "agent": "neon",
+        "isDraft": true,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/416",
+        "role": "queued",
+        "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
+      },
+      {
+        "position": 12,
+        "prNumber": 417,
+        "title": "Bound Fifteen shuffle steps so shuffle always terminates (Goal 4 G6)",
+        "branch": "neon/g6-fifteen-shuffle-termination",
+        "agent": "neon",
+        "isDraft": true,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/417",
+        "role": "queued",
+        "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
+      },
+      {
+        "position": 13,
+        "prNumber": 418,
+        "title": "Require integer k in Balance Scale moves to preserve integer pans (Goal 4 G7)",
+        "branch": "neon/g7-balance-integer-invariant",
+        "agent": "neon",
+        "isDraft": true,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/418",
+        "role": "queued",
+        "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "id": "codex",
+      "name": "Codex",
+      "focus": "Goal 3 Fixed-Bug Properties, Phase 1/2 Reliability & Reachability",
+      "accent": "amber",
+      "status": "Running Full Gates",
+      "statusTone": "active",
+      "sessionActive": true,
+      "currentTask": "Holding the exclusive gate slot for PR #405 (Phase 2 R1 local browser problem report). Running contrast check gate (check, smoke, live-smoke & offline-smoke passed) (58m 21s elapsed).",
+      "claimedItems": [
+        {
+          "id": "Phase 2 R1",
+          "summary": "Local browser error log and Settings problem report UI (no network sending or scheduling)",
+          "prNumber": 405,
+          "status": "Full gates running"
+        },
+        {
+          "id": "Goal 3 Audit",
+          "summary": "Fixed-bug property coverage audit through PR #401",
+          "prNumber": 404,
+          "status": "Merged 2026-12-10 20:40 CST"
+        },
+        {
+          "id": "Draft #386",
+          "summary": "Earlier Goal 3 audit through #385 (superseded by merged #398; noted as closable)",
+          "prNumber": 386,
+          "status": "Superseded"
+        }
+      ],
+      "openPRs": [
+        {
+          "number": 405,
+          "title": "Keep a local browser problem report",
+          "headRefName": "codex/phase2-r1-error-report",
+          "isDraft": true,
+          "createdAtCST": "2026-12-10 00:14 CST",
+          "updatedAtCST": "2026-12-10 20:44 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/405",
+          "agent": "codex",
+          "superseded": false
+        },
+        {
+          "number": 386,
+          "title": "Audit fixed-bug properties through #385",
+          "headRefName": "codex/goal3-audit-381-385",
+          "isDraft": true,
+          "createdAtCST": "2026-12-08 05:58 CST",
+          "updatedAtCST": "2026-12-08 05:58 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/386",
+          "agent": "codex",
+          "superseded": true
+        }
+      ],
+      "recentMerges": [
+        {
+          "number": 404,
+          "title": "Audit fixed-bug coverage through PR 401",
+          "headRefName": "codex/goal3-audit-398-401",
+          "mergedAt": "2026-12-11T02:40:44Z",
+          "mergedAtCST": "2026-12-10 20:40 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/404",
+          "agent": "codex"
+        },
+        {
+          "number": 400,
+          "title": "Record final reachability cleanup gates",
+          "headRefName": "codex/phase2-s6-report",
+          "mergedAt": "2026-12-09T12:45:47Z",
+          "mergedAtCST": "2026-12-09 06:45 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/400",
+          "agent": "codex"
+        },
+        {
+          "number": 399,
+          "title": "Prune unreferenced verifier exports",
+          "headRefName": "codex/phase2-unused-exports",
+          "mergedAt": "2026-12-09T12:36:08Z",
+          "mergedAtCST": "2026-12-09 06:36 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/399",
+          "agent": "codex"
+        },
+        {
+          "number": 398,
+          "title": "Audit fixed-bug properties through PR 397",
+          "headRefName": "codex/goal3-audit-381-397",
+          "mergedAt": "2026-12-09T10:27:58Z",
+          "mergedAtCST": "2026-12-09 04:27 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/398",
+          "agent": "codex"
+        },
+        {
+          "number": 397,
+          "title": "Freeze storage keys and card identities",
+          "headRefName": "codex/phase1-frozen-lists",
+          "mergedAt": "2026-12-09T09:08:36Z",
+          "mergedAtCST": "2026-12-09 03:08 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/397",
+          "agent": "codex"
+        },
+        {
+          "number": 396,
+          "title": "Preserve damaged progress before cleanup",
+          "headRefName": "codex/phase1-r2-progress-backup",
+          "mergedAt": "2026-12-09T07:39:53Z",
+          "mergedAtCST": "2026-12-09 01:39 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/396",
+          "agent": "codex"
+        },
+        {
+          "number": 395,
+          "title": "Add gold and heart state contracts",
+          "headRefName": "codex/goal4-ledger-contracts",
+          "mergedAt": "2026-12-09T06:12:55Z",
+          "mergedAtCST": "2026-12-09 00:12 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/395",
+          "agent": "codex"
+        },
+        {
+          "number": 385,
+          "title": "Fix concurrent card catches across tabs",
+          "headRefName": "codex/a1-storage-convergence",
+          "mergedAt": "2026-12-08T10:28:38Z",
+          "mergedAtCST": "2026-12-08 04:28 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/385",
+          "agent": "codex"
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "focus": "Phase 2 Feedback Loops, Phase 3 Card Checks & Gate Tooling",
+      "accent": "indigo",
+      "status": "Watching Gate Slot",
+      "statusTone": "waiting",
+      "sessionActive": true,
+      "currentTask": "Finished Phase 2 L5 (PR #413, gate-history tool). Idle with a background watcher waiting for Codex's #405 to merge before gating 5 queued PRs one at a time.",
+      "claimedItems": [
+        {
+          "id": "Phase 2 L3",
+          "summary": "Fast feedback: test:changed, pre-push hook, and gates --bail",
+          "prNumber": 403,
+          "status": "Open — queued for gates"
+        },
+        {
+          "id": "Phase 3 T1 (1)",
+          "summary": "Computer-search answer verification modules (batch 1, 5 cards)",
+          "prNumber": 406,
+          "status": "Open — queued for gates"
+        },
+        {
+          "id": "Phase 3 T1 (2–3)",
+          "summary": "Computer-search answer verification modules (batches 2–3, 18 cards)",
+          "prNumber": 407,
+          "status": "Open — queued for gates"
+        },
+        {
+          "id": "Phase 2 T4",
+          "summary": "Built-in coverage table (npm run coverage) and mutation tool (npm run mutate)",
+          "prNumber": 412,
+          "status": "Open — queued for gates"
+        },
+        {
+          "id": "Phase 2 L5",
+          "summary": "Gate history & flaky-gate detector from claims.md lock notes (npm run gate-history)",
+          "prNumber": 413,
+          "status": "Open — queued for gates"
+        }
+      ],
+      "openPRs": [
+        {
+          "number": 413,
+          "title": "Add npm run gate-history: failures by gate and the flaky list (L5)",
+          "headRefName": "phase2-gate-history",
+          "isDraft": false,
+          "createdAtCST": "2026-12-10 18:03 CST",
+          "updatedAtCST": "2026-12-10 18:03 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/413",
+          "agent": "claude",
+          "superseded": false
+        },
+        {
+          "number": 412,
+          "title": "Add npm run coverage and npm run mutate (T4)",
+          "headRefName": "phase2-coverage-mutation",
+          "isDraft": false,
+          "createdAtCST": "2026-12-10 16:14 CST",
+          "updatedAtCST": "2026-12-10 16:14 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/412",
+          "agent": "claude",
+          "superseded": false
+        },
+        {
+          "number": 407,
+          "title": "Check the other 18 computer-search cards (T1, batches 2 and 3)",
+          "headRefName": "card-checks-2",
+          "isDraft": false,
+          "createdAtCST": "2026-12-10 01:09 CST",
+          "updatedAtCST": "2026-12-10 15:03 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/407",
+          "agent": "claude",
+          "superseded": false
+        },
+        {
+          "number": 406,
+          "title": "Check five card answers by computer search (T1, batch 1)",
+          "headRefName": "card-checks",
+          "isDraft": false,
+          "createdAtCST": "2026-12-10 01:05 CST",
+          "updatedAtCST": "2026-12-10 01:05 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/406",
+          "agent": "claude",
+          "superseded": false
+        },
+        {
+          "number": 403,
+          "title": "Find mistakes sooner: test:changed, pre-push hook, gates --bail (L3)",
+          "headRefName": "phase2-fast-feedback",
+          "isDraft": false,
+          "createdAtCST": "2026-12-09 22:27 CST",
+          "updatedAtCST": "2026-12-10 14:59 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/403",
+          "agent": "claude",
+          "superseded": false
+        }
+      ],
+      "recentMerges": [
+        {
+          "number": 402,
+          "title": "Gates use their own copy of the pinned browser (L7)",
+          "headRefName": "hermetic-browser",
+          "mergedAt": "2026-12-10T06:55:19Z",
+          "mergedAtCST": "2026-12-10 00:55 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/402",
+          "agent": "claude"
+        },
+        {
+          "number": 401,
+          "title": "Fuzz the deck import and the expression parser (T6)",
+          "headRefName": "phase2-fuzz",
+          "mergedAt": "2026-12-10T05:26:38Z",
+          "mergedAtCST": "2026-12-09 23:26 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/401",
+          "agent": "claude"
+        },
+        {
+          "number": 394,
+          "title": "Format the Node-side code with a pinned Prettier (S5)",
+          "headRefName": "prettier",
+          "mergedAt": "2026-12-09T03:13:18Z",
+          "mergedAtCST": "2026-12-08 21:13 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/394",
+          "agent": "claude"
+        },
+        {
+          "number": 393,
+          "title": "Live smoke for any address; publish to a preview first (R5)",
+          "headRefName": "live-smoke",
+          "mergedAt": "2026-12-09T00:06:58Z",
+          "mergedAtCST": "2026-12-08 18:06 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/393",
+          "agent": "claude"
+        },
+        {
+          "number": 392,
+          "title": "Contrast gate: measure after animations end, so results repeat (L4)",
+          "headRefName": "contrast-speed",
+          "mergedAt": "2026-12-08T22:54:36Z",
+          "mergedAtCST": "2026-12-08 16:54 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/392",
+          "agent": "claude"
+        },
+        {
+          "number": 391,
+          "title": "Add npm run differential: prove a change keeps a command's output (T3)",
+          "headRefName": "differential",
+          "mergedAt": "2026-12-08T21:42:10Z",
+          "mergedAtCST": "2026-12-08 15:42 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/391",
+          "agent": "claude"
+        },
+        {
+          "number": 390,
+          "title": "Lint client files at their source; one module touches storage (A1, S2)",
+          "headRefName": "client-lint",
+          "mergedAt": "2026-12-08T20:20:52Z",
+          "mergedAtCST": "2026-12-08 14:20 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/390",
+          "agent": "claude"
+        },
+        {
+          "number": 389,
+          "title": "Pin Node and Playwright for gate runs (R4)",
+          "headRefName": "pinned-toolchain",
+          "mergedAt": "2026-12-08T19:00:40Z",
+          "mergedAtCST": "2026-12-08 13:00 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/389",
+          "agent": "claude"
+        }
+      ]
+    },
+    {
+      "id": "neon",
+      "name": "Neon",
+      "focus": "Goal 4 Multi-Tab & Game-State Invariants (G1–G7)",
+      "accent": "emerald",
+      "status": "Standing By",
+      "statusTone": "waiting",
+      "sessionActive": true,
+      "currentTask": "Completed Goal 4 invariants G1–G7 (7 locally verified draft PRs queued behind Codex and Claude). Standing by for G8 or gate-slot go-ahead.",
+      "claimedItems": [
+        {
+          "id": "Goal 4 G1",
+          "summary": "Two-tab recatch gold durability",
+          "prNumber": 409,
+          "status": "Counterexample Fixed (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G2",
+          "summary": "Reconciled caught-card integrity",
+          "prNumber": 411,
+          "status": "Counterexample Fixed (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G3",
+          "summary": "Damaged-progress backup preservation",
+          "prNumber": 414,
+          "status": "Counterexample Fixed (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G4",
+          "summary": "Card prerequisite and gentler-card graph integrity",
+          "prNumber": 415,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G5",
+          "summary": "Magic Square grid uniqueness and given-cell immutability",
+          "prNumber": 416,
+          "status": "Counterexample Fixed (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G6",
+          "summary": "Fifteen shuffle termination and query-parameter bounds",
+          "prNumber": 417,
+          "status": "Counterexample Fixed (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G7",
+          "summary": "Balance Scale integer-pan and solution preservation",
+          "prNumber": 418,
+          "status": "Counterexample Fixed (Draft PR)",
+          "risk": "Medium"
+        }
+      ],
+      "openPRs": [
+        {
+          "number": 418,
+          "title": "Require integer k in Balance Scale moves to preserve integer pans (Goal 4 G7)",
+          "headRefName": "neon/g7-balance-integer-invariant",
+          "isDraft": true,
+          "createdAtCST": "2026-12-10 21:12 CST",
+          "updatedAtCST": "2026-12-10 21:12 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/418",
+          "agent": "neon",
+          "superseded": false
+        },
+        {
+          "number": 417,
+          "title": "Bound Fifteen shuffle steps so shuffle always terminates (Goal 4 G6)",
+          "headRefName": "neon/g6-fifteen-shuffle-termination",
+          "isDraft": true,
+          "createdAtCST": "2026-12-10 20:45 CST",
+          "updatedAtCST": "2026-12-10 20:45 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/417",
+          "agent": "neon",
+          "superseded": false
+        },
+        {
+          "number": 416,
+          "title": "Prevent duplicating given numbers in Magic Square (Goal 4 G5)",
+          "headRefName": "neon/g5-magicsquare-uniqueness",
+          "isDraft": true,
+          "createdAtCST": "2026-12-10 19:12 CST",
+          "updatedAtCST": "2026-12-10 19:12 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/416",
+          "agent": "neon",
+          "superseded": false
+        },
+        {
+          "number": 415,
+          "title": "Prove gentler-card DAG and Go further live rendering across all 200 cards (Goal 4 G4)",
+          "headRefName": "neon/g4-graph-integrity",
+          "isDraft": true,
+          "createdAtCST": "2026-12-10 18:14 CST",
+          "updatedAtCST": "2026-12-10 18:14 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/415",
+          "agent": "neon",
+          "superseded": false
+        },
+        {
+          "number": 414,
+          "title": "Clear orphaned peek on away removal to preserve progress backups (Goal 4 G3)",
+          "headRefName": "neon/g3-progress-backup-preservation",
+          "isDraft": true,
+          "createdAtCST": "2026-12-10 18:06 CST",
+          "updatedAtCST": "2026-12-10 18:07 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/414",
+          "agent": "neon",
+          "superseded": false
+        },
+        {
+          "number": 411,
+          "title": "Preserve caught card status, due date and version in reconcile (Goal 4 G2)",
+          "headRefName": "neon/g2-reconciled-card-integrity",
+          "isDraft": true,
+          "createdAtCST": "2026-12-10 16:04 CST",
+          "updatedAtCST": "2026-12-10 16:06 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/411",
+          "agent": "neon",
+          "superseded": false
+        },
+        {
+          "number": 409,
+          "title": "Preserve recatch gold across concurrent tabs (Goal 4 G1)",
+          "headRefName": "neon/g1-recatch-gold-reconcile",
+          "isDraft": true,
+          "createdAtCST": "2026-12-10 15:49 CST",
+          "updatedAtCST": "2026-12-10 15:49 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/409",
+          "agent": "neon",
+          "superseded": false
+        }
+      ],
+      "recentMerges": []
+    }
+  ],
+  "invariantsG": [
+    {
+      "id": "G1",
+      "title": "Two-tab recatch gold durability",
+      "status": "Counterexample Fixed (Draft PR)",
+      "risk": "High",
+      "prNumber": 409
+    },
+    {
+      "id": "G2",
+      "title": "Reconciled caught-card integrity",
+      "status": "Counterexample Fixed (Draft PR)",
+      "risk": "High",
+      "prNumber": 411
+    },
+    {
+      "id": "G3",
+      "title": "Damaged-progress backup preservation",
+      "status": "Counterexample Fixed (Draft PR)",
+      "risk": "Medium",
+      "prNumber": 414
+    },
+    {
+      "id": "G4",
+      "title": "Card prerequisite and gentler-card graph integrity",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": 415
+    },
+    {
+      "id": "G5",
+      "title": "Magic Square grid uniqueness and given-cell immutability",
+      "status": "Counterexample Fixed (Draft PR)",
+      "risk": "High",
+      "prNumber": 416
+    },
+    {
+      "id": "G6",
+      "title": "Fifteen shuffle termination and query-parameter bounds",
+      "status": "Counterexample Fixed (Draft PR)",
+      "risk": "High",
+      "prNumber": 417
+    },
+    {
+      "id": "G7",
+      "title": "Balance Scale integer-pan and solution preservation",
+      "status": "Counterexample Fixed (Draft PR)",
+      "risk": "Medium",
+      "prNumber": 418
+    }
+  ],
+  "otherPRs": {
+    "open": [
+      {
+        "number": 410,
+        "title": "Type domain, build, and validator modules (Phase 1)",
+        "headRefName": "feat/type-safety-phase-1",
+        "isDraft": false,
+        "createdAtCST": "2026-12-10 15:59 CST",
+        "updatedAtCST": "2026-12-10 20:42 CST",
+        "checks": {
+          "label": "Local gates only",
+          "state": "none"
+        },
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/410",
+        "agent": "other",
+        "superseded": false
+      }
+    ],
+    "recentMerges": [
+      {
+        "number": 408,
+        "title": "Add strict TypeScript noEmit gate (Phase 0)",
+        "headRefName": "feat/type-safety-phase-0",
+        "mergedAt": "2026-12-10T17:37:01Z",
+        "mergedAtCST": "2026-12-10 11:37 CST",
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/408",
+        "agent": "other"
+      }
+    ]
+  }
+}

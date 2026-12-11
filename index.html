@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agents Task Dashboard — interesting-math-67</title>
+    <meta
+      name="description"
+      content="Read-only task, PR, merge, and gate-queue status dashboard for Codex, Claude, and Neon working on nuocmam/interesting-math-67."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="header-main">
+          <div class="eyebrow">
+            <span class="dot-live" aria-hidden="true"></span>
+            Autonomous Agent Operations
+          </div>
+          <h1>Agents Task Dashboard</h1>
+          <p class="subtitle">
+            Read-only status for <strong>Codex</strong>, <strong>Claude</strong>, and
+            <strong>Neon</strong> on
+            <a id="repo-link" href="https://github.com/nuocmam/interesting-math-67" target="_blank" rel="noopener noreferrer">
+              nuocmam/interesting-math-67
+            </a>
+          </p>
+        </div>
+        <div class="header-meta">
+          <div class="meta-pill">
+            <span class="meta-label">Last Updated</span>
+            <strong id="last-updated">Loading…</strong>
+          </div>
+          <div class="meta-pill" id="main-head-pill" hidden>
+            <span class="meta-label">main HEAD</span>
+            <strong id="main-head-value"></strong>
+          </div>
+        </div>
+      </header>
+
+      <main id="dashboard-root" aria-live="polite">
+        <section class="kpi-grid" id="kpi-grid" aria-label="Summary metrics"></section>
+
+        <section class="panel" id="gate-section" aria-labelledby="gate-heading">
+          <div class="panel-head">
+            <div>
+              <h2 id="gate-heading">Exclusive Gate Slot &amp; Queue Order</h2>
+              <p class="panel-sub">
+                Only one full browser gate run executes on the machine at a time; queued PRs sync
+                <code>main</code> before taking the lock.
+              </p>
+            </div>
+            <span class="badge" id="gate-lock-badge">Checking…</span>
+          </div>
+          <div id="gate-active-banner"></div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col">#</th>
+                  <th scope="col">Agent</th>
+                  <th scope="col">Pull Request</th>
+                  <th scope="col">Branch</th>
+                  <th scope="col">State</th>
+                  <th scope="col">Queue Status</th>
+                </tr>
+              </thead>
+              <tbody id="gate-queue-body"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="agents-controls" aria-label="Filter agents">
+          <div class="tablist" role="tablist" aria-label="Agent views">
+            <button type="button" role="tab" class="tab-btn is-active" aria-selected="true" data-filter="all">
+              All Agents
+            </button>
+            <button type="button" role="tab" class="tab-btn" aria-selected="false" data-filter="codex">
+              Codex
+            </button>
+            <button type="button" role="tab" class="tab-btn" aria-selected="false" data-filter="claude">
+              Claude
+            </button>
+            <button type="button" role="tab" class="tab-btn" aria-selected="false" data-filter="neon">
+              Neon
+            </button>
+          </div>
+        </section>
+
+        <section id="agents-container" class="agents-stack" aria-label="Agent details"></section>
+
+        <section class="panel other-panel" id="other-section" hidden>
+          <details>
+            <summary>
+              <span class="summary-title">Other Repository PRs (Outside the 3 Worker Agents)</span>
+              <span class="badge badge-neutral" id="other-count">0</span>
+            </summary>
+            <div id="other-content" class="other-content"></div>
+          </details>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>
+          Public read-only snapshot generated from GitHub PR metadata, <code>main</code> commit
+          history, <code>claims.md</code>, <code>invariants-candidates.md</code>, and summarized
+          agent session status. All timestamps shown in <strong>CST</strong>.
+        </p>
+      </footer>
+    </div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
