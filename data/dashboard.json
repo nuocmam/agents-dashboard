@@ -1,46 +1,26 @@
 {
   "repo": "nuocmam/interesting-math-67",
   "repoUrl": "https://github.com/nuocmam/interesting-math-67",
-  "lastUpdatedISO": "2026-12-11T20:11:28.053Z",
-  "lastUpdatedCST": "2026-12-11 14:11 CST",
+  "lastUpdatedISO": "2026-12-11T21:11:35.224Z",
+  "lastUpdatedCST": "2026-12-11 15:11 CST",
   "mainHead": {
-    "sha": "111f81dcfc",
-    "timeCST": "2026-12-11 12:45 CST",
-    "subject": "Type domain, build, and validator modules (Phase 1) (#410)"
+    "sha": "4f3338181a",
+    "timeCST": "2026-12-11 14:56 CST",
+    "subject": "Skip the explainers stage when its inputs equal main (#453)"
   },
   "summary": {
     "totalOpenPRs": 53,
     "workerOpenPRs": 52,
     "queuedForGates": 52,
     "recentMergesTracked": 30,
-    "activeGateHolder": "claude"
+    "activeGateHolder": "free"
   },
   "gateSlot": {
-    "held": true,
-    "active": {
-      "agent": "claude",
-      "prNumber": 453,
-      "prTitle": "Skip the explainers stage when its inputs equal main",
-      "prUrl": "https://github.com/nuocmam/interesting-math-67/pull/453",
-      "branch": "phase2-explainer-skip",
-      "commit": "1161619ba",
-      "sinceCST": "2026-12-11 13:35 CST",
-      "stage": "Holding the exclusive gate slot for PR #453 (Skip the explainers stage when its inputs equal main) since 2026-12-11 13:35 CST. 18 open PRs through #463. Backlog 18 (diff-aware explainer skip, 7 tests passing) is ready to open once this gate run finishes."
-    },
+    "held": false,
+    "active": null,
     "queue": [
       {
         "position": 1,
-        "prNumber": 453,
-        "title": "Skip the explainers stage when its inputs equal main",
-        "branch": "phase2-explainer-skip",
-        "agent": "claude",
-        "isDraft": false,
-        "url": "https://github.com/nuocmam/interesting-math-67/pull/453",
-        "role": "active",
-        "statusText": "Holding slot since 2026-12-11 13:35 CST"
-      },
-      {
-        "position": 2,
         "prNumber": 405,
         "title": "Keep a local browser problem report",
         "branch": "codex/phase2-r1-error-report",
@@ -51,7 +31,7 @@
         "statusText": "Next in slot — Codex #405 retry after #403 releases"
       },
       {
-        "position": 3,
+        "position": 2,
         "prNumber": 450,
         "title": "test: audit fixed bugs through #408",
         "branch": "codex/goal3-audit-402-408",
@@ -62,7 +42,7 @@
         "statusText": "Queued (Codex Goal 3 audit — after #405)"
       },
       {
-        "position": 4,
+        "position": 3,
         "prNumber": 407,
         "title": "Check the other 18 computer-search cards (T1, batches 2 and 3)",
         "branch": "card-checks-2",
@@ -73,7 +53,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 5,
+        "position": 4,
         "prNumber": 412,
         "title": "Add npm run coverage and npm run mutate (T4)",
         "branch": "phase2-coverage-mutation",
@@ -84,7 +64,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 6,
+        "position": 5,
         "prNumber": 413,
         "title": "Add npm run gate-history: failures by gate and the flaky list (L5)",
         "branch": "phase2-gate-history",
@@ -95,7 +75,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 7,
+        "position": 6,
         "prNumber": 420,
         "title": "Check import boundaries between src, scripts, test and the skills (S1)",
         "branch": "phase3-boundaries",
@@ -106,7 +86,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 8,
+        "position": 7,
         "prNumber": 422,
         "title": "One shared way to start the browser: launchBrowser(profile) (A4)",
         "branch": "phase3-browser-helper",
@@ -117,7 +97,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 9,
+        "position": 8,
         "prNumber": 424,
         "title": "Writing checks: grade range on every site-level place; npm run pr-text (S4)",
         "branch": "phase3-writing-checks",
@@ -128,7 +108,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 10,
+        "position": 9,
         "prNumber": 426,
         "title": "Explainer data: one field list, and unknown fields are refused (A2)",
         "branch": "phase3-explainer-schema",
@@ -139,7 +119,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 11,
+        "position": 10,
         "prNumber": 427,
         "title": "No-comments sweep: hooks, shell scripts, git config and generated CSS",
         "branch": "phase3-no-comments-sweep",
@@ -150,7 +130,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 12,
+        "position": 11,
         "prNumber": 428,
         "title": "SAT figure families in one list; refuse a problem two families claim (A3, step 1)",
         "branch": "phase3-figure-registry",
@@ -161,7 +141,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 13,
+        "position": 12,
         "prNumber": 429,
         "title": "Check seven more card answers by search (T1, batch 4)",
         "branch": "card-checks-3",
@@ -172,7 +152,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 14,
+        "position": 13,
         "prNumber": 442,
         "title": "Spoiler eval data for card prerequisites (phase 3 I2)",
         "branch": "phase3-spoiler-eval",
@@ -183,7 +163,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 15,
+        "position": 14,
         "prNumber": 445,
         "title": "Move tool for modules; name the deep solution files by card range (phase 3 C1, A3 step 2)",
         "branch": "phase3-codemod",
@@ -194,7 +174,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 16,
+        "position": 15,
         "prNumber": 447,
         "title": "Card checks, batch 5: Nos. 127, 128, 132, 135, 139, 165",
         "branch": "card-checks-4",
@@ -205,7 +185,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 17,
+        "position": 16,
         "prNumber": 448,
         "title": "Move tool and topic names for batch-named modules (combined: #445, #448, #455, #457, #458, #460)",
         "branch": "phase3-topic-names",
@@ -216,7 +196,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 18,
+        "position": 17,
         "prNumber": 461,
         "title": "Card prerequisites: Jack's second review of the low tags",
         "branch": "phase3-prereq-low",
@@ -227,7 +207,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 19,
+        "position": 18,
         "prNumber": 462,
         "title": "Hearts refill on a later day, at least 12 hours after the last refill",
         "branch": "phase3-hearts-refill",
@@ -238,13 +218,24 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 20,
-        "prNumber": 463,
+        "position": 19,
+        "prNumber": 465,
         "title": "Gates: skip the contrast stage when its inputs match main",
         "branch": "phase2-contrast-skip",
         "agent": "claude",
         "isDraft": false,
-        "url": "https://github.com/nuocmam/interesting-math-67/pull/463",
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/465",
+        "role": "queued",
+        "statusText": "Queued (Claude — sync main before gates)"
+      },
+      {
+        "position": 20,
+        "prNumber": 466,
+        "title": "Ask for a What's new entry only when a learner-visible page changes",
+        "branch": "phase2-whats-new-scope",
+        "agent": "claude",
+        "isDraft": false,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/466",
         "role": "queued",
         "statusText": "Queued (Claude — sync main before gates)"
       },
@@ -611,7 +602,7 @@
       "status": "Queued Next (#405 Retry)",
       "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "PR #405 hit two explainers-gate timeouts overnight (all other gates passed; left open as draft). Queued next after #453 releases the gate slot. Draft PR #450 (Goal 3 audit through #408) is queued behind #405, with local Goal 2 pruning refactors (SAT graph helper, SAT bounds, shared gcd) staged across worktrees.",
+      "currentTask": "PR #405 hit two explainers-gate timeouts overnight (all other gates passed; left open as draft). Waiting to retry #405 in the gate slot. Draft PR #450 (Goal 3 audit through #408) is queued behind #405, with local Goal 2 pruning refactors (SAT graph helper, SAT bounds, shared gcd) staged across worktrees.",
       "claimedItems": [
         {
           "id": "Phase 2 R1",
@@ -789,10 +780,10 @@
       "name": "Claude",
       "focus": "Phase 2 Feedback Loops, Phase 3 Card Checks & Gate Tooling",
       "accent": "indigo",
-      "status": "Running Full Gates",
-      "statusTone": "active",
+      "status": "Watching Gate Slot",
+      "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "Holding the exclusive gate slot for PR #453 (Skip the explainers stage when its inputs equal main) since 2026-12-11 13:35 CST. 18 open PRs through #463. Backlog 18 (diff-aware explainer skip, 7 tests passing) is ready to open once this gate run finishes.",
+      "currentTask": "Managing 18 open Phase 2 & Phase 3 PRs (up to #466) queued for full gates.",
       "claimedItems": [
         {
           "id": "card-checks-2",
@@ -879,12 +870,6 @@
           "status": "Open — queued for gates"
         },
         {
-          "id": "phase2-explainer-skip",
-          "summary": "Skip the explainers stage when its inputs equal main",
-          "prNumber": 453,
-          "status": "Holding gate slot"
-        },
-        {
           "id": "phase3-prereq-low",
           "summary": "Card prerequisites: Jack's second review of the low tags",
           "prNumber": 461,
@@ -899,23 +884,50 @@
         {
           "id": "phase2-contrast-skip",
           "summary": "Gates: skip the contrast stage when its inputs match main",
-          "prNumber": 463,
+          "prNumber": 465,
           "status": "Open — queued for gates"
+        },
+        {
+          "id": "phase2-whats-new-scope",
+          "summary": "Ask for a What's new entry only when a learner-visible page changes",
+          "prNumber": 466,
+          "status": "Open — queued for gates"
+        },
+        {
+          "id": "phase2-explainer-skip",
+          "summary": "Backlog 18 (Goal 1 speed): skip explainers gate when built explainers, verifier, src/ and vendor/ are byte-identical to main (7 tests pass)",
+          "prNumber": null,
+          "status": "Ready locally — opens after #403"
         }
       ],
       "openPRs": [
         {
-          "number": 463,
-          "title": "Gates: skip the contrast stage when its inputs match main",
-          "headRefName": "phase2-contrast-skip",
+          "number": 466,
+          "title": "Ask for a What's new entry only when a learner-visible page changes",
+          "headRefName": "phase2-whats-new-scope",
           "isDraft": false,
-          "createdAtCST": "2026-12-11 12:45 CST",
-          "updatedAtCST": "2026-12-11 12:45 CST",
+          "createdAtCST": "2026-12-11 15:08 CST",
+          "updatedAtCST": "2026-12-11 15:08 CST",
           "checks": {
             "label": "Local gates only",
             "state": "none"
           },
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/463",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/466",
+          "agent": "claude",
+          "superseded": false
+        },
+        {
+          "number": 465,
+          "title": "Gates: skip the contrast stage when its inputs match main",
+          "headRefName": "phase2-contrast-skip",
+          "isDraft": false,
+          "createdAtCST": "2026-12-11 15:03 CST",
+          "updatedAtCST": "2026-12-11 15:03 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/465",
           "agent": "claude",
           "superseded": false
         },
@@ -946,21 +958,6 @@
             "state": "none"
           },
           "url": "https://github.com/nuocmam/interesting-math-67/pull/461",
-          "agent": "claude",
-          "superseded": false
-        },
-        {
-          "number": 453,
-          "title": "Skip the explainers stage when its inputs equal main",
-          "headRefName": "phase2-explainer-skip",
-          "isDraft": false,
-          "createdAtCST": "2026-12-11 06:20 CST",
-          "updatedAtCST": "2026-12-11 13:35 CST",
-          "checks": {
-            "label": "Local gates only",
-            "state": "none"
-          },
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/453",
           "agent": "claude",
           "superseded": false
         },
@@ -1177,6 +1174,22 @@
       ],
       "recentMerges": [
         {
+          "number": 453,
+          "title": "Skip the explainers stage when its inputs equal main",
+          "headRefName": "phase2-explainer-skip",
+          "mergedAt": "2026-12-11T20:56:03Z",
+          "mergedAtCST": "2026-12-11 14:56 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/453",
+          "agent": "claude",
+          "explanation": "Backlog 18 (goal 1 speed). Jack approved the proposal on 2026-12-11 at 05:43 CST.",
+          "highlights": [
+            "Backlog 18 (goal 1 speed). Jack approved the proposal on 2026-12-11 at 05:43 CST.",
+            "A full gate run takes about 130 minutes. The explainers stage takes about 95 of them.",
+            "A tool, test or doc PR does not change an explainer page. It still got the full explainers stage.",
+            "scripts/gate-scope.mjs gets explainerInputsDiffering(repo) and explainerSkip(differing)."
+          ]
+        },
+        {
           "number": 460,
           "title": "Name the SAT final geometry modules by topic",
           "headRefName": "phase3-sat-names",
@@ -1287,22 +1300,6 @@
             "npm run browsers puts the build there:",
             "When the global cache has the same build, it makes a copy-on-write clone (cp -c). The clone takes no extra disk until a file changes. On this Mac, free disk stayed at 12 GiB."
           ]
-        },
-        {
-          "number": 401,
-          "title": "Fuzz the deck import and the expression parser (T6)",
-          "headRefName": "phase2-fuzz",
-          "mergedAt": "2026-12-10T05:26:38Z",
-          "mergedAtCST": "2026-12-09 23:26 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/401",
-          "agent": "claude",
-          "explanation": "test/fuzz-parsers.test.mjs adds seeded fuzz tests for the two parsers that read outside input:",
-          "highlights": [
-            "test/fuzz-parsers.test.mjs adds seeded fuzz tests for the two parsers that read outside input:",
-            "validateImport (src/client/imports.js) reads any deck file a learner picks. The test makes 400 mutations of the built example deck: it deletes, retypes or pads fields, makes duplicate ids, makes 0, 500 or 501 cards, and adds markup and long strings. 10% of…",
-            "Kit.expr (src/explainers/kit.js) reads expressions in explainer data. The test makes 600 inputs: half from a small expression grammar, half random tokens, and 5% deeply nested brackets.",
-            "Each input must give one of two results, within 200 ms:"
-          ]
         }
       ]
     },
@@ -1314,7 +1311,7 @@
       "status": "Standing By",
       "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "Completed Goal 4 invariants G1–G44 (32 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G45, G46, G47. Standing by for next invariant or gate slot.",
+      "currentTask": "Completed Goal 4 invariants G1–G54 (32 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G55, G56, G57, G58, G59, G60, G61, G62, G63, G64, G65. Standing by for next invariant or gate slot.",
       "claimedItems": [
         {
           "id": "Goal 4 G1",
@@ -1627,20 +1624,146 @@
         {
           "id": "Goal 4 G45",
           "summary": "Redirect-page target and refresh-tag invariants (`src/render/moved.mjs`)",
-          "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "prNumber": 453,
+          "status": "Proven (Draft PR)",
           "risk": "Medium"
         },
         {
           "id": "Goal 4 G46",
           "summary": "Guide-page type, rarity, and rubric completeness (`src/render/guide.mjs`)",
-          "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "prNumber": 453,
+          "status": "Proven (Draft PR)",
           "risk": "Medium"
         },
         {
           "id": "Goal 4 G47",
           "summary": "Print-packet pagination and pair symmetry (`src/render/print.mjs`)",
+          "prNumber": 453,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G48",
+          "summary": "Content-version hashing invariants (`src/build/content-version.mjs`)",
+          "prNumber": 453,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G49",
+          "summary": "GLSL minifier preservation invariants (`src/build/assets.mjs`)",
+          "prNumber": 453,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G50",
+          "summary": "What's New page rendering invariants (`src/render/whats-new.mjs`)",
+          "prNumber": 453,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G51",
+          "summary": "Collection page chip counts, grade options, and grid completeness (`src/render/collection.mjs`)",
+          "prNumber": 453,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G52",
+          "summary": "Shop and game page hook/catalog parity (`src/render/shop.mjs`)",
+          "prNumber": 453,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G53",
+          "summary": "Home page encounter link and root-path invariants (`src/render/home.mjs`)",
+          "prNumber": 453,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G54",
+          "summary": "Progress page renderer type-row and grade-row parity (`src/render/progress.mjs`)",
+          "prNumber": 453,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G55",
+          "summary": "Backgrounds and settings dialog parity (`src/render/backgrounds.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G56",
+          "summary": "Offline controls and imports page hook invariants (`src/render/decks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G57",
+          "summary": "Gem Board game page renderer invariants (`src/render/game.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G58",
+          "summary": "Concepts page renderer invariants (`src/render/concepts.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G59",
+          "summary": "Layout shell renderer invariants (`src/render/layout.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G60",
+          "summary": "Illustrated scenery SVG integrity (`src/render/scenery.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G61",
+          "summary": "Problem page renderer choice and hook invariants (`src/render/problem.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G62",
+          "summary": "Solution page renderer peek-hook and card-link invariants (`src/render/solution.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G63",
+          "summary": "Choice list structure and uniqueness invariants (`src/choices.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G64",
+          "summary": "Shop catalog pricing and uniqueness invariants (`src/shop.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G65",
+          "summary": "Deep worked-solution catalog invariants (`src/deep.mjs`)",
           "prNumber": null,
           "status": "Unstarted (Backlog)",
           "risk": "Medium"
@@ -2133,6 +2256,22 @@
   ],
   "previousPRs": [
     {
+      "number": 453,
+      "title": "Skip the explainers stage when its inputs equal main",
+      "headRefName": "phase2-explainer-skip",
+      "mergedAt": "2026-12-11T20:56:03Z",
+      "mergedAtCST": "2026-12-11 14:56 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/453",
+      "agent": "claude",
+      "explanation": "Backlog 18 (goal 1 speed). Jack approved the proposal on 2026-12-11 at 05:43 CST.",
+      "highlights": [
+        "Backlog 18 (goal 1 speed). Jack approved the proposal on 2026-12-11 at 05:43 CST.",
+        "A full gate run takes about 130 minutes. The explainers stage takes about 95 of them.",
+        "A tool, test or doc PR does not change an explainer page. It still got the full explainers stage.",
+        "scripts/gate-scope.mjs gets explainerInputsDiffering(repo) and explainerSkip(differing)."
+      ]
+    },
+    {
       "number": 410,
       "title": "Type domain, build, and validator modules (Phase 1)",
       "headRefName": "feat/type-safety-phase-1",
@@ -2582,22 +2721,6 @@
         "Extend the past-fixes inventory through merged PR #380, recording existing property coverage for #373 and #377 and the properties added by #378.",
         "Add a reader-friendly What's New entry."
       ]
-    },
-    {
-      "number": 381,
-      "title": "Add discrete explainers, batch 16 (b054, the last 4)",
-      "headRefName": "discrete-b16",
-      "mergedAt": "2026-12-08T02:46:53Z",
-      "mergedAtCST": "2026-12-07 20:46 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/381",
-      "agent": "claude",
-      "explanation": "This PR adds the last 4 discrete math explainers (b054). With #380, every one of the 304 discrete problems has an explainer.",
-      "highlights": [
-        "This PR adds the last 4 discrete math explainers (b054). With #380, every one of the 304 discrete problems has an explainer.",
-        "the cost of breadth-first search: 2V + 2E, so Θ(V + E)",
-        "matrix Dijkstra: 2V², so Θ(V²)",
-        "directed reachability: in P, with a path certificate"
-      ]
     }
   ],
   "invariantsG": [
@@ -2912,20 +3035,146 @@
     {
       "id": "G45",
       "title": "Redirect-page target and refresh-tag invariants (`src/render/moved.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "Medium",
-      "prNumber": null
+      "prNumber": 453
     },
     {
       "id": "G46",
       "title": "Guide-page type, rarity, and rubric completeness (`src/render/guide.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": 453
+    },
+    {
+      "id": "G47",
+      "title": "Print-packet pagination and pair symmetry (`src/render/print.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": 453
+    },
+    {
+      "id": "G48",
+      "title": "Content-version hashing invariants (`src/build/content-version.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": 453
+    },
+    {
+      "id": "G49",
+      "title": "GLSL minifier preservation invariants (`src/build/assets.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": 453
+    },
+    {
+      "id": "G50",
+      "title": "What's New page rendering invariants (`src/render/whats-new.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": 453
+    },
+    {
+      "id": "G51",
+      "title": "Collection page chip counts, grade options, and grid completeness (`src/render/collection.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": 453
+    },
+    {
+      "id": "G52",
+      "title": "Shop and game page hook/catalog parity (`src/render/shop.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": 453
+    },
+    {
+      "id": "G53",
+      "title": "Home page encounter link and root-path invariants (`src/render/home.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": 453
+    },
+    {
+      "id": "G54",
+      "title": "Progress page renderer type-row and grade-row parity (`src/render/progress.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": 453
+    },
+    {
+      "id": "G55",
+      "title": "Backgrounds and settings dialog parity (`src/render/backgrounds.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G56",
+      "title": "Offline controls and imports page hook invariants (`src/render/decks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G57",
+      "title": "Gem Board game page renderer invariants (`src/render/game.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G58",
+      "title": "Concepts page renderer invariants (`src/render/concepts.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G59",
+      "title": "Layout shell renderer invariants (`src/render/layout.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G60",
+      "title": "Illustrated scenery SVG integrity (`src/render/scenery.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G61",
+      "title": "Problem page renderer choice and hook invariants (`src/render/problem.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G62",
+      "title": "Solution page renderer peek-hook and card-link invariants (`src/render/solution.mjs`)",
       "status": "Unstarted (Backlog)",
       "risk": "Medium",
       "prNumber": null
     },
     {
-      "id": "G47",
-      "title": "Print-packet pagination and pair symmetry (`src/render/print.mjs`)",
+      "id": "G63",
+      "title": "Choice list structure and uniqueness invariants (`src/choices.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G64",
+      "title": "Shop catalog pricing and uniqueness invariants (`src/shop.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G65",
+      "title": "Deep worked-solution catalog invariants (`src/deep.mjs`)",
       "status": "Unstarted (Backlog)",
       "risk": "Medium",
       "prNumber": null
