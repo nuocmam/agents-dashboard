@@ -1,8 +1,8 @@
 {
   "repo": "nuocmam/interesting-math-67",
   "repoUrl": "https://github.com/nuocmam/interesting-math-67",
-  "lastUpdatedISO": "2026-12-11T17:57:21.008Z",
-  "lastUpdatedCST": "2026-12-11 11:57 CST",
+  "lastUpdatedISO": "2026-12-11T18:11:18.134Z",
+  "lastUpdatedCST": "2026-12-11 12:11 CST",
   "mainHead": {
     "sha": "91e93a4320",
     "timeCST": "2026-12-11 08:06 CST",
@@ -13,14 +13,34 @@
     "workerOpenPRs": 53,
     "queuedForGates": 53,
     "recentMergesTracked": 30,
-    "activeGateHolder": "free"
+    "activeGateHolder": "claude"
   },
   "gateSlot": {
-    "held": false,
-    "active": null,
+    "held": true,
+    "active": {
+      "agent": "claude",
+      "prNumber": 453,
+      "prTitle": "Skip the explainers stage when its inputs equal main",
+      "prUrl": "https://github.com/nuocmam/interesting-math-67/pull/453",
+      "branch": "phase2-explainer-skip",
+      "commit": "b62c8f647",
+      "sinceCST": "2026-12-11 12:02 CST",
+      "stage": "Holding the exclusive gate slot for PR #453 (Skip the explainers stage when its inputs equal main) since 2026-12-11 12:02 CST. 19 open PRs through #460. Backlog 18 (diff-aware explainer skip, 7 tests passing) is ready to open once this gate run finishes."
+    },
     "queue": [
       {
         "position": 1,
+        "prNumber": 453,
+        "title": "Skip the explainers stage when its inputs equal main",
+        "branch": "phase2-explainer-skip",
+        "agent": "claude",
+        "isDraft": false,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/453",
+        "role": "active",
+        "statusText": "Holding slot since 2026-12-11 12:02 CST"
+      },
+      {
+        "position": 2,
         "prNumber": 405,
         "title": "Keep a local browser problem report",
         "branch": "codex/phase2-r1-error-report",
@@ -31,7 +51,7 @@
         "statusText": "Next in slot — Codex #405 retry after #403 releases"
       },
       {
-        "position": 2,
+        "position": 3,
         "prNumber": 450,
         "title": "test: audit fixed bugs through #408",
         "branch": "codex/goal3-audit-402-408",
@@ -42,7 +62,7 @@
         "statusText": "Queued (Codex Goal 3 audit — after #405)"
       },
       {
-        "position": 3,
+        "position": 4,
         "prNumber": 407,
         "title": "Check the other 18 computer-search cards (T1, batches 2 and 3)",
         "branch": "card-checks-2",
@@ -53,7 +73,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 4,
+        "position": 5,
         "prNumber": 412,
         "title": "Add npm run coverage and npm run mutate (T4)",
         "branch": "phase2-coverage-mutation",
@@ -64,7 +84,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 5,
+        "position": 6,
         "prNumber": 413,
         "title": "Add npm run gate-history: failures by gate and the flaky list (L5)",
         "branch": "phase2-gate-history",
@@ -75,7 +95,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 6,
+        "position": 7,
         "prNumber": 420,
         "title": "Check import boundaries between src, scripts, test and the skills (S1)",
         "branch": "phase3-boundaries",
@@ -86,7 +106,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 7,
+        "position": 8,
         "prNumber": 422,
         "title": "One shared way to start the browser: launchBrowser(profile) (A4)",
         "branch": "phase3-browser-helper",
@@ -97,7 +117,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 8,
+        "position": 9,
         "prNumber": 424,
         "title": "Writing checks: grade range on every site-level place; npm run pr-text (S4)",
         "branch": "phase3-writing-checks",
@@ -108,7 +128,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 9,
+        "position": 10,
         "prNumber": 426,
         "title": "Explainer data: one field list, and unknown fields are refused (A2)",
         "branch": "phase3-explainer-schema",
@@ -119,7 +139,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 10,
+        "position": 11,
         "prNumber": 427,
         "title": "No-comments sweep: hooks, shell scripts, git config and generated CSS",
         "branch": "phase3-no-comments-sweep",
@@ -130,7 +150,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 11,
+        "position": 12,
         "prNumber": 428,
         "title": "SAT figure families in one list; refuse a problem two families claim (A3, step 1)",
         "branch": "phase3-figure-registry",
@@ -141,7 +161,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 12,
+        "position": 13,
         "prNumber": 429,
         "title": "Check seven more card answers by search (T1, batch 4)",
         "branch": "card-checks-3",
@@ -152,7 +172,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 13,
+        "position": 14,
         "prNumber": 442,
         "title": "Spoiler eval data for card prerequisites (phase 3 I2)",
         "branch": "phase3-spoiler-eval",
@@ -163,7 +183,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 14,
+        "position": 15,
         "prNumber": 445,
         "title": "Move tool for modules; name the deep solution files by card range (phase 3 C1, A3 step 2)",
         "branch": "phase3-codemod",
@@ -174,7 +194,7 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 15,
+        "position": 16,
         "prNumber": 447,
         "title": "Card checks, batch 5: Nos. 127, 128, 132, 135, 139, 165",
         "branch": "card-checks-4",
@@ -185,24 +205,13 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 16,
+        "position": 17,
         "prNumber": 448,
         "title": "Name the ML batch modules by topic",
         "branch": "phase3-topic-names",
         "agent": "claude",
         "isDraft": false,
         "url": "https://github.com/nuocmam/interesting-math-67/pull/448",
-        "role": "queued",
-        "statusText": "Queued (Claude — sync main before gates)"
-      },
-      {
-        "position": 17,
-        "prNumber": 453,
-        "title": "Skip the explainers stage when its inputs equal main",
-        "branch": "phase2-explainer-skip",
-        "agent": "claude",
-        "isDraft": false,
-        "url": "https://github.com/nuocmam/interesting-math-67/pull/453",
         "role": "queued",
         "statusText": "Queued (Claude — sync main before gates)"
       },
@@ -613,7 +622,7 @@
       "status": "Queued Next (#405 Retry)",
       "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "PR #405 hit two explainers-gate timeouts overnight (all other gates passed; left open as draft). Waiting to retry #405 in the gate slot. Draft PR #450 (Goal 3 audit through #408) is queued behind #405, with local Goal 2 pruning refactors (SAT graph helper, SAT bounds, shared gcd) staged across worktrees.",
+      "currentTask": "PR #405 hit two explainers-gate timeouts overnight (all other gates passed; left open as draft). Queued next after #453 releases the gate slot. Draft PR #450 (Goal 3 audit through #408) is queued behind #405, with local Goal 2 pruning refactors (SAT graph helper, SAT bounds, shared gcd) staged across worktrees.",
       "claimedItems": [
         {
           "id": "Phase 2 R1",
@@ -791,10 +800,10 @@
       "name": "Claude",
       "focus": "Phase 2 Feedback Loops, Phase 3 Card Checks & Gate Tooling",
       "accent": "indigo",
-      "status": "Watching Gate Slot",
-      "statusTone": "waiting",
+      "status": "Running Full Gates",
+      "statusTone": "active",
       "sessionActive": true,
-      "currentTask": "Managing 19 open Phase 2 & Phase 3 PRs (up to #460) queued for full gates.",
+      "currentTask": "Holding the exclusive gate slot for PR #453 (Skip the explainers stage when its inputs equal main) since 2026-12-11 12:02 CST. 19 open PRs through #460. Backlog 18 (diff-aware explainer skip, 7 tests passing) is ready to open once this gate run finishes.",
       "claimedItems": [
         {
           "id": "card-checks-2",
@@ -884,7 +893,7 @@
           "id": "phase2-explainer-skip",
           "summary": "Skip the explainers stage when its inputs equal main",
           "prNumber": 453,
-          "status": "Open — queued for gates"
+          "status": "Holding gate slot"
         },
         {
           "id": "phase3-test-names",
@@ -978,7 +987,7 @@
           "headRefName": "phase2-explainer-skip",
           "isDraft": false,
           "createdAtCST": "2026-12-11 06:20 CST",
-          "updatedAtCST": "2026-12-11 06:20 CST",
+          "updatedAtCST": "2026-12-11 12:02 CST",
           "checks": {
             "label": "Local gates only",
             "state": "none"
