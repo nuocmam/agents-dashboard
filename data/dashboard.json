@@ -1,17 +1,17 @@
 {
   "repo": "nuocmam/interesting-math-67",
   "repoUrl": "https://github.com/nuocmam/interesting-math-67",
-  "lastUpdatedISO": "2026-12-11T12:11:03.952Z",
-  "lastUpdatedCST": "2026-12-11 06:11 CST",
+  "lastUpdatedISO": "2026-12-11T14:06:42.950Z",
+  "lastUpdatedCST": "2026-12-11 08:06 CST",
   "mainHead": {
     "sha": "99f025d01c",
     "timeCST": "2026-12-11 06:00 CST",
     "subject": "Find mistakes sooner: test:changed, pre-push hook, gates --bail (L3) (#403)"
   },
   "summary": {
-    "totalOpenPRs": 48,
-    "workerOpenPRs": 47,
-    "queuedForGates": 46,
+    "totalOpenPRs": 55,
+    "workerOpenPRs": 54,
+    "queuedForGates": 54,
     "recentMergesTracked": 30,
     "activeGateHolder": "free"
   },
@@ -208,6 +208,61 @@
       },
       {
         "position": 18,
+        "prNumber": 453,
+        "title": "Skip the explainers stage when its inputs equal main",
+        "branch": "phase2-explainer-skip",
+        "agent": "claude",
+        "isDraft": false,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/453",
+        "role": "queued",
+        "statusText": "Queued (Claude — sync main before gates)"
+      },
+      {
+        "position": 19,
+        "prNumber": 455,
+        "title": "Name the ML test files and fixtures by topic",
+        "branch": "phase3-test-names",
+        "agent": "claude",
+        "isDraft": false,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/455",
+        "role": "queued",
+        "statusText": "Queued (Claude — sync main before gates)"
+      },
+      {
+        "position": 20,
+        "prNumber": 457,
+        "title": "Name the mathml batch modules by topic",
+        "branch": "phase3-mathml-names",
+        "agent": "claude",
+        "isDraft": false,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/457",
+        "role": "queued",
+        "statusText": "Queued (Claude — sync main before gates)"
+      },
+      {
+        "position": 21,
+        "prNumber": 458,
+        "title": "Name the discrete and probstat final modules by topic",
+        "branch": "phase3-discrete-probstat-names",
+        "agent": "claude",
+        "isDraft": false,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/458",
+        "role": "queued",
+        "statusText": "Queued (Claude — sync main before gates)"
+      },
+      {
+        "position": 22,
+        "prNumber": 460,
+        "title": "Name the SAT final geometry modules by topic",
+        "branch": "phase3-sat-names",
+        "agent": "claude",
+        "isDraft": false,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/460",
+        "role": "queued",
+        "statusText": "Queued (Claude — sync main before gates)"
+      },
+      {
+        "position": 23,
         "prNumber": 409,
         "title": "Preserve recatch gold across concurrent tabs (Goal 4 G1)",
         "branch": "neon/g1-recatch-gold-reconcile",
@@ -218,7 +273,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 19,
+        "position": 24,
         "prNumber": 411,
         "title": "Preserve caught card status, due date and version in reconcile (Goal 4 G2)",
         "branch": "neon/g2-reconciled-card-integrity",
@@ -229,7 +284,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 20,
+        "position": 25,
         "prNumber": 414,
         "title": "Clear orphaned peek on away removal to preserve progress backups (Goal 4 G3)",
         "branch": "neon/g3-progress-backup-preservation",
@@ -240,7 +295,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 21,
+        "position": 26,
         "prNumber": 415,
         "title": "Prove gentler-card DAG and Go further live rendering across all 200 cards (Goal 4 G4)",
         "branch": "neon/g4-graph-integrity",
@@ -251,7 +306,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 22,
+        "position": 27,
         "prNumber": 416,
         "title": "Prevent duplicating given numbers in Magic Square (Goal 4 G5)",
         "branch": "neon/g5-magicsquare-uniqueness",
@@ -262,7 +317,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 23,
+        "position": 28,
         "prNumber": 417,
         "title": "Bound Fifteen shuffle steps so shuffle always terminates (Goal 4 G6)",
         "branch": "neon/g6-fifteen-shuffle-termination",
@@ -273,7 +328,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 24,
+        "position": 29,
         "prNumber": 418,
         "title": "Require integer k in Balance Scale moves to preserve integer pans (Goal 4 G7)",
         "branch": "neon/g7-balance-integer-invariant",
@@ -284,7 +339,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 25,
+        "position": 30,
         "prNumber": 419,
         "title": "Round total minutes in hoursText so 60 min carries into hours (Goal 4 G8)",
         "branch": "neon/g8-hours-text-rounding",
@@ -295,7 +350,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 26,
+        "position": 31,
         "prNumber": 421,
         "title": "Canonicalize Make 24 fractions and guard zero denominator (Goal 4 G9)",
         "branch": "neon/g9-make24-rational-canonicalization",
@@ -306,7 +361,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 27,
+        "position": 32,
         "prNumber": 423,
         "title": "Reject out-of-bounds indices in Gem Board gemNeighbours (Goal 4 G10)",
         "branch": "neon/g10-gemboard-bounds",
@@ -317,7 +372,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 28,
+        "position": 33,
         "prNumber": 425,
         "title": "Guard Kit.steps toggle-off step lookup across step numberings (Goal 4 G11)",
         "branch": "neon/g11-explainer-kit-safety",
@@ -328,7 +383,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 29,
+        "position": 34,
         "prNumber": 430,
         "title": "Prove profile scopeKey injectivity and learnerData isolation (Goal 4 G12)",
         "branch": "neon/g12-profile-scope-isolation",
@@ -339,7 +394,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 30,
+        "position": 35,
         "prNumber": 431,
         "title": "Fix scratchpad timestamp and odd-length simplification bounds (Goal 4 G13)",
         "branch": "neon/g13-scratchpad-bounds",
@@ -350,7 +405,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 31,
+        "position": 36,
         "prNumber": 432,
         "title": "Settle in-flight saveDeck workers before throwing on error (Goal 4 G14)",
         "branch": "neon/g14-offline-pack-isolation",
@@ -361,7 +416,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 32,
+        "position": 37,
         "prNumber": 433,
         "title": "Prove collection filter, sort, and tally invariants (Goal 4 G15)",
         "branch": "neon/g15-collection-filter-sort",
@@ -372,7 +427,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 33,
+        "position": 38,
         "prNumber": 434,
         "title": "Prove encounter pool exclusion and grade-filter fallback invariants (Goal 4 G16)",
         "branch": "neon/g16-encounter-pool-fallback",
@@ -383,7 +438,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 34,
+        "position": 39,
         "prNumber": 435,
         "title": "Prove validateImport idempotence and prototype-key safety (Goal 4 G17)",
         "branch": "neon/g17-imported-deck-idempotence",
@@ -394,7 +449,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 35,
+        "position": 40,
         "prNumber": 436,
         "title": "Prove theme selection and theme-color fallback invariants (Goal 4 G18)",
         "branch": "neon/g18-theme-fallback",
@@ -405,7 +460,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 36,
+        "position": 41,
         "prNumber": 437,
         "title": "Reject bare query/hash delimiters in normalizeSiteUrl (Goal 4 G19)",
         "branch": "neon/g19-sitemap-invariants",
@@ -416,7 +471,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 37,
+        "position": 42,
         "prNumber": 438,
         "title": "Prove sceneChoice fallback and radioGroup roving-tabindex invariants (Goal 4 G20)",
         "branch": "neon/g20-scene-picker-invariants",
@@ -427,7 +482,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 38,
+        "position": 43,
         "prNumber": 439,
         "title": "Settle reloadLatest immediately on already-installed/redundant worker (Goal 4 G21)",
         "branch": "neon/g21-reload-settlement",
@@ -438,7 +493,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 39,
+        "position": 44,
         "prNumber": 440,
         "title": "Prove stage fullscreen toggle and Escape-exit invariants (Goal 4 G22)",
         "branch": "neon/g22-fullscreen-invariants",
@@ -449,7 +504,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 40,
+        "position": 45,
         "prNumber": 441,
         "title": "Reject whitespace-only bg3d-time in bg3dFrozen (Goal 4 G23)",
         "branch": "neon/g23-bg3d-invariants",
@@ -460,7 +515,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 41,
+        "position": 46,
         "prNumber": 443,
         "title": "Prove guide widget tuck, ARIA, and caught-count invariants (Goal 4 G24)",
         "branch": "neon/g24-guide-invariants",
@@ -471,7 +526,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 42,
+        "position": 47,
         "prNumber": 444,
         "title": "Prove shop UI state exclusivity and gameRng seed safety (Goal 4 G25)",
         "branch": "neon/g25-shop-ui-invariants",
@@ -482,7 +537,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 43,
+        "position": 48,
         "prNumber": 446,
         "title": "Prove onboarding coach gating and dismissal persistence (Goal 4 G26)",
         "branch": "neon/g26-onboarding-invariants",
@@ -493,7 +548,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 44,
+        "position": 49,
         "prNumber": 449,
         "title": "Prove mutilated chessboard domino-tiling invariant (Goal 4 G27)",
         "branch": "neon/g27-chessboard-invariant",
@@ -504,7 +559,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 45,
+        "position": 50,
         "prNumber": 451,
         "title": "Prove hint-ladder progression and reset invariants (Goal 4 G28)",
         "branch": "neon/g28-hint-ladder-invariants",
@@ -515,13 +570,46 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 46,
+        "position": 51,
         "prNumber": 452,
         "title": "Guard non-positive distance in initSpeed average-speed widget (Goal 4 G29)",
         "branch": "neon/g29-speed-widget-invariant",
         "agent": "neon",
         "isDraft": true,
         "url": "https://github.com/nuocmam/interesting-math-67/pull/452",
+        "role": "queued",
+        "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
+      },
+      {
+        "position": 52,
+        "prNumber": 454,
+        "title": "Prove G30 solution-page peek gating invariants",
+        "branch": "neon/g30-peek-gating",
+        "agent": "neon",
+        "isDraft": true,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/454",
+        "role": "queued",
+        "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
+      },
+      {
+        "position": 53,
+        "prNumber": 456,
+        "title": "Fix G31 initSwipe touch and keydown guards",
+        "branch": "neon/g31-swipe-guards",
+        "agent": "neon",
+        "isDraft": true,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/456",
+        "role": "queued",
+        "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
+      },
+      {
+        "position": 54,
+        "prNumber": 459,
+        "title": "Fix G32 initReset optional output guard and verify class-mode toggle",
+        "branch": "neon/g32-reset-class-gating",
+        "agent": "neon",
+        "isDraft": true,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/459",
         "role": "queued",
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       }
@@ -555,12 +643,6 @@
           "summary": "Local staged refactors across fresh worktrees: shared SAT graph helper (~219 lines saved), SAT bounds (~430 lines), shared gcd (12 lines), and refreshed dead-code inventory",
           "prNumber": null,
           "status": "Staged locally (gate-pending)"
-        },
-        {
-          "id": "Draft #386",
-          "summary": "Earlier Goal 3 audit through #385 (superseded by merged #398; noted as closable)",
-          "prNumber": 386,
-          "status": "Superseded"
         }
       ],
       "openPRs": [
@@ -593,21 +675,6 @@
           "url": "https://github.com/nuocmam/interesting-math-67/pull/405",
           "agent": "codex",
           "superseded": false
-        },
-        {
-          "number": 386,
-          "title": "Audit fixed-bug properties through #385",
-          "headRefName": "codex/goal3-audit-381-385",
-          "isDraft": true,
-          "createdAtCST": "2026-12-08 05:58 CST",
-          "updatedAtCST": "2026-12-08 05:58 CST",
-          "checks": {
-            "label": "Local gates only",
-            "state": "none"
-          },
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/386",
-          "agent": "codex",
-          "superseded": true
         }
       ],
       "recentMerges": [
@@ -738,7 +805,7 @@
       "status": "Watching Gate Slot",
       "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "Managing 15 open Phase 2 & Phase 3 PRs (up to #448) queued for full gates.",
+      "currentTask": "Managing 20 open Phase 2 & Phase 3 PRs (up to #460) queued for full gates.",
       "claimedItems": [
         {
           "id": "card-checks",
@@ -832,12 +899,111 @@
         },
         {
           "id": "phase2-explainer-skip",
-          "summary": "Backlog 18 (Goal 1 speed): skip explainers gate when built explainers, verifier, src/ and vendor/ are byte-identical to main (7 tests pass)",
-          "prNumber": null,
-          "status": "Ready locally — opens after #403"
+          "summary": "Skip the explainers stage when its inputs equal main",
+          "prNumber": 453,
+          "status": "Open — queued for gates"
+        },
+        {
+          "id": "phase3-test-names",
+          "summary": "Name the ML test files and fixtures by topic",
+          "prNumber": 455,
+          "status": "Open — queued for gates"
+        },
+        {
+          "id": "phase3-mathml-names",
+          "summary": "Name the mathml batch modules by topic",
+          "prNumber": 457,
+          "status": "Open — queued for gates"
+        },
+        {
+          "id": "phase3-discrete-probstat-names",
+          "summary": "Name the discrete and probstat final modules by topic",
+          "prNumber": 458,
+          "status": "Open — queued for gates"
+        },
+        {
+          "id": "phase3-sat-names",
+          "summary": "Name the SAT final geometry modules by topic",
+          "prNumber": 460,
+          "status": "Open — queued for gates"
         }
       ],
       "openPRs": [
+        {
+          "number": 460,
+          "title": "Name the SAT final geometry modules by topic",
+          "headRefName": "phase3-sat-names",
+          "isDraft": false,
+          "createdAtCST": "2026-12-11 06:59 CST",
+          "updatedAtCST": "2026-12-11 07:01 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/460",
+          "agent": "claude",
+          "superseded": false
+        },
+        {
+          "number": 458,
+          "title": "Name the discrete and probstat final modules by topic",
+          "headRefName": "phase3-discrete-probstat-names",
+          "isDraft": false,
+          "createdAtCST": "2026-12-11 06:51 CST",
+          "updatedAtCST": "2026-12-11 06:51 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/458",
+          "agent": "claude",
+          "superseded": false
+        },
+        {
+          "number": 457,
+          "title": "Name the mathml batch modules by topic",
+          "headRefName": "phase3-mathml-names",
+          "isDraft": false,
+          "createdAtCST": "2026-12-11 06:43 CST",
+          "updatedAtCST": "2026-12-11 06:46 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/457",
+          "agent": "claude",
+          "superseded": false
+        },
+        {
+          "number": 455,
+          "title": "Name the ML test files and fixtures by topic",
+          "headRefName": "phase3-test-names",
+          "isDraft": false,
+          "createdAtCST": "2026-12-11 06:33 CST",
+          "updatedAtCST": "2026-12-11 06:33 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/455",
+          "agent": "claude",
+          "superseded": false
+        },
+        {
+          "number": 453,
+          "title": "Skip the explainers stage when its inputs equal main",
+          "headRefName": "phase2-explainer-skip",
+          "isDraft": false,
+          "createdAtCST": "2026-12-11 06:20 CST",
+          "updatedAtCST": "2026-12-11 06:20 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/453",
+          "agent": "claude",
+          "superseded": false
+        },
         {
           "number": 448,
           "title": "Name the ML batch modules by topic",
@@ -1054,7 +1220,7 @@
           "headRefName": "card-checks",
           "isDraft": false,
           "createdAtCST": "2026-12-10 01:05 CST",
-          "updatedAtCST": "2026-12-10 01:05 CST",
+          "updatedAtCST": "2026-12-11 08:06 CST",
           "checks": {
             "label": "Local gates only",
             "state": "none"
@@ -1203,7 +1369,7 @@
       "status": "Standing By",
       "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "Completed Goal 4 invariants G1–G29 (29 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G30, G31, G32. Standing by for next invariant or gate slot.",
+      "currentTask": "Completed Goal 4 invariants G1–G35 (32 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38. Standing by for next invariant or gate slot.",
       "claimedItems": [
         {
           "id": "Goal 4 G1",
@@ -1411,26 +1577,113 @@
         {
           "id": "Goal 4 G30",
           "summary": "Solution-page peek gating (`src/client/play.js`)",
-          "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "prNumber": 454,
+          "status": "Proven (Draft PR)",
           "risk": "Medium"
         },
         {
           "id": "Goal 4 G31",
           "summary": "Card swipe and keyboard navigation guards (`src/client/play.js`)",
-          "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "prNumber": 456,
+          "status": "Counterexample Fixed (Draft PR)",
           "risk": "Medium"
         },
         {
           "id": "Goal 4 G32",
           "summary": "Class-mode toggle and progress-reset confirmation gating (`src/client/play.js`)",
+          "prNumber": 459,
+          "status": "Counterexample Fixed (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G33",
+          "summary": "Learner lock gating and path normalization (`src/client/profiles.js`)",
+          "prNumber": 406,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G34",
+          "summary": "Gentler-card recommendation and choice-shuffle invariants (`src/client/play.js`)",
+          "prNumber": 406,
+          "status": "Draft PR Open",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G35",
+          "summary": "Progress summary and bar-width bounds (`src/client/progress.js`)",
+          "prNumber": 406,
+          "status": "Draft PR Open",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G36",
+          "summary": "Ambient canvas animation bounds and zero-viewport safety (`src/client/ambient.js`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G37",
+          "summary": "Design token CSS generation and ownership invariants (`src/build/tokens.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G38",
+          "summary": "First-idea storage and daily heart-contract invariants (`src/client/progress.js`)",
           "prNumber": null,
           "status": "Unstarted (Backlog)",
           "risk": "Medium"
         }
       ],
       "openPRs": [
+        {
+          "number": 459,
+          "title": "Fix G32 initReset optional output guard and verify class-mode toggle",
+          "headRefName": "neon/g32-reset-class-gating",
+          "isDraft": true,
+          "createdAtCST": "2026-12-11 06:57 CST",
+          "updatedAtCST": "2026-12-11 07:06 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/459",
+          "agent": "neon",
+          "superseded": false
+        },
+        {
+          "number": 456,
+          "title": "Fix G31 initSwipe touch and keydown guards",
+          "headRefName": "neon/g31-swipe-guards",
+          "isDraft": true,
+          "createdAtCST": "2026-12-11 06:38 CST",
+          "updatedAtCST": "2026-12-11 06:45 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/456",
+          "agent": "neon",
+          "superseded": false
+        },
+        {
+          "number": 454,
+          "title": "Prove G30 solution-page peek gating invariants",
+          "headRefName": "neon/g30-peek-gating",
+          "isDraft": true,
+          "createdAtCST": "2026-12-11 06:22 CST",
+          "updatedAtCST": "2026-12-11 06:30 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/454",
+          "agent": "neon",
+          "superseded": false
+        },
         {
           "number": 452,
           "title": "Guard non-positive distance in initSpeed average-speed widget (Goal 4 G29)",
@@ -2545,20 +2798,62 @@
     {
       "id": "G30",
       "title": "Solution-page peek gating (`src/client/play.js`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "Medium",
-      "prNumber": null
+      "prNumber": 454
     },
     {
       "id": "G31",
       "title": "Card swipe and keyboard navigation guards (`src/client/play.js`)",
+      "status": "Counterexample Fixed (Draft PR)",
+      "risk": "Medium",
+      "prNumber": 456
+    },
+    {
+      "id": "G32",
+      "title": "Class-mode toggle and progress-reset confirmation gating (`src/client/play.js`)",
+      "status": "Counterexample Fixed (Draft PR)",
+      "risk": "Medium",
+      "prNumber": 459
+    },
+    {
+      "id": "G33",
+      "title": "Learner lock gating and path normalization (`src/client/profiles.js`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": 406
+    },
+    {
+      "id": "G34",
+      "title": "Gentler-card recommendation and choice-shuffle invariants (`src/client/play.js`)",
+      "status": "Draft PR Open",
+      "risk": "Medium",
+      "prNumber": 406
+    },
+    {
+      "id": "G35",
+      "title": "Progress summary and bar-width bounds (`src/client/progress.js`)",
+      "status": "Draft PR Open",
+      "risk": "Medium",
+      "prNumber": 406
+    },
+    {
+      "id": "G36",
+      "title": "Ambient canvas animation bounds and zero-viewport safety (`src/client/ambient.js`)",
       "status": "Unstarted (Backlog)",
       "risk": "Medium",
       "prNumber": null
     },
     {
-      "id": "G32",
-      "title": "Class-mode toggle and progress-reset confirmation gating (`src/client/play.js`)",
+      "id": "G37",
+      "title": "Design token CSS generation and ownership invariants (`src/build/tokens.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G38",
+      "title": "First-idea storage and daily heart-contract invariants (`src/client/progress.js`)",
       "status": "Unstarted (Backlog)",
       "risk": "Medium",
       "prNumber": null
