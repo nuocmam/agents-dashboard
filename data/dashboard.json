@@ -1,17 +1,17 @@
 {
   "repo": "nuocmam/interesting-math-67",
   "repoUrl": "https://github.com/nuocmam/interesting-math-67",
-  "lastUpdatedISO": "2026-12-11T21:11:35.224Z",
-  "lastUpdatedCST": "2026-12-11 15:11 CST",
+  "lastUpdatedISO": "2026-12-11T22:11:41.596Z",
+  "lastUpdatedCST": "2026-12-11 16:11 CST",
   "mainHead": {
     "sha": "4f3338181a",
     "timeCST": "2026-12-11 14:56 CST",
     "subject": "Skip the explainers stage when its inputs equal main (#453)"
   },
   "summary": {
-    "totalOpenPRs": 53,
-    "workerOpenPRs": 52,
-    "queuedForGates": 52,
+    "totalOpenPRs": 55,
+    "workerOpenPRs": 54,
+    "queuedForGates": 54,
     "recentMergesTracked": 30,
     "activeGateHolder": "free"
   },
@@ -241,6 +241,28 @@
       },
       {
         "position": 21,
+        "prNumber": 467,
+        "title": "Remove the WebGL animated backgrounds",
+        "branch": "phase3-remove-webgl-backdrops",
+        "agent": "claude",
+        "isDraft": false,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/467",
+        "role": "queued",
+        "statusText": "Queued (Claude — sync main before gates)"
+      },
+      {
+        "position": 22,
+        "prNumber": 469,
+        "title": "Remove the pre-commit and pre-push hooks",
+        "branch": "phase2-no-hooks",
+        "agent": "claude",
+        "isDraft": false,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/469",
+        "role": "queued",
+        "statusText": "Queued (Claude — sync main before gates)"
+      },
+      {
+        "position": 23,
         "prNumber": 409,
         "title": "Preserve recatch gold across concurrent tabs (Goal 4 G1)",
         "branch": "neon/g1-recatch-gold-reconcile",
@@ -251,7 +273,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 22,
+        "position": 24,
         "prNumber": 411,
         "title": "Preserve caught card status, due date and version in reconcile (Goal 4 G2)",
         "branch": "neon/g2-reconciled-card-integrity",
@@ -262,7 +284,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 23,
+        "position": 25,
         "prNumber": 414,
         "title": "Clear orphaned peek on away removal to preserve progress backups (Goal 4 G3)",
         "branch": "neon/g3-progress-backup-preservation",
@@ -273,7 +295,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 24,
+        "position": 26,
         "prNumber": 415,
         "title": "Prove gentler-card DAG and Go further live rendering across all 200 cards (Goal 4 G4)",
         "branch": "neon/g4-graph-integrity",
@@ -284,7 +306,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 25,
+        "position": 27,
         "prNumber": 416,
         "title": "Prevent duplicating given numbers in Magic Square (Goal 4 G5)",
         "branch": "neon/g5-magicsquare-uniqueness",
@@ -295,7 +317,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 26,
+        "position": 28,
         "prNumber": 417,
         "title": "Bound Fifteen shuffle steps so shuffle always terminates (Goal 4 G6)",
         "branch": "neon/g6-fifteen-shuffle-termination",
@@ -306,7 +328,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 27,
+        "position": 29,
         "prNumber": 418,
         "title": "Require integer k in Balance Scale moves to preserve integer pans (Goal 4 G7)",
         "branch": "neon/g7-balance-integer-invariant",
@@ -317,7 +339,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 28,
+        "position": 30,
         "prNumber": 419,
         "title": "Round total minutes in hoursText so 60 min carries into hours (Goal 4 G8)",
         "branch": "neon/g8-hours-text-rounding",
@@ -328,7 +350,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 29,
+        "position": 31,
         "prNumber": 421,
         "title": "Canonicalize Make 24 fractions and guard zero denominator (Goal 4 G9)",
         "branch": "neon/g9-make24-rational-canonicalization",
@@ -339,7 +361,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 30,
+        "position": 32,
         "prNumber": 423,
         "title": "Reject out-of-bounds indices in Gem Board gemNeighbours (Goal 4 G10)",
         "branch": "neon/g10-gemboard-bounds",
@@ -350,7 +372,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 31,
+        "position": 33,
         "prNumber": 425,
         "title": "Guard Kit.steps toggle-off step lookup across step numberings (Goal 4 G11)",
         "branch": "neon/g11-explainer-kit-safety",
@@ -361,7 +383,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 32,
+        "position": 34,
         "prNumber": 430,
         "title": "Prove profile scopeKey injectivity and learnerData isolation (Goal 4 G12)",
         "branch": "neon/g12-profile-scope-isolation",
@@ -372,7 +394,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 33,
+        "position": 35,
         "prNumber": 431,
         "title": "Fix scratchpad timestamp and odd-length simplification bounds (Goal 4 G13)",
         "branch": "neon/g13-scratchpad-bounds",
@@ -383,7 +405,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 34,
+        "position": 36,
         "prNumber": 432,
         "title": "Settle in-flight saveDeck workers before throwing on error (Goal 4 G14)",
         "branch": "neon/g14-offline-pack-isolation",
@@ -394,7 +416,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 35,
+        "position": 37,
         "prNumber": 433,
         "title": "Prove collection filter, sort, and tally invariants (Goal 4 G15)",
         "branch": "neon/g15-collection-filter-sort",
@@ -405,7 +427,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 36,
+        "position": 38,
         "prNumber": 434,
         "title": "Prove encounter pool exclusion and grade-filter fallback invariants (Goal 4 G16)",
         "branch": "neon/g16-encounter-pool-fallback",
@@ -416,7 +438,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 37,
+        "position": 39,
         "prNumber": 435,
         "title": "Prove validateImport idempotence and prototype-key safety (Goal 4 G17)",
         "branch": "neon/g17-imported-deck-idempotence",
@@ -427,7 +449,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 38,
+        "position": 40,
         "prNumber": 436,
         "title": "Prove theme selection and theme-color fallback invariants (Goal 4 G18)",
         "branch": "neon/g18-theme-fallback",
@@ -438,7 +460,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 39,
+        "position": 41,
         "prNumber": 437,
         "title": "Reject bare query/hash delimiters in normalizeSiteUrl (Goal 4 G19)",
         "branch": "neon/g19-sitemap-invariants",
@@ -449,7 +471,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 40,
+        "position": 42,
         "prNumber": 438,
         "title": "Prove sceneChoice fallback and radioGroup roving-tabindex invariants (Goal 4 G20)",
         "branch": "neon/g20-scene-picker-invariants",
@@ -460,7 +482,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 41,
+        "position": 43,
         "prNumber": 439,
         "title": "Settle reloadLatest immediately on already-installed/redundant worker (Goal 4 G21)",
         "branch": "neon/g21-reload-settlement",
@@ -471,7 +493,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 42,
+        "position": 44,
         "prNumber": 440,
         "title": "Prove stage fullscreen toggle and Escape-exit invariants (Goal 4 G22)",
         "branch": "neon/g22-fullscreen-invariants",
@@ -482,7 +504,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 43,
+        "position": 45,
         "prNumber": 441,
         "title": "Reject whitespace-only bg3d-time in bg3dFrozen (Goal 4 G23)",
         "branch": "neon/g23-bg3d-invariants",
@@ -493,7 +515,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 44,
+        "position": 46,
         "prNumber": 443,
         "title": "Prove guide widget tuck, ARIA, and caught-count invariants (Goal 4 G24)",
         "branch": "neon/g24-guide-invariants",
@@ -504,7 +526,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 45,
+        "position": 47,
         "prNumber": 444,
         "title": "Prove shop UI state exclusivity and gameRng seed safety (Goal 4 G25)",
         "branch": "neon/g25-shop-ui-invariants",
@@ -515,7 +537,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 46,
+        "position": 48,
         "prNumber": 446,
         "title": "Prove onboarding coach gating and dismissal persistence (Goal 4 G26)",
         "branch": "neon/g26-onboarding-invariants",
@@ -526,7 +548,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 47,
+        "position": 49,
         "prNumber": 449,
         "title": "Prove mutilated chessboard domino-tiling invariant (Goal 4 G27)",
         "branch": "neon/g27-chessboard-invariant",
@@ -537,7 +559,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 48,
+        "position": 50,
         "prNumber": 451,
         "title": "Prove hint-ladder progression and reset invariants (Goal 4 G28)",
         "branch": "neon/g28-hint-ladder-invariants",
@@ -548,7 +570,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 49,
+        "position": 51,
         "prNumber": 452,
         "title": "Guard non-positive distance in initSpeed average-speed widget (Goal 4 G29)",
         "branch": "neon/g29-speed-widget-invariant",
@@ -559,7 +581,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 50,
+        "position": 52,
         "prNumber": 454,
         "title": "Prove G30 solution-page peek gating invariants",
         "branch": "neon/g30-peek-gating",
@@ -570,7 +592,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 51,
+        "position": 53,
         "prNumber": 456,
         "title": "Fix G31 initSwipe touch and keydown guards",
         "branch": "neon/g31-swipe-guards",
@@ -581,7 +603,7 @@
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
-        "position": 52,
+        "position": 54,
         "prNumber": 459,
         "title": "Fix G32 initReset optional output guard and verify class-mode toggle",
         "branch": "neon/g32-reset-class-gating",
@@ -783,7 +805,7 @@
       "status": "Watching Gate Slot",
       "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "Managing 18 open Phase 2 & Phase 3 PRs (up to #466) queued for full gates.",
+      "currentTask": "Managing 20 open Phase 2 & Phase 3 PRs (up to #469) queued for full gates.",
       "claimedItems": [
         {
           "id": "card-checks-2",
@@ -894,6 +916,18 @@
           "status": "Open — queued for gates"
         },
         {
+          "id": "phase3-remove-webgl-backdrops",
+          "summary": "Remove the WebGL animated backgrounds",
+          "prNumber": 467,
+          "status": "Open — queued for gates"
+        },
+        {
+          "id": "phase2-no-hooks",
+          "summary": "Remove the pre-commit and pre-push hooks",
+          "prNumber": 469,
+          "status": "Open — queued for gates"
+        },
+        {
           "id": "phase2-explainer-skip",
           "summary": "Backlog 18 (Goal 1 speed): skip explainers gate when built explainers, verifier, src/ and vendor/ are byte-identical to main (7 tests pass)",
           "prNumber": null,
@@ -901,6 +935,36 @@
         }
       ],
       "openPRs": [
+        {
+          "number": 469,
+          "title": "Remove the pre-commit and pre-push hooks",
+          "headRefName": "phase2-no-hooks",
+          "isDraft": false,
+          "createdAtCST": "2026-12-11 15:50 CST",
+          "updatedAtCST": "2026-12-11 15:50 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/469",
+          "agent": "claude",
+          "superseded": false
+        },
+        {
+          "number": 467,
+          "title": "Remove the WebGL animated backgrounds",
+          "headRefName": "phase3-remove-webgl-backdrops",
+          "isDraft": false,
+          "createdAtCST": "2026-12-11 15:26 CST",
+          "updatedAtCST": "2026-12-11 15:26 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/467",
+          "agent": "claude",
+          "superseded": false
+        },
         {
           "number": 466,
           "title": "Ask for a What's new entry only when a learner-visible page changes",
@@ -1162,7 +1226,7 @@
           "headRefName": "card-checks-2",
           "isDraft": false,
           "createdAtCST": "2026-12-10 01:09 CST",
-          "updatedAtCST": "2026-12-10 15:03 CST",
+          "updatedAtCST": "2026-12-11 15:35 CST",
           "checks": {
             "label": "Local gates only",
             "state": "none"
@@ -1173,6 +1237,22 @@
         }
       ],
       "recentMerges": [
+        {
+          "number": 468,
+          "title": "Gates: drop the contrast, offline smoke and explainers stages",
+          "headRefName": "phase2-gates-trim",
+          "mergedAt": "2026-12-11T22:09:26Z",
+          "mergedAtCST": "2026-12-11 16:09 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/468",
+          "agent": "claude",
+          "explanation": "Jack's test-votes #2, #3 and #4 (2026-12-11, top priority).",
+          "highlights": [
+            "Jack's test-votes #2, #3 and #4 (2026-12-11, top priority).",
+            "scripts/gates.mjs runs these stages: whats-new, check, smoke, live-smoke, verify, verify-phone.",
+            "Removed from the gate: smoke-offline (about 16 to 19 min), contrast (about 27 to 31 min) and explainers (about 18 to 95 min). A full run takes about 15 to 18 minutes.",
+            "The --themes flag is gone. npm run contrast:themes still works by hand."
+          ]
+        },
         {
           "number": 453,
           "title": "Skip the explainers stage when its inputs equal main",
@@ -1284,22 +1364,6 @@
             "npm run gates -- --bail stops at the first failed gate and marks the rest \"not run\". The run still ends in FAILED, and npm run merge still needs a full pass.",
             "The first hook run did damage. Git sets GIT_DIR and GIT_INDEX_FILE for a hook, and test/gate-scope-sound.test.mjs makes a scratch git repository. With those variables set, its git commands ran in my real checkout: they made a branch base and 3 commits there."
           ]
-        },
-        {
-          "number": 402,
-          "title": "Gates use their own copy of the pinned browser (L7)",
-          "headRefName": "hermetic-browser",
-          "mergedAt": "2026-12-10T06:55:19Z",
-          "mergedAtCST": "2026-12-10 00:55 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/402",
-          "agent": "claude",
-          "explanation": "npm run gates now sets PLAYWRIGHT_BROWSERS_PATH to puzzle-cards-browsers in the shared git folder. Every browser gate uses only that folder, not the global Playwright cache.",
-          "highlights": [
-            "npm run gates now sets PLAYWRIGHT_BROWSERS_PATH to puzzle-cards-browsers in the shared git folder. Every browser gate uses only that folder, not the global Playwright cache.",
-            "Before any gate runs, the gates check that the folder has the headless-shell build that the pinned Playwright names (1243 today). When it is missing, the gates stop with exit 3 and say: \"Run npm run browsers once.\"",
-            "npm run browsers puts the build there:",
-            "When the global cache has the same build, it makes a copy-on-write clone (cp -c). The clone takes no extra disk until a file changes. On this Mac, free disk stayed at 12 GiB."
-          ]
         }
       ]
     },
@@ -1311,7 +1375,7 @@
       "status": "Standing By",
       "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "Completed Goal 4 invariants G1–G54 (32 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G55, G56, G57, G58, G59, G60, G61, G62, G63, G64, G65. Standing by for next invariant or gate slot.",
+      "currentTask": "Completed Goal 4 invariants G1–G54 (32 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G55, G56, G57, G58, G59, G60, G61, G62, G63, G64, G65, G66, G67, G68, G69, G70, G71, G72, G73, G74, G75, G76, G77, G78, G79, G80, G81, G82, G83, G84, G85, G86, G87, G88, G89, G90, G91, G92, G93, G94, G95, G96. Standing by for next invariant or gate slot.",
       "claimedItems": [
         {
           "id": "Goal 4 G1",
@@ -1744,26 +1808,243 @@
           "id": "Goal 4 G62",
           "summary": "Solution page renderer peek-hook and card-link invariants (`src/render/solution.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "Medium"
         },
         {
           "id": "Goal 4 G63",
           "summary": "Choice list structure and uniqueness invariants (`src/choices.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "Medium"
         },
         {
           "id": "Goal 4 G64",
           "summary": "Shop catalog pricing and uniqueness invariants (`src/shop.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "Medium"
         },
         {
           "id": "Goal 4 G65",
           "summary": "Deep worked-solution catalog invariants (`src/deep.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G66",
+          "summary": "Grown-up notes catalog invariants (`src/grown-up-notes.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G67",
+          "summary": "Card practice links invariants (`src/card-practice.mjs`)",
+          "prNumber": null,
+          "status": "Counterexample Fixed (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G68",
+          "summary": "Card version history contiguity invariants (`src/versions.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G69",
+          "summary": "Problems catalog uniqueness, order, and metadata invariants (`src/problems.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G70",
+          "summary": "Concepts catalog coverage and uniqueness invariants (`src/concepts.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G71",
+          "summary": "Figures catalog SVG and Fibonacci-sequence invariants (`src/figures.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G72",
+          "summary": "Hint-leak detector invariants (`src/validate.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G73",
+          "summary": "Math courses and topic-path invariants (`src/math-courses.mjs` / `src/math-topic-pages.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G74",
+          "summary": "Deck catalog legacy IDs and pack invariants (`src/decks/catalog.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G75",
+          "summary": "Card prerequisite lookup and prototype-key safety (`src/card-prereqs.mjs`)",
+          "prNumber": null,
+          "status": "Counterexample Fixed (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G76",
+          "summary": "Feature map page renderer invariants (`src/render/featuremap.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G77",
+          "summary": "Graph page renderer invariants (`src/render/graph.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G78",
+          "summary": "Gentler-cards lookup prototype-key safety (`src/gentler.mjs`)",
+          "prNumber": null,
+          "status": "Counterexample Fixed (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G79",
+          "summary": "Validate-concepts checker rejection invariants (`src/validate-concepts.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G80",
+          "summary": "Card-files loader completeness and uniqueness invariants (`src/card-files.mjs`)",
+          "prNumber": null,
+          "status": "Counterexample Fixed (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G81",
+          "summary": "Math prerequisite DAG invariants (`src/math-prereqs.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G82",
+          "summary": "Go-further challenge catalog invariants (`src/go-further.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G83",
+          "summary": "Math practice page renderer invariants (`src/render/math.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G84",
+          "summary": "Explainer page renderer and link-map invariants (`src/render/explainers.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G85",
+          "summary": "Offline service worker precache invariants (`src/build/offline.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G86",
+          "summary": "Graph practice index invariants (`src/graph-practice-index.mjs`)",
+          "prNumber": null,
+          "status": "Counterexample Fixed (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G87",
+          "summary": "Problem and solution figure node invariants (`src/problem-figures.mjs` / `src/solution-figures.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G88",
+          "summary": "Site build output path invariants (`src/build/site.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G89",
+          "summary": "Topic-problems catalog and asset invariants (`src/topic-problems.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G90",
+          "summary": "Choice-data catalog invariants (`src/choice-data.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G91",
+          "summary": "Core catalog validator invariants (`src/validate.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G92",
+          "summary": "Fullscreen stage toggle and ARIA invariants (`src/client/fullscreen.js`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G93",
+          "summary": "Service-worker update banner and reload guard invariants (`src/client/reload.js`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G94",
+          "summary": "Onboarding banner dismissal and storage-error invariants (`src/client/onboarding.js`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G95",
+          "summary": "Magic square sum, swap, and win-state invariants (`src/client/magicsquare.js`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G96",
+          "summary": "Balance scale pan weight and puzzle-solving invariants (`src/client/balance.js`)",
           "prNumber": null,
           "status": "Unstarted (Backlog)",
           "risk": "Medium"
@@ -2256,6 +2537,22 @@
   ],
   "previousPRs": [
     {
+      "number": 468,
+      "title": "Gates: drop the contrast, offline smoke and explainers stages",
+      "headRefName": "phase2-gates-trim",
+      "mergedAt": "2026-12-11T22:09:26Z",
+      "mergedAtCST": "2026-12-11 16:09 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/468",
+      "agent": "claude",
+      "explanation": "Jack's test-votes #2, #3 and #4 (2026-12-11, top priority).",
+      "highlights": [
+        "Jack's test-votes #2, #3 and #4 (2026-12-11, top priority).",
+        "scripts/gates.mjs runs these stages: whats-new, check, smoke, live-smoke, verify, verify-phone.",
+        "Removed from the gate: smoke-offline (about 16 to 19 min), contrast (about 27 to 31 min) and explainers (about 18 to 95 min). A full run takes about 15 to 18 minutes.",
+        "The --themes flag is gone. npm run contrast:themes still works by hand."
+      ]
+    },
+    {
       "number": 453,
       "title": "Skip the explainers stage when its inputs equal main",
       "headRefName": "phase2-explainer-skip",
@@ -2707,20 +3004,6 @@
         "Now: the paragraph says that no candidate is open. It names #357 (A2, A3) and #359 (C4, E1, E3), and it points to B1's documented limit, which waits for the owner's decision. The text about D5 and D6 does not change.",
         "Outside the repository, im67-rewrite-tools/invariants-candidates.md now marks A2, A3, C4, E1 and E3 as settled, with the PR numbers."
       ]
-    },
-    {
-      "number": 382,
-      "title": "Audit recent fixed-bug coverage through #380",
-      "headRefName": "codex/goal3-batch3",
-      "mergedAt": "2026-12-08T06:05:15Z",
-      "mergedAtCST": "2026-12-08 00:05 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/382",
-      "agent": "codex",
-      "explanation": "Extend the past-fixes inventory through merged PR #380, recording existing property coverage for #373 and #377 and the properties added by #378.",
-      "highlights": [
-        "Extend the past-fixes inventory through merged PR #380, recording existing property coverage for #373 and #377 and the properties added by #378.",
-        "Add a reader-friendly What's New entry."
-      ]
     }
   ],
   "invariantsG": [
@@ -3154,27 +3437,244 @@
     {
       "id": "G62",
       "title": "Solution page renderer peek-hook and card-link invariants (`src/render/solution.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "Medium",
       "prNumber": null
     },
     {
       "id": "G63",
       "title": "Choice list structure and uniqueness invariants (`src/choices.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "Medium",
       "prNumber": null
     },
     {
       "id": "G64",
       "title": "Shop catalog pricing and uniqueness invariants (`src/shop.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "Medium",
       "prNumber": null
     },
     {
       "id": "G65",
       "title": "Deep worked-solution catalog invariants (`src/deep.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G66",
+      "title": "Grown-up notes catalog invariants (`src/grown-up-notes.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G67",
+      "title": "Card practice links invariants (`src/card-practice.mjs`)",
+      "status": "Counterexample Fixed (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G68",
+      "title": "Card version history contiguity invariants (`src/versions.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G69",
+      "title": "Problems catalog uniqueness, order, and metadata invariants (`src/problems.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G70",
+      "title": "Concepts catalog coverage and uniqueness invariants (`src/concepts.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G71",
+      "title": "Figures catalog SVG and Fibonacci-sequence invariants (`src/figures.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G72",
+      "title": "Hint-leak detector invariants (`src/validate.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G73",
+      "title": "Math courses and topic-path invariants (`src/math-courses.mjs` / `src/math-topic-pages.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G74",
+      "title": "Deck catalog legacy IDs and pack invariants (`src/decks/catalog.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G75",
+      "title": "Card prerequisite lookup and prototype-key safety (`src/card-prereqs.mjs`)",
+      "status": "Counterexample Fixed (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G76",
+      "title": "Feature map page renderer invariants (`src/render/featuremap.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G77",
+      "title": "Graph page renderer invariants (`src/render/graph.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G78",
+      "title": "Gentler-cards lookup prototype-key safety (`src/gentler.mjs`)",
+      "status": "Counterexample Fixed (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G79",
+      "title": "Validate-concepts checker rejection invariants (`src/validate-concepts.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G80",
+      "title": "Card-files loader completeness and uniqueness invariants (`src/card-files.mjs`)",
+      "status": "Counterexample Fixed (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G81",
+      "title": "Math prerequisite DAG invariants (`src/math-prereqs.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G82",
+      "title": "Go-further challenge catalog invariants (`src/go-further.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G83",
+      "title": "Math practice page renderer invariants (`src/render/math.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G84",
+      "title": "Explainer page renderer and link-map invariants (`src/render/explainers.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G85",
+      "title": "Offline service worker precache invariants (`src/build/offline.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G86",
+      "title": "Graph practice index invariants (`src/graph-practice-index.mjs`)",
+      "status": "Counterexample Fixed (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G87",
+      "title": "Problem and solution figure node invariants (`src/problem-figures.mjs` / `src/solution-figures.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G88",
+      "title": "Site build output path invariants (`src/build/site.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G89",
+      "title": "Topic-problems catalog and asset invariants (`src/topic-problems.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G90",
+      "title": "Choice-data catalog invariants (`src/choice-data.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G91",
+      "title": "Core catalog validator invariants (`src/validate.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G92",
+      "title": "Fullscreen stage toggle and ARIA invariants (`src/client/fullscreen.js`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G93",
+      "title": "Service-worker update banner and reload guard invariants (`src/client/reload.js`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G94",
+      "title": "Onboarding banner dismissal and storage-error invariants (`src/client/onboarding.js`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G95",
+      "title": "Magic square sum, swap, and win-state invariants (`src/client/magicsquare.js`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G96",
+      "title": "Balance scale pan weight and puzzle-solving invariants (`src/client/balance.js`)",
       "status": "Unstarted (Backlog)",
       "risk": "Medium",
       "prNumber": null
