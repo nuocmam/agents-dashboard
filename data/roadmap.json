@@ -1,0 +1,1197 @@
+{
+  "generatedAtCST": "2026-12-11 06:30 CST",
+  "repo": "nuocmam/interesting-math-67",
+  "repoUrl": "https://github.com/nuocmam/interesting-math-67",
+  "mainHead": {
+    "sha": "99f025d01c",
+    "atCST": "2026-12-11 06:00 CST"
+  },
+  "summary": {
+    "openPRs": 50,
+    "draftPRs": 33,
+    "readyOpenPRs": 17,
+    "mergedPRsSampled": 100,
+    "testFilesOnMain": 270,
+    "propertyTestFilesOnMain": 12,
+    "siteFilesOnMain": 6006,
+    "sectionGTotal": 35,
+    "sectionGProven": 14,
+    "sectionGCountered": 16,
+    "sectionGUnstarted": 5
+  },
+  "standingGoals": [
+    {
+      "id": "goal-1",
+      "number": 1,
+      "title": "Make It 100× Faster",
+      "owner": "claude",
+      "summary": "Cut build, test, and browser gate latency without dropping coverage, starting with the explainer gate bottleneck.",
+      "measures": [
+        {
+          "label": "Full gate run baseline",
+          "value": "~130 min (~95 min explainers)",
+          "source": "proposal-explainer-gate-scope.md (2026-12-11)"
+        },
+        {
+          "label": "Latest passed full gate (#403)",
+          "value": "81 min",
+          "source": "claims.md gate log"
+        },
+        {
+          "label": "Projected tool-PR gate time after #453",
+          "value": "~35 min (~95 min saved per tool PR)",
+          "source": "proposal-explainer-gate-scope.md"
+        },
+        {
+          "label": "Overall 100× runtime target",
+          "value": "Unmeasured end-to-end (no single benchmark yet)",
+          "source": "Honest gap: tracked per-stage (build ~8.7–10.7s, gates ~81–130m)"
+        }
+      ],
+      "done": [
+        "Parallel explainer workers & no success screenshots under gate (#384)",
+        "Deterministic contrast gate after animations settle (#392)",
+        "Fast feedback loop: test:changed, pre-push hook, gates --bail (#403)"
+      ],
+      "inProgress": [
+        "Skip explainers stage when built explainer pages & verifier equal main (#453, approved by Jack 05:43 CST)"
+      ],
+      "next": [
+        "Backlog 5: measure and cut smoke-offline timing (waits for free gate lock)",
+        "Drain queued tool PRs once #453 merges (~22 hours saved across Claude's 14 queued PRs)"
+      ],
+      "prs": [
+        {
+          "number": 384,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Explainers gate: parallel workers, and no success screenshots under gate",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/384",
+          "mergedAtCST": "2026-12-08 02:53 CST"
+        },
+        {
+          "number": 392,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Contrast gate: measure after animations end, so results repeat (L4)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/392",
+          "mergedAtCST": "2026-12-08 16:54 CST"
+        },
+        {
+          "number": 403,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Find mistakes sooner: test:changed, pre-push hook, gates --bail (L3)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/403",
+          "mergedAtCST": "2026-12-11 06:00 CST"
+        },
+        {
+          "number": 453,
+          "state": "open",
+          "isDraft": false,
+          "title": "Skip the explainers stage when its inputs equal main",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/453",
+          "mergedAtCST": null
+        }
+      ]
+    },
+    {
+      "id": "goal-2",
+      "number": 2,
+      "title": "Delete Half the Codebase Safely",
+      "owner": "codex",
+      "summary": "Eliminate dead code, unused exports, and duplicated helpers while proving generated site output stays byte-identical.",
+      "measures": [
+        {
+          "label": "Authored code baseline (2026-12-07)",
+          "value": "73,096 lines across 1,161 files",
+          "source": "docs/reachability-prune-report.md (origin/main)"
+        },
+        {
+          "label": "Merged prunes so far",
+          "value": "#367 (−4 files, −39.6 KB dup codecs), #376, #399",
+          "source": "docs/goal2-prune-report.md & merged PRs"
+        },
+        {
+          "label": "Staged local cuts (gate-pending)",
+          "value": "~661 net lines across 4 SAT/gcd refactors",
+          "source": "claims.md (2026-12-11 04:25–04:51 CST)"
+        },
+        {
+          "label": "Progress toward 50% deletion target",
+          "value": "Under 2% deleted; 50% cut not yet safely achievable",
+          "source": "docs/reachability-prune-report.md (clone scan: 8.65% overlap, mostly exercise layouts)"
+        }
+      ],
+      "done": [
+        "Pruned duplicate SAT plans, aliases, and unused exports (#367)",
+        "Whole-program reachability audit & prune (#376)",
+        "Pruned unreferenced verifier exports (#399, report #400)",
+        "Re-verified current main exports, deps (0 runtime / 6 dev), CSS, assets, routes, tests, and site/ (no safe whole-file removals)"
+      ],
+      "inProgress": [
+        "Opening draft PRs for staged local cuts: SAT graph packing (~219 lines), SAT bounds checks (~430 lines), shared gcd (12 lines), duplicate SAT module"
+      ],
+      "next": [
+        "Full-site byte-diff verification (Backlog 18) and full gates after #405 & #450",
+        "Evaluate whether deeper structural consolidation of topic-problem generators can safely unlock larger reductions"
+      ],
+      "prs": [
+        {
+          "number": 367,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Prune verified dead and duplicate code",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/367",
+          "mergedAtCST": "2026-12-06 18:37 CST"
+        },
+        {
+          "number": 376,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Audit whole-program reachability and prune dead code",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/376",
+          "mergedAtCST": "2026-12-07 12:44 CST"
+        },
+        {
+          "number": 399,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Prune unreferenced verifier exports",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/399",
+          "mergedAtCST": "2026-12-09 06:36 CST"
+        },
+        {
+          "number": 400,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Record final reachability cleanup gates",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/400",
+          "mergedAtCST": "2026-12-09 06:45 CST"
+        }
+      ]
+    },
+    {
+      "id": "goal-3",
+      "number": 3,
+      "title": "Turn Every Fixed Bug into a Property Test",
+      "owner": "codex",
+      "summary": "Audit every merged bug fix against the historical inventory and add failing-first seeded property tests for any uncovered defect.",
+      "measures": [
+        {
+          "label": "Inventoried historical fixes & PR audits",
+          "value": "72 rows (31 commits, 41 PR audits)",
+          "source": "test/past-fixes-inventory.md (origin/main)"
+        },
+        {
+          "label": "Merged audit coverage on main",
+          "value": "Through PR #401",
+          "source": "test/past-fixes-inventory.md (#404)"
+        },
+        {
+          "label": "Queued audit coverage",
+          "value": "Through #408 in draft PR #450; #403 in progress",
+          "source": "PR #450 & claims.md Backlog 11"
+        },
+        {
+          "label": "Test suite on main",
+          "value": "270 test files (12 named property-*.test.mjs)",
+          "source": "git ls-tree origin/main test/"
+        }
+      ],
+      "done": [
+        "Seeded property batches & audits through #380 (#351, #353, #356, #372, #377, #378, #382)",
+        "Audited #381–#397 (#398) and #398–#401 (#404) with zero uncovered bugs remaining",
+        "Fuzz properties for deck import and expression parser (#401)"
+      ],
+      "inProgress": [
+        "Draft PR #450: #402 revision-set property & audit through #408 (queued for gates)",
+        "Backlog 11: auditing newly merged #403 for property-test coverage"
+      ],
+      "next": [
+        "Backlog 17: re-audit merged fixes after the current Claude/Codex/Neon batch lands"
+      ],
+      "prs": [
+        {
+          "number": 377,
+          "state": "merged",
+          "isDraft": false,
+          "title": "test: cover offline versions and narrow place headings",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/377",
+          "mergedAtCST": "2026-12-07 15:13 CST"
+        },
+        {
+          "number": 378,
+          "state": "merged",
+          "isDraft": false,
+          "title": "test: expand gate and offline scope properties",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/378",
+          "mergedAtCST": "2026-12-07 17:43 CST"
+        },
+        {
+          "number": 382,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Audit recent fixed-bug coverage through #380",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/382",
+          "mergedAtCST": "2026-12-08 00:05 CST"
+        },
+        {
+          "number": 398,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Audit fixed-bug properties through PR 397",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/398",
+          "mergedAtCST": "2026-12-09 04:27 CST"
+        },
+        {
+          "number": 401,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Fuzz the deck import and the expression parser (T6)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/401",
+          "mergedAtCST": "2026-12-09 23:26 CST"
+        },
+        {
+          "number": 404,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Audit fixed-bug coverage through PR 401",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/404",
+          "mergedAtCST": "2026-12-10 20:40 CST"
+        },
+        {
+          "number": 450,
+          "state": "open",
+          "isDraft": true,
+          "title": "test: audit fixed bugs through #408",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/450",
+          "mergedAtCST": null
+        }
+      ]
+    },
+    {
+      "id": "goal-4",
+      "number": 4,
+      "title": "Find All Implicit Invariants & Prove or Counter",
+      "owner": "neon",
+      "summary": "Enumerate implicit state, multi-tab, UI, and build invariants; prove them exhaustively/with seeded models or fix counterexamples.",
+      "measures": [
+        {
+          "label": "Sections A–F (earlier invariants)",
+          "value": "23 candidates (all settled except B1 held for Jack)",
+          "source": "invariants-candidates.md & PR #383"
+        },
+        {
+          "label": "Section G counterexamples found & fixed",
+          "value": "16 bugs reproduced & fixed in draft PRs",
+          "source": "invariants-candidates.md Section G"
+        },
+        {
+          "label": "Section G invariants proven",
+          "value": "14 proven in draft PRs",
+          "source": "invariants-candidates.md Section G"
+        },
+        {
+          "label": "Section G unstarted backlog",
+          "value": "5 claimed unstarted (G31–G35)",
+          "source": "invariants-candidates.md & claims.md"
+        }
+      ],
+      "done": [
+        "Sections A–F closed on main: A1 (#385), A2/A3 (#357), A4 (#353), C4/E1/E3 (#359), F2 (#373), F3 (#372), contracts (#395), summary (#383)"
+      ],
+      "inProgress": [
+        "30 Section G draft PRs open and queued for full gates (#409–#454: 16 counterexample fixes + 14 proofs)",
+        "Active work on G31–G32 in im67-neon"
+      ],
+      "next": [
+        "G33–G35 (learner lock gating, gentler-card/choice-shuffle, progress summary bar bounds)",
+        "Scan remaining client/build modules to keep ≥3 unstarted claims ahead"
+      ],
+      "prs": [
+        {
+          "number": 357,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Gold is never spent twice across tabs (invariants A2, A3)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/357",
+          "mergedAtCST": "2026-12-05 19:01 CST"
+        },
+        {
+          "number": 359,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Gates stop at a time limit, see renames and uncommitted files, and must count (C4, E1, E3)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/359",
+          "mergedAtCST": "2026-12-06 03:05 CST"
+        },
+        {
+          "number": 373,
+          "state": "merged",
+          "isDraft": false,
+          "title": "fix: include offline manifests in cache version",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/373",
+          "mergedAtCST": "2026-12-07 07:06 CST"
+        },
+        {
+          "number": 383,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Goal 4 notes: no candidate is open",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/383",
+          "mergedAtCST": "2026-12-08 00:21 CST"
+        },
+        {
+          "number": 385,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Fix concurrent card catches across tabs",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/385",
+          "mergedAtCST": "2026-12-08 04:28 CST"
+        },
+        {
+          "number": 395,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Add gold and heart state contracts",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/395",
+          "mergedAtCST": "2026-12-09 00:12 CST"
+        },
+        {
+          "number": 409,
+          "state": "open",
+          "isDraft": true,
+          "title": "Preserve recatch gold across concurrent tabs (Goal 4 G1)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/409",
+          "mergedAtCST": null
+        },
+        {
+          "number": 411,
+          "state": "open",
+          "isDraft": true,
+          "title": "Preserve caught card status, due date and version in reconcile (Goal 4 G2)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/411",
+          "mergedAtCST": null
+        },
+        {
+          "number": 414,
+          "state": "open",
+          "isDraft": true,
+          "title": "Clear orphaned peek on away removal to preserve progress backups (Goal 4 G3)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/414",
+          "mergedAtCST": null
+        },
+        {
+          "number": 452,
+          "state": "open",
+          "isDraft": true,
+          "title": "Guard non-positive distance in initSpeed average-speed widget (Goal 4 G29)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/452",
+          "mergedAtCST": null
+        },
+        {
+          "number": 454,
+          "state": "open",
+          "isDraft": true,
+          "title": "Prove G30 solution-page peek gating invariants",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/454",
+          "mergedAtCST": null
+        }
+      ]
+    }
+  ],
+  "mistakeRoadmap": [
+    {
+      "id": "phase-1",
+      "phase": "Phase 1",
+      "title": "Stop Repeat Mistakes & Lock the Machine",
+      "status": "done",
+      "owner": "claude + codex",
+      "summary": "Machine-wide gate lock, verified merge script, pinned toolchain/formatter, source-level client lint, differential checks, live smoke, and storage backups.",
+      "done": [
+        "L1 Gate lock (#387) & L2 Verified merge script (#388)",
+        "R4 Pinned Node & Playwright (#389) & S5 Pinned Prettier (#394)",
+        "A1/S2 Client source lint & single storage module (#390)",
+        "T3 Differential command check (#391), L4 Deterministic contrast (#392), R5 Live smoke (#393)",
+        "Gold/heart state contracts (#395), R2 Progress backup preservation (#396), Frozen storage keys & card IDs (#397)"
+      ],
+      "inProgress": [],
+      "next": [],
+      "prs": [
+        {
+          "number": 387,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Lock the gate slot: one gate run per machine (L1)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/387",
+          "mergedAtCST": "2026-12-08 09:26 CST"
+        },
+        {
+          "number": 388,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Add npm run merge: merge only after a pass on the last commit (L2)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/388",
+          "mergedAtCST": "2026-12-08 10:48 CST"
+        },
+        {
+          "number": 389,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Pin Node and Playwright for gate runs (R4)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/389",
+          "mergedAtCST": "2026-12-08 13:00 CST"
+        },
+        {
+          "number": 390,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Lint client files at their source; one module touches storage (A1, S2)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/390",
+          "mergedAtCST": "2026-12-08 14:20 CST"
+        },
+        {
+          "number": 391,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Add npm run differential: prove a change keeps a command's output (T3)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/391",
+          "mergedAtCST": "2026-12-08 15:42 CST"
+        },
+        {
+          "number": 392,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Contrast gate: measure after animations end, so results repeat (L4)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/392",
+          "mergedAtCST": "2026-12-08 16:54 CST"
+        },
+        {
+          "number": 393,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Live smoke for any address; publish to a preview first (R5)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/393",
+          "mergedAtCST": "2026-12-08 18:06 CST"
+        },
+        {
+          "number": 394,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Format the Node-side code with a pinned Prettier (S5)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/394",
+          "mergedAtCST": "2026-12-08 21:13 CST"
+        },
+        {
+          "number": 395,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Add gold and heart state contracts",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/395",
+          "mergedAtCST": "2026-12-09 00:12 CST"
+        },
+        {
+          "number": 396,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Preserve damaged progress before cleanup",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/396",
+          "mergedAtCST": "2026-12-09 01:39 CST"
+        },
+        {
+          "number": 397,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Freeze storage keys and card identities",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/397",
+          "mergedAtCST": "2026-12-09 03:08 CST"
+        }
+      ]
+    },
+    {
+      "id": "phase-2",
+      "phase": "Phase 2",
+      "title": "Faster Feedback, Fuzzing, Coverage & Diagnostics",
+      "status": "in_progress",
+      "owner": "claude + codex",
+      "summary": "Catch defects before full gates via changed-file tests, pre-push hooks, parser fuzzing, computer-search card checks, coverage/mutation, and gate history.",
+      "done": [
+        "T6 Parser & import fuzzing (#401) & L7 Hermetic pinned browser (#402)",
+        "L3 Fast feedback: test:changed, pre-push hook, gates --bail (#403, merged 2026-12-11 06:03 CST)",
+        "Phase 0 strict TypeScript noEmit gate (#408)"
+      ],
+      "inProgress": [
+        "R1 Local browser problem report (#405, Codex draft — failed twice at explainers 90s timeout, re-queued after Claude PRs)",
+        "T1 Computer-search card checks (#406, #407, #429, #447 — open, queued for gates)",
+        "T4 Coverage & mutation pass (#412) & L5 Gate-history / flaky inventory (#413 — open, queued for gates)",
+        "Approved explainer-gate-scope skip (#453 — open, queued for gates)"
+      ],
+      "next": [
+        "Drain Phase 2 PRs through the single gate slot (#406, #407, #412, #413, #453, then #405)"
+      ],
+      "prs": [
+        {
+          "number": 401,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Fuzz the deck import and the expression parser (T6)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/401",
+          "mergedAtCST": "2026-12-09 23:26 CST"
+        },
+        {
+          "number": 402,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Gates use their own copy of the pinned browser (L7)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/402",
+          "mergedAtCST": "2026-12-10 00:55 CST"
+        },
+        {
+          "number": 403,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Find mistakes sooner: test:changed, pre-push hook, gates --bail (L3)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/403",
+          "mergedAtCST": "2026-12-11 06:00 CST"
+        },
+        {
+          "number": 405,
+          "state": "open",
+          "isDraft": true,
+          "title": "Keep a local browser problem report",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/405",
+          "mergedAtCST": null
+        },
+        {
+          "number": 406,
+          "state": "open",
+          "isDraft": false,
+          "title": "Check five card answers by computer search (T1, batch 1)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/406",
+          "mergedAtCST": null
+        },
+        {
+          "number": 407,
+          "state": "open",
+          "isDraft": false,
+          "title": "Check the other 18 computer-search cards (T1, batches 2 and 3)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/407",
+          "mergedAtCST": null
+        },
+        {
+          "number": 408,
+          "state": "merged",
+          "isDraft": false,
+          "title": "Add strict TypeScript noEmit gate (Phase 0)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/408",
+          "mergedAtCST": "2026-12-10 11:37 CST"
+        },
+        {
+          "number": 412,
+          "state": "open",
+          "isDraft": false,
+          "title": "Add npm run coverage and npm run mutate (T4)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/412",
+          "mergedAtCST": null
+        },
+        {
+          "number": 413,
+          "state": "open",
+          "isDraft": false,
+          "title": "Add npm run gate-history: failures by gate and the flaky list (L5)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/413",
+          "mergedAtCST": null
+        },
+        {
+          "number": 453,
+          "state": "open",
+          "isDraft": false,
+          "title": "Skip the explainers stage when its inputs equal main",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/453",
+          "mergedAtCST": null
+        }
+      ]
+    },
+    {
+      "id": "phase-3",
+      "phase": "Phase 3",
+      "title": "Structural Boundaries, Schemas, Codemods & Eval Data",
+      "status": "in_progress",
+      "owner": "claude",
+      "summary": "Enforce import boundaries, unify browser launchers, validate explainer schemas, register figure families once, and rename batch modules by topic.",
+      "done": [],
+      "inProgress": [
+        "S1 Import boundary checks (#420) & A4 Shared launchBrowser helper (#422)",
+        "S4 Writing/PR-text checks (#424) & A2 Explainer field schema (#426)",
+        "No-comments sweep across hooks/shell/CSS (#427)",
+        "A3 Step 1 SAT figure-family registry (#428) & I2 Spoiler eval dataset/scorer (#442, no paid model run)",
+        "C1 AST move tool + deep file renames (#445) & A3 Step 3 part 1 ML topic renames (#448)"
+      ],
+      "next": [
+        "Backlog 14 parts 2–4: rename mathml, discrete + probstat, and sat-final-geometry modules via npm run move",
+        "Backlog 15: card checks batch 6 (heavy searches run only when gate slot is idle)",
+        "Backlog 17: rename batch-named test files to match topic modules"
+      ],
+      "prs": [
+        {
+          "number": 420,
+          "state": "open",
+          "isDraft": false,
+          "title": "Check import boundaries between src, scripts, test and the skills (S1)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/420",
+          "mergedAtCST": null
+        },
+        {
+          "number": 422,
+          "state": "open",
+          "isDraft": false,
+          "title": "One shared way to start the browser: launchBrowser(profile) (A4)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/422",
+          "mergedAtCST": null
+        },
+        {
+          "number": 424,
+          "state": "open",
+          "isDraft": false,
+          "title": "Writing checks: grade range on every site-level place; npm run pr-text (S4)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/424",
+          "mergedAtCST": null
+        },
+        {
+          "number": 426,
+          "state": "open",
+          "isDraft": false,
+          "title": "Explainer data: one field list, and unknown fields are refused (A2)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/426",
+          "mergedAtCST": null
+        },
+        {
+          "number": 427,
+          "state": "open",
+          "isDraft": false,
+          "title": "No-comments sweep: hooks, shell scripts, git config and generated CSS",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/427",
+          "mergedAtCST": null
+        },
+        {
+          "number": 428,
+          "state": "open",
+          "isDraft": false,
+          "title": "SAT figure families in one list; refuse a problem two families claim (A3, step 1)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/428",
+          "mergedAtCST": null
+        },
+        {
+          "number": 429,
+          "state": "open",
+          "isDraft": false,
+          "title": "Check seven more card answers by search (T1, batch 4)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/429",
+          "mergedAtCST": null
+        },
+        {
+          "number": 442,
+          "state": "open",
+          "isDraft": false,
+          "title": "Spoiler eval data for card prerequisites (phase 3 I2)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/442",
+          "mergedAtCST": null
+        },
+        {
+          "number": 445,
+          "state": "open",
+          "isDraft": false,
+          "title": "Move tool for modules; name the deep solution files by card range (phase 3 C1, A3 step 2)",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/445",
+          "mergedAtCST": null
+        },
+        {
+          "number": 447,
+          "state": "open",
+          "isDraft": false,
+          "title": "Card checks, batch 5: Nos. 127, 128, 132, 135, 139, 165",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/447",
+          "mergedAtCST": null
+        },
+        {
+          "number": 448,
+          "state": "open",
+          "isDraft": false,
+          "title": "Name the ML batch modules by topic",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/448",
+          "mergedAtCST": null
+        }
+      ]
+    }
+  ],
+  "bottleneck": {
+    "title": "The Single Gate Slot Bottleneck & Approved Explainer-Skip Fix",
+    "slotRule": "Only ONE full browser gate run executes on the machine at a time; check, lint, and builds run in parallel (avoiding heavy checks during explainers).",
+    "fullRunMinutes": 130,
+    "explainersMinutes": 95,
+    "explainersCount": 4562,
+    "toolPRSavingsMinutes": 95,
+    "queuedClaudePRsSavingsHours": 22,
+    "approvedAtCST": "2026-12-11 05:43 CST",
+    "fixPR": {
+      "number": 453,
+      "state": "open",
+      "isDraft": false,
+      "title": "Skip the explainers stage when its inputs equal main",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/453",
+      "mergedAtCST": null
+    },
+    "recentRuns": [
+      {
+        "branch": "phase2-fast-feedback",
+        "result": "PASSED",
+        "minutes": 83,
+        "atCST": "2026-12-10 02:21 CST"
+      },
+      {
+        "branch": "codex/goal3-audit-398-401",
+        "result": "PASSED",
+        "minutes": 100,
+        "atCST": "2026-12-10 16:46 CST"
+      },
+      {
+        "branch": "codex/phase2-r1-error-report",
+        "result": "PASSED",
+        "minutes": 83,
+        "atCST": "2026-12-10 18:25 CST"
+      },
+      {
+        "branch": "codex/phase2-r1-error-report",
+        "result": "FAILED",
+        "minutes": 116,
+        "atCST": "2026-12-10 22:40 CST"
+      },
+      {
+        "branch": "codex/phase2-r1-error-report",
+        "result": "FAILED",
+        "minutes": 122,
+        "atCST": "2026-12-11 00:43 CST"
+      },
+      {
+        "branch": "codex/phase2-r1-error-report",
+        "result": "FAILED",
+        "minutes": 94,
+        "atCST": "2026-12-11 02:20 CST"
+      },
+      {
+        "branch": "phase2-fast-feedback",
+        "result": "FAILED",
+        "minutes": 92,
+        "atCST": "2026-12-11 04:35 CST"
+      },
+      {
+        "branch": "phase2-fast-feedback",
+        "result": "PASSED",
+        "minutes": 81,
+        "atCST": "2026-12-11 06:00 CST"
+      }
+    ],
+    "totalLoggedPassedRuns": 21,
+    "totalLoggedFailedRuns": 5,
+    "queueOrder": [
+      "Claude PRs in order (#406, #407, #412, #413, #420–#448, #453)",
+      "Codex #405 retry (two prior 90s explainers timeouts under load/low disk)",
+      "Neon Goal 4 drafts (30 open: #409–#454)",
+      "New PRs (#450, staged Goal 2 cuts)"
+    ]
+  },
+  "timeline": [
+    {
+      "dateCST": "2026-12-03",
+      "title": "Standing goals & claims.md established; nightly gate disabled",
+      "prs": [],
+      "tag": "ops"
+    },
+    {
+      "dateCST": "2026-12-05",
+      "title": "No-comments lint enforced (#347); A2/A3 gold-ledger race fixed (#357)",
+      "prs": [
+        347,
+        357
+      ],
+      "tag": "goal-4"
+    },
+    {
+      "dateCST": "2026-12-06",
+      "title": "Gate time-limits & vacuity checks (#359); Goal 2 first prune (#367)",
+      "prs": [
+        359,
+        367
+      ],
+      "tag": "goal-2"
+    },
+    {
+      "dateCST": "2026-12-07",
+      "title": "Offline F2 cache-version fix (#373); reachability prune (#376); all 200 cards tagged (#379)",
+      "prs": [
+        373,
+        376,
+        379
+      ],
+      "tag": "milestone"
+    },
+    {
+      "dateCST": "2026-12-08",
+      "title": "Explainer parallel speed-up (#384); A1 lost-catch fixed (#385); Phase 1 #387–#392 merged",
+      "prs": [
+        384,
+        385,
+        387,
+        392
+      ],
+      "tag": "phase-1"
+    },
+    {
+      "dateCST": "2026-12-09",
+      "title": "Phase 1 completed (#393–#397); Goal 3 audit through #397 (#398); verifier prune (#399)",
+      "prs": [
+        393,
+        397,
+        398,
+        399
+      ],
+      "tag": "phase-1"
+    },
+    {
+      "dateCST": "2026-12-10",
+      "title": "Fuzzing (#401), hermetic browser (#402), strict TS gate (#408); Neon starts Section G",
+      "prs": [
+        401,
+        402,
+        408
+      ],
+      "tag": "phase-2"
+    },
+    {
+      "dateCST": "2026-12-11",
+      "title": "Goal 3 audit through #401 (#404); #403 fast-feedback merged; Jack approves explainer-skip (#453); Neon reaches G30 (#454)",
+      "prs": [
+        403,
+        404,
+        453,
+        454
+      ],
+      "tag": "today"
+    }
+  ],
+  "waitingOnJack": [
+    {
+      "topic": "B1 Daily Hearts Refill",
+      "question": "What should happen to daily hearts refill when a learner's local time zone changes?",
+      "scope": "Goal 4 (Section B)"
+    },
+    {
+      "topic": "Low-Confidence Card Tags",
+      "question": "Approve or revise prerequisite tags on cards 49, 59, 70, 75, 101, 102, 150, 151, and 192?",
+      "scope": "Card Prerequisites"
+    },
+    {
+      "topic": "Worktree Cleanup",
+      "question": "Approve deleting completed worktrees im67-prereqs3 and im67-prereqs4?",
+      "scope": "Local Repo Hygiene"
+    },
+    {
+      "topic": "Held PR #386",
+      "question": "Approve closing superseded draft PR #386?",
+      "scope": "Goal 3 Triage"
+    },
+    {
+      "topic": "Claude Code Update",
+      "question": "Approve restarting Claude Code to apply its installed update?",
+      "scope": "Agent Lifecycle"
+    },
+    {
+      "topic": "Paid GitHub Actions Minutes",
+      "question": "Approve paid GitHub Actions minutes or keep all verification local-only?",
+      "scope": "CI / Budget"
+    }
+  ],
+  "sectionGDetail": [
+    {
+      "id": "G1",
+      "pr": 409,
+      "status": "countered",
+      "title": "Two-tab recatch gold durability",
+      "settle": "Counterexample reproduced, fixed in draft PR #409 (awaiting gates). 20 overlapping interleavings lost +3 recatch gold and `awardRecatch` returned 3 at cap; `awardRecatch` now records `gains.earned` and returns `after - before`, and `reconcile` merges with `Math.max`.",
+      "risk": "High. `awardRecatch` does not record `gains.earned[no]`, and `reconcile` only restores `!ledger.earned[no]` instead of `Math.max`."
+    },
+    {
+      "id": "G2",
+      "pr": 411,
+      "status": "countered",
+      "title": "Reconciled caught-card integrity",
+      "settle": "Counterexample reproduced, fixed in draft PR #411 (awaiting gates). Reconciling over an empty store returned `statusOf === \"new\"` and lost `due`/`v`; over a stale `seenOnly` entry, helped catches flipped to `\"beaten\"`. `reconcile` now restores the full snapshot when `!now.beaten`, and `keepEarned` preserves `seen`, `due` (unless shining) and `v`.",
+      "risk": "High. `keepEarned` restores `beaten` and `helped` without restoring `seen: 1` or `due`, so `statusOf` returns `\"new\"`."
+    },
+    {
+      "id": "G3",
+      "pr": 414,
+      "status": "countered",
+      "title": "Damaged-progress backup preservation",
+      "settle": "Counterexample reproduced, fixed in draft PR #414 (awaiting gates). Replaying a peeked card (`src/client/play.js:189,191`) cleared `away` without clearing `peek`, causing `validProgressEntry()` to reject normal gameplay and overwrite existing backups. `patchedCard()` now deletes `peek` when `!isDay(entry.away)`, and `play.js` clears `peek: undefined` alongside `away: undefined`.",
+      "risk": "Medium."
+    },
+    {
+      "id": "G4",
+      "pr": 415,
+      "status": "proven",
+      "title": "Card prerequisite and gentler-card graph integrity",
+      "settle": "Proven exhaustively in draft PR #415 (awaiting gates). All 200 cards' `gentlerCards` form an acyclic DAG with unique live targets and matching `data-gentler` attributes (`test/gentler.test.mjs`), and all 180 `goFurther` entries render live and never on frozen version pages (`test/go-further.test.mjs`).",
+      "risk": "Medium."
+    },
+    {
+      "id": "G5",
+      "pr": 416,
+      "status": "countered",
+      "title": "Magic Square grid uniqueness and given-cell immutability",
+      "settle": "Counterexample reproduced, fixed in draft PR #416 (awaiting gates). Clicking a given number on the pad duplicated it onto `grid[pick]` (`4,4,6,12` at seed 42). Extracted `msPlace` in `src/client/magicsquare.js` to reject given-cell/given-number placements; UI test + 200-run seeded property pass (`test/shop.test.mjs`).",
+      "risk": "High. `place(n)` in `src/client/magicsquare.js:77-79` skips clearing a given cell but still writes `grid[pick] = n`, duplicating the given number on the grid."
+    },
+    {
+      "id": "G6",
+      "pr": 417,
+      "status": "countered",
+      "title": "Fifteen shuffle termination and query-parameter bounds",
+      "settle": "Counterexample reproduced, fixed in draft PR #417 (awaiting gates). `f15Shuffle(rng, 0)` timed out at 250 ms (`ERR_SCRIPT_EXECUTION_TIMEOUT`), and `?slides=Infinity` passed `slides > 0`. `f15Shuffle` now clamps steps to `1..1000` (default `160`), and `initFifteen` guards `Number.isFinite(slides)`; 12 edge cases + 120-run seeded property pass (`test/shop.test.mjs`).",
+      "risk": "High. `f15Shuffle(rng, 0)` loops forever (`for (;;)`), and `?slides=Infinity` passes `slides > 0` and hangs the tab."
+    },
+    {
+      "id": "G7",
+      "pr": 418,
+      "status": "countered",
+      "title": "Balance Scale integer-pan and solution preservation",
+      "settle": "Counterexample reproduced, fixed in draft PR #418 (awaiting gates). `balTake` accepted `1.5` and `balSplit` accepted `2.5` on multiples of 5. Both now require `Number.isInteger(k)`; deterministic rejection tests + 200-run seeded move-sequence property pass (`test/shop.test.mjs`).",
+      "risk": "Medium. `balTake` (`k >= 1`) and `balSplit` (`k >= 2`) accept fractional `k` (e.g. `1.5`, `2.5`), producing fractional pan counts or splitting into non-integer groups."
+    },
+    {
+      "id": "G8",
+      "pr": 419,
+      "status": "countered",
+      "title": "hoursText(h) minute-rounding canonicalization",
+      "settle": "Counterexample reproduced, fixed in draft PR #419 (awaiting gates). `hoursText(0.995)` returned `\"60 min\"` and `hoursText(37.9983...)` returned `\"37 hours 60 min\"`. Now rounds total minutes first; boundary checks + 300-run seeded property pass (`test/widgets.test.mjs`).",
+      "risk": "Medium. `hoursText(0.995)` returns `\"60 min\"` and `hoursText(1.999)` returns `\"1 hour 60 min\"`."
+    },
+    {
+      "id": "G9",
+      "pr": 421,
+      "status": "countered",
+      "title": "Make 24 rational canonicalization and solver soundness",
+      "settle": "Counterexample reproduced, fixed in draft PR #421 (awaiting gates). `m24Frac(5, 0)` returned `{ n: 1, d: 0 }` and `m24Frac(0, -5)` yielded `-0`. `m24Frac` now returns `null` when `!d` and normalizes `n / g || 0`; 200-run rational property + 40-seed `m24Solve` replay verifier pass (`test/shop.test.mjs`).",
+      "risk": "Medium. `m24Frac(0, -5)` yields `-0` and `m24Frac(n, 0)` does not reject zero denominator."
+    },
+    {
+      "id": "G10",
+      "pr": 423,
+      "status": "countered",
+      "title": "Gem Board neighbor bounds and collapse integrity",
+      "settle": "Counterexample reproduced, fixed in draft PR #423 (awaiting gates). `gemNeighbours(-1, 6, 7)` returned `true`. Now checks integer indices in `0 .. size*size - 1`; 300-run neighbor-bounds + 120-run `gemCollapse` properties pass (`test/shop.test.mjs`).",
+      "risk": "Medium. `gemNeighbours(-1, 6, 7)` returns `true` because `Math.abs(-1 - 6) === 7`."
+    },
+    {
+      "id": "G11",
+      "pr": 425,
+      "status": "countered",
+      "title": "Explainer Kit.steps and Kit.fmt safety",
+      "settle": "Counterexample reproduced, fixed in draft PR #425 (awaiting gates). Toggling `mistake` off on 0-indexed step buttons threw `TypeError` via `step = buttons.length`. `Kit.steps` now derives `lastStep` from the last button's `dataset.step` and guards missing handlers; 60-run seeded property passes (`test/property-kit.test.mjs`).",
+      "risk": "Medium."
+    },
+    {
+      "id": "G12",
+      "pr": 430,
+      "status": "proven",
+      "title": "Learner profile scope isolation",
+      "settle": "Proven in draft PR #430 (awaiting gates). 150-run seeded multi-learner property in `test/profiles.test.mjs` verifies `scopeKey` injectivity across overlapping prefixes (`\"\"`, `u:a:`, `u:al:`, `u:alice:`, `u:aliceb:`, `u:bob:`), `DEVICE_KEYS` invariance, and strict `learnerData(scope)` partitioning.",
+      "risk": "Medium."
+    },
+    {
+      "id": "G13",
+      "pr": 431,
+      "status": "countered",
+      "title": "Scratchpad history and serialization bounds (src/client/scratch.js)",
+      "settle": "Counterexamples reproduced, fixed in draft PR #431 (awaiting gates). `scratchEntry` accepted `NaN`/`Infinity` timestamps and `scratchSimplify` emitted `NaN` on odd-length inputs (`[1, 2, 3]` -> `[1, 2, 3, NaN]`). Both fixed; regression checks + 150-run seeded property pass (`test/scratch.test.mjs`).",
+      "risk": "Medium."
+    },
+    {
+      "id": "G14",
+      "pr": 432,
+      "status": "countered",
+      "title": "Offline pack progress and removal isolation (src/client/decks.js / src/worker.js)",
+      "settle": "Counterexample reproduced, fixed in draft PR #432 (awaiting gates). When one parallel `saveDeck` worker failed, `Promise.all` rejected immediately and posted `{ error }` while sibling workers still wrote to cache and posted stray `{ progress }` messages. `saveDeck` now settles all in-flight workers before throwing; 60-run seeded property passes (`test/offline.test.mjs`).",
+      "risk": "Medium."
+    },
+    {
+      "id": "G15",
+      "pr": 433,
+      "status": "proven",
+      "title": "Collection filter, sort and tally invariants (src/client/collection.js)",
+      "settle": "Proven in draft PR #433 (awaiting gates). 150-run seeded property in `test/collection.test.mjs` verifies `tally` partitions, `counts.all === sum(per-type counts)`, visible count matching active chip/note, corrupted view fallback, and exact sort permutations/orderings.",
+      "risk": "Medium."
+    },
+    {
+      "id": "G16",
+      "pr": 434,
+      "status": "proven",
+      "title": "Encounter pool & grade-filter fallback invariants (src/client/encounter.js)",
+      "settle": "Proven in draft PR #434 (awaiting gates). 200-run seeded property in `test/encounter.test.mjs` verifies exclusion of `exclude`/beaten/`awayToday`, grade-band filtering with fallback, disjointness from `recatchPool`, and `pickEncounter` union/null behavior.",
+      "risk": "Medium."
+    },
+    {
+      "id": "G17",
+      "pr": 435,
+      "status": "proven",
+      "title": "Imported deck validation idempotence and prototype-key safety (src/client/imports.js)",
+      "settle": "Proven in draft PR #435 (awaiting gates). 120-run seeded property + prototype-key viewer test in `test/property-imported-deck-viewer.test.mjs` verifies non-mutation, field stripping, idempotence, and safe rendering for `constructor`/`tostring`/`valueof`/`hasownproperty`.",
+      "risk": "Medium."
+    },
+    {
+      "id": "G18",
+      "pr": 436,
+      "status": "proven",
+      "title": "Theme selection and theme-color fallback invariants (src/client/theme.js)",
+      "settle": "Proven in draft PR #436 (awaiting gates). 200-run seeded property in `test/theme.test.mjs` verifies `data-theme`/`theme-color` palette pairing across valid/invalid/prototype queries, stored values, and throwing storage.",
+      "risk": "Medium."
+    },
+    {
+      "id": "G19",
+      "pr": 437,
+      "status": "countered",
+      "title": "Sitemap URL normalization and path-filtering invariants (src/build/sitemap.mjs)",
+      "settle": "Counterexample reproduced, fixed in draft PR #437 (awaiting gates). `normalizeSiteUrl('https://example.test/app?')` returned `'https://example.test/app/?'` (and similarly `#`) because WHATWG `url.search`/`url.hash` are empty on bare delimiters. Now rejects `?`/`#` in `url.href`; regression checks + 150-run seeded property pass (`test/sitemap.test.mjs`).",
+      "risk": "Medium."
+    },
+    {
+      "id": "G20",
+      "pr": 438,
+      "status": "proven",
+      "title": "Scene picker fallback and radio-group roving-tabindex invariants (src/client/scenes.js)",
+      "settle": "Proven in draft PR #438 (awaiting gates). 200-run seeded property in `test/scenes.test.mjs` verifies `sceneChoice` fallback, exact roving-tabindex sync, modulo arrow-key wrapping, and non-interference on unfocused/other keys.",
+      "risk": "Medium."
+    },
+    {
+      "id": "G21",
+      "pr": 439,
+      "status": "countered",
+      "title": "Hard-reload single-invocation and worker-state settlement (src/client/reload.js)",
+      "settle": "Counterexample reproduced, fixed in draft PR #439 (awaiting gates). `reloadLatest` armed the 60s timer without checking if `registration.installing` was already `installed` or `redundant`. Now resolves immediately; regression + single-reload race tests pass (`test/reload.test.mjs`).",
+      "risk": "Medium."
+    },
+    {
+      "id": "G22",
+      "pr": 440,
+      "status": "proven",
+      "title": "Stage fullscreen toggle and Escape-exit invariants (src/client/fullscreen.js)",
+      "settle": "Proven in draft PR #440 (awaiting gates). 150-run seeded property + missing-stage and rejected-native-fullscreen downgrade tests pass (`test/fullscreen.test.mjs`).",
+      "risk": "Medium."
+    },
+    {
+      "id": "G23",
+      "pr": 441,
+      "status": "countered",
+      "title": "Animated background selection and frozen-time parsing (src/client/bg3d.js)",
+      "settle": "Counterexample reproduced, fixed in draft PR #441 (awaiting gates). `bg3dFrozen(\"?bg3d-time=%20\")` coerced `Number(\" \")` to `0` instead of `null`. Now checks `value.trim() !== \"\"`; regression checks, 200-run seeded property, and `mountBg3d` teardown test pass (`test/bg3d-invariants.test.mjs`).",
+      "risk": "Medium."
+    },
+    {
+      "id": "G24",
+      "pr": 443,
+      "status": "proven",
+      "title": "Guide widget tuck/ARIA synchronization and caught-count bounds (src/client/guide.js)",
+      "settle": "Proven in draft PR #443 (awaiting gates). 200-run seeded property in `test/guide.test.mjs` verifies caught-count copy, `open.hidden`, non-writing boot, focus targets, and `is-tucked`/`aria-expanded`/`aria-label`/`GUIDE_KEY` sync.",
+      "risk": "Medium."
+    },
+    {
+      "id": "G25",
+      "pr": 444,
+      "status": "proven",
+      "title": "Shop item state exclusivity and gameRng seed safety (src/client/shop.js)",
+      "settle": "Proven in draft PR #444 (awaiting gates). 150-run seeded property + `gameRng` seed tests in `test/shop-ui.test.mjs` verify mutually exclusive play/buy/short states, balance updates, and `[0, 1)` PRNG output.",
+      "risk": "Medium."
+    },
+    {
+      "id": "G26",
+      "pr": 446,
+      "status": "proven",
+      "title": "Onboarding coach gating and dismissal persistence (src/client/onboarding.js)",
+      "settle": "Proven in draft PR #446 (awaiting gates). 150-run seeded property in `test/onboarding.test.mjs` verifies gating on `COACH_KEY.done === 1` and `anyProgress(\"beaten\")`, prompt updates, and dismissal persistence across reloads.",
+      "risk": "Medium."
+    },
+    {
+      "id": "G27",
+      "pr": 449,
+      "status": "proven",
+      "title": "Mutilated chessboard domino-tiling invariant (src/client/widgets.js)",
+      "settle": "Proven in draft PR #449 (awaiting gates). 120-run seeded property + 30-domino boundary test in `test/widgets-board.test.mjs` verifies `light - dark === 2`, `2n + dark + light === 62`, `n <= 30`, disabled corners, and single-partner joins.",
+      "risk": "Medium."
+    },
+    {
+      "id": "G28",
+      "pr": 451,
+      "status": "proven",
+      "title": "Hint-ladder progression and reset invariants (src/client/play.js)",
+      "settle": "Proven in draft PR #451 (awaiting gates). 200-run seeded property in `test/hint-ladder.test.mjs` verifies `0 <= used() <= total`, one-at-a-time reveals, no re-open double-reveal, `aria-disabled` at `total`, and full reset.",
+      "risk": "Medium."
+    },
+    {
+      "id": "G29",
+      "pr": 452,
+      "status": "countered",
+      "title": "Average-speed widget harmonic-mean invariant (src/client/widgets.js)",
+      "settle": "Counterexample reproduced, fixed in draft PR #452 (awaiting gates). `input.value = \"0\"` rendered `<strong>NaN mph</strong>.` via `0 / 0`. `initSpeed` now falls back to `Number(input.min) > 0 ? Number(input.min) : 1` when `!Number.isFinite(d) || d <= 0`; regression checks + 150-run seeded property pass (`test/widgets-speed.test.mjs`).",
+      "risk": "Medium."
+    },
+    {
+      "id": "G30",
+      "pr": 454,
+      "status": "proven",
+      "title": "Solution-page peek gating (src/client/play.js)",
+      "settle": "Proven in draft PR #454 (awaiting gates). 200-run seeded property in `test/peek.test.mjs` verifies beaten/`classMode()` gating, one-time `{ away, peek: 1 }` writes, preservation of existing `awayToday` entries, missing `[data-peek-note]` safety, and idempotence.",
+      "risk": "Medium."
+    },
+    {
+      "id": "G31",
+      "pr": null,
+      "status": "unstarted",
+      "title": "Card swipe and keyboard navigation guards (src/client/play.js)",
+      "settle": "Seeded property in `test/swipe.test.mjs`.",
+      "risk": "Medium."
+    },
+    {
+      "id": "G32",
+      "pr": null,
+      "status": "unstarted",
+      "title": "Class-mode toggle and progress-reset confirmation gating (src/client/play.js)",
+      "settle": "Seeded property in `test/reset-class.test.mjs`.",
+      "risk": "Medium."
+    },
+    {
+      "id": "G33",
+      "pr": null,
+      "status": "unstarted",
+      "title": "Learner lock gating and path normalization (src/client/profiles.js)",
+      "settle": "Seeded property in `test/profiles-lock.test.mjs`.",
+      "risk": "Medium."
+    },
+    {
+      "id": "G34",
+      "pr": null,
+      "status": "unstarted",
+      "title": "Gentler-card recommendation and choice-shuffle invariants (src/client/play.js)",
+      "settle": "Seeded property in `test/play-gentler-shuffle.test.mjs`.",
+      "risk": "Medium."
+    },
+    {
+      "id": "G35",
+      "pr": null,
+      "status": "unstarted",
+      "title": "Progress summary and bar-width bounds (src/client/progress.js)",
+      "settle": "Seeded property in `test/progress-summary.test.mjs`.",
+      "risk": "Medium."
+    }
+  ]
+}
