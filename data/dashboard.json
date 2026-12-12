@@ -1,46 +1,26 @@
 {
   "repo": "nuocmam/interesting-math-67",
   "repoUrl": "https://github.com/nuocmam/interesting-math-67",
-  "lastUpdatedISO": "2026-12-12T19:11:25.028Z",
-  "lastUpdatedCST": "2026-12-12 13:11 CST",
+  "lastUpdatedISO": "2026-12-12T20:11:27.974Z",
+  "lastUpdatedCST": "2026-12-12 14:11 CST",
   "mainHead": {
-    "sha": "cb063a0766",
-    "timeCST": "2026-12-12 08:58 CST",
-    "subject": "Share exact expression collection and ML operand binding (#599)"
+    "sha": "f1c1d9987d",
+    "timeCST": "2026-12-12 13:56 CST",
+    "subject": "Decode each SAT source once and copy only the rational pairs (#612)"
   },
   "summary": {
     "totalOpenPRs": 100,
     "workerOpenPRs": 99,
     "queuedForGates": 99,
     "recentMergesTracked": 30,
-    "activeGateHolder": "codex"
+    "activeGateHolder": "free"
   },
   "gateSlot": {
-    "held": true,
-    "active": {
-      "agent": "codex",
-      "prNumber": 601,
-      "prTitle": "Skip unchanged collection card visibility writes",
-      "prUrl": "https://github.com/nuocmam/interesting-math-67/pull/601",
-      "branch": "codex/collection-filter-writes",
-      "commit": "bdd74338d",
-      "sinceCST": "2026-12-12 13:09 CST",
-      "stage": "Holding the exclusive gate slot for PR #601 (Skip unchanged collection card visibility writes). Full gate suite running."
-    },
+    "held": false,
+    "active": null,
     "queue": [
       {
         "position": 1,
-        "prNumber": 601,
-        "title": "Skip unchanged collection card visibility writes",
-        "branch": "codex/collection-filter-writes",
-        "agent": "codex",
-        "isDraft": true,
-        "url": "https://github.com/nuocmam/interesting-math-67/pull/601",
-        "role": "active",
-        "statusText": "Holding slot since 2026-12-12 13:09 CST"
-      },
-      {
-        "position": 2,
         "prNumber": 450,
         "title": "test: audit fixed bugs through #408",
         "branch": "codex/goal3-audit-402-408",
@@ -51,7 +31,7 @@
         "statusText": "Queued (Codex Goal 3 audit — after #405)"
       },
       {
-        "position": 3,
+        "position": 2,
         "prNumber": 584,
         "title": "Build hashes each asset once and hashes files directly for the offline version (Goal 1)",
         "branch": "goal1-build",
@@ -62,26 +42,37 @@
         "statusText": "Queued (Claude — sync main before gates)"
       },
       {
-        "position": 4,
-        "prNumber": 537,
-        "title": "Check Git isolation, hand-run URLs and cross-tab edits through #560",
-        "branch": "codex/past-fix-survival",
-        "agent": "codex",
+        "position": 3,
+        "prNumber": 439,
+        "title": "Settle reloadLatest immediately on already-installed/redundant worker (Goal 4 G21)",
+        "branch": "neon/g21-reload-settlement",
+        "agent": "neon",
         "isDraft": true,
-        "url": "https://github.com/nuocmam/interesting-math-67/pull/537",
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/439",
         "role": "queued",
-        "statusText": "Queued (Codex)"
+        "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
+      },
+      {
+        "position": 4,
+        "prNumber": 440,
+        "title": "Prove stage fullscreen toggle and Escape-exit invariants (Goal 4 G22)",
+        "branch": "neon/g22-fullscreen-invariants",
+        "agent": "neon",
+        "isDraft": true,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/440",
+        "role": "queued",
+        "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
         "position": 5,
-        "prNumber": 602,
-        "title": "Share original ML role checks across ensemble, margin and kernel tasks",
-        "branch": "codex/ml-059-validation",
-        "agent": "codex",
+        "prNumber": 441,
+        "title": "Reject whitespace-only bg3d-time in bg3dFrozen (Goal 4 G23)",
+        "branch": "neon/g23-bg3d-invariants",
+        "agent": "neon",
         "isDraft": true,
-        "url": "https://github.com/nuocmam/interesting-math-67/pull/602",
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/441",
         "role": "queued",
-        "statusText": "Queued (Codex)"
+        "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
         "position": 6,
@@ -1125,10 +1116,10 @@
       "name": "Codex",
       "focus": "Goal 3 Fixed-Bug Properties, Phase 1/2 Reliability & Reachability",
       "accent": "amber",
-      "status": "Running Full Gates",
-      "statusTone": "active",
+      "status": "Queued Next (#405 Retry)",
+      "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "Holding the exclusive gate slot for PR #601 (Skip unchanged collection card visibility writes). Full gate suite running.",
+      "currentTask": "PR #405 hit two explainers-gate timeouts overnight (all other gates passed; left open as draft). Waiting to retry #405 in the gate slot. Draft PR #450 (Goal 3 audit through #408) is queued behind #405, with local Goal 2 pruning refactors (SAT graph helper, SAT bounds, shared gcd) staged across worktrees.",
       "claimedItems": [
         {
           "id": "Goal 3 Audit (#402–#408)",
@@ -1144,51 +1135,6 @@
         }
       ],
       "openPRs": [
-        {
-          "number": 602,
-          "title": "Share original ML role checks across ensemble, margin and kernel tasks",
-          "headRefName": "codex/ml-059-validation",
-          "isDraft": true,
-          "createdAtCST": "2026-12-12 13:11 CST",
-          "updatedAtCST": "2026-12-12 13:11 CST",
-          "checks": {
-            "label": "Local gates only",
-            "state": "none"
-          },
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/602",
-          "agent": "codex",
-          "superseded": false
-        },
-        {
-          "number": 601,
-          "title": "Skip unchanged collection card visibility writes",
-          "headRefName": "codex/collection-filter-writes",
-          "isDraft": true,
-          "createdAtCST": "2026-12-12 13:09 CST",
-          "updatedAtCST": "2026-12-12 13:09 CST",
-          "checks": {
-            "label": "Local gates only",
-            "state": "none"
-          },
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/601",
-          "agent": "codex",
-          "superseded": false
-        },
-        {
-          "number": 537,
-          "title": "Check Git isolation, hand-run URLs and cross-tab edits through #560",
-          "headRefName": "codex/past-fix-survival",
-          "isDraft": true,
-          "createdAtCST": "2026-12-11 22:34 CST",
-          "updatedAtCST": "2026-12-12 03:09 CST",
-          "checks": {
-            "label": "Local gates only",
-            "state": "none"
-          },
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/537",
-          "agent": "codex",
-          "superseded": false
-        },
         {
           "number": 450,
           "title": "test: audit fixed bugs through #408",
@@ -1207,91 +1153,91 @@
       ],
       "recentMerges": [
         {
-          "number": 599,
-          "title": "Share exact expression collection and ML operand binding",
-          "headRefName": "codex/ml-role-binding",
-          "mergedAt": "2026-12-12T14:58:23Z",
-          "mergedAtCST": "2026-12-12 08:58 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/599",
+          "number": 612,
+          "title": "Decode each SAT source once and copy only the rational pairs",
+          "headRefName": "codex/certificate-isolation",
+          "mergedAt": "2026-12-12T19:56:55Z",
+          "mergedAtCST": "2026-12-12 13:56 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/612",
           "agent": "codex",
-          "explanation": "Replace five identical expression collectors with one module and share the original operand decoder among four families. Each family still supplies its own templates, required family prefix and domain checks. Replayed 468 ML and 460 SAT historical inputs wi…",
+          "explanation": "Across 278 archived inputs, bind calls fell from 556 to 278. All four raw result digests matched. Replayed 460 SAT checks and checked 12,094 certificate objects for shared references. Added seeded mutation checks for fraction pairs and invalid identities.",
           "highlights": []
         },
         {
-          "number": 598,
-          "title": "Exercise local report redaction and order across repeated rollovers",
-          "headRefName": "codex/report-bounds",
-          "mergedAt": "2026-12-12T14:55:48Z",
-          "mergedAtCST": "2026-12-12 08:55 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/598",
+          "number": 611,
+          "title": "Build four ML arithmetic proofs with one constructor",
+          "headRefName": "codex/ml-trace-proofs",
+          "mergedAt": "2026-12-12T19:48:15Z",
+          "mergedAtCST": "2026-12-12 13:48 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/611",
           "agent": "codex",
-          "explanation": "Extend the fixed recent-error example to a seeded sequence of local and external script filenames, query strings, fragments and rejection objects. Check all retained entries and persisted redaction after each event. All six tests passed. Separate finding re…",
+          "explanation": "Keep the four binders, calculations, graphs and methods separate. Compare 468 archived inputs across 11 datasets and inject failures in all 170 affected constructions to check identical partial graphs. Nested trace test also passes. Leave the two packed pro…",
           "highlights": []
         },
         {
-          "number": 597,
-          "title": "Reuse bounded integer roots and intervals across Algebra 2 checks",
-          "headRefName": "codex/algebra-exact-roots",
-          "mergedAt": "2026-12-12T14:53:25Z",
-          "mergedAtCST": "2026-12-12 08:53 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/597",
+          "number": 610,
+          "title": "Group the topic catalog once for practice routes, pages and assets",
+          "headRefName": "codex/course-topics",
+          "mergedAt": "2026-12-12T19:40:13Z",
+          "mergedAtCST": "2026-12-12 13:40 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/610",
           "agent": "codex",
-          "explanation": "All four families already constrain indices to 1 through 6. Keep each family error and reject negative even roots and inexact results while reusing the shared bounded root search. Added a seeded signed-power and neighboring-input property. Compared 236 live…",
+          "explanation": "Read the same topic file once instead of twice and remove repeated full-graph filters. The digest for all 41 rendered pages and practice assets stayed 3b71ecbb286fd605318fe6c70a47e0a8cd0d5de6ae3bad6dc4ccb94f7952dfc1 across 2,744 topics. Build types and 21 t…",
           "highlights": []
         },
         {
-          "number": 596,
-          "title": "Scan CSS line numbers incrementally and collect page hooks per file",
-          "headRefName": "codex/css-line-scan",
-          "mergedAt": "2026-12-12T14:50:50Z",
-          "mergedAtCST": "2026-12-12 08:50 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/596",
+          "number": 609,
+          "title": "Validate the fixed Gaussian proof once and isolate derived results",
+          "headRefName": "codex/gaussian-template",
+          "mergedAt": "2026-12-12T19:32:35Z",
+          "mergedAtCST": "2026-12-12 13:32 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/609",
           "agent": "codex",
-          "explanation": "Avoid repeatedly splitting each stylesheet prefix and building one combined string of all pages and scripts. Complete component index matched previous results in three alternating runs, including 433 hooks and all CSS references. Median for this step was 25…",
+          "explanation": "In 118 reviewed statistics examples the fixed proof was checked 132 times before and once after. The complete result digest stayed ef7fe2e863b1550be32dc929e4f6af168fd325dfd5fc7587c4bd0e46e940d291. Keep the validated template private and copy each derived pr…",
           "highlights": []
         },
         {
-          "number": 595,
-          "title": "Share the ML arithmetic trace while keeping each family independent",
-          "headRefName": "codex/ml-isolated-trace",
-          "mergedAt": "2026-12-12T14:46:09Z",
-          "mergedAtCST": "2026-12-12 08:46 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/595",
+          "number": 608,
+          "title": "Calculate SAT results once and share original role recovery",
+          "headRefName": "codex/sat-raw-roles",
+          "mergedAt": "2026-12-12T19:30:00Z",
+          "mergedAtCST": "2026-12-12 13:30 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/608",
           "agent": "codex",
-          "explanation": "Four families share a trace implementation with a separate active calculation per family. Added seeded nested calculation and exception recovery checks before extracting the code. Replayed 468 archived sources and 99 malformed inputs against earlier results…",
+          "explanation": "Measured 759 calls to calculate before and 278 after across 278 raw sources in four families, with identical serialized outputs. Share original role recovery across five families. Keep foundation array handling separate and preserve independent certificate…",
           "highlights": []
         },
         {
-          "number": 593,
-          "title": "Share ML traversal bounds and exact certificate packing",
-          "headRefName": "codex/ml-common-bounds",
-          "mergedAt": "2026-12-12T14:41:01Z",
-          "mergedAtCST": "2026-12-12 08:41 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/593",
+          "number": 607,
+          "title": "Share tensor arithmetic while isolating network and spatial traces",
+          "headRefName": "codex/tensor-arithmetic",
+          "mergedAt": "2026-12-12T19:27:32Z",
+          "mergedAtCST": "2026-12-12 13:27 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/607",
           "agent": "codex",
-          "explanation": "Use the same bounded source traversal in six ML families and share the exact certificate packer used in kernel clustering and latent spectral proofs. Preserve individual task dispatch and all numeric bounds. 468 historical sources across 11 families and 99…",
+          "explanation": "Use one evaluator with two independent trace instances. Preserve the family-specific log and power exports. Passed the seeded nested trace test and replayed 468 archived ML cases across 11 datasets.",
           "highlights": []
         },
         {
-          "number": 592,
-          "title": "Check merge time rounding with overlapping gate stages",
-          "headRefName": "codex/gate-elapsed-property",
-          "mergedAt": "2026-12-12T14:38:41Z",
-          "mergedAtCST": "2026-12-12 08:38 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/592",
+          "number": 606,
+          "title": "Build regression proof nodes in one place and verify their dependencies",
+          "headRefName": "codex/regression-proofs",
+          "mergedAt": "2026-12-12T19:24:50Z",
+          "mergedAtCST": "2026-12-12 13:24 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/606",
           "agent": "codex",
-          "explanation": "Seeded property for #574. On the parent of 38f2194ba7, case 0 with seed 24301 reports 14 minutes for a 13m29s run with 43s of parallel verification. Current main passes all 300 cases covering half-minute boundaries, zero and partial overlap. All eight merge…",
+          "explanation": "Replace ten copies of the node builder. All 18 reviewed proof objects match. Shift each set of observations four ways and traverse the 72 resulting graphs from their roots, checking that every node contributes and that edges go backward without duplicates.…",
           "highlights": []
         },
         {
-          "number": 591,
-          "title": "Avoid moving collection cards when only filters change",
-          "headRefName": "codex/collection-sort",
-          "mergedAt": "2026-12-12T14:36:07Z",
-          "mergedAtCST": "2026-12-12 08:36 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/591",
+          "number": 605,
+          "title": "Read the inference schemas once across eight calculation families",
+          "headRefName": "codex/probstat-rounding",
+          "mergedAt": "2026-12-12T19:22:24Z",
+          "mergedAtCST": "2026-12-12 13:22 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/605",
           "agent": "codex",
-          "explanation": "Skip redundant sorting and reattachment on initial Number order and filter changes. A seeded test failed on the previous implementation and now exercises all four sort modes. In Chromium, 20 grade selections on 200 cards produced 4000 card moves before and…",
+          "explanation": "Measured the schema file reads on import falling from 9 to 1 (3,725,865 to 413,985 bytes). Share exact fraction formatting and family selection while keeping separate source validators. All 14 inference and regression tests passed before and after.",
           "highlights": []
         }
       ]
@@ -1384,86 +1330,6 @@
             "After a clean run, the script copies the cache to <git common dir>/puzzle-cards-eslint/<rule hash>.json with the worktree path replaced by a token. A worktree with no local cache starts from that copy. A failed run writes nothing shared. The copy is replace…",
             "The rule hash covers eslint.config.mjs, package-lock.json, src/build/client-files.mjs and every file in scripts/lint/. A PR that changes a rule or the ESLint version lints every file again."
           ]
-        },
-        {
-          "number": 580,
-          "title": "Gate builds first, then runs check beside the browser stages (Goal 1)",
-          "headRefName": "goal1-check-overlap",
-          "mergedAt": "2026-12-12T11:42:19Z",
-          "mergedAtCST": "2026-12-12 05:42 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/580",
-          "agent": "claude",
-          "explanation": "After #579, a gate run was check (35-47 s) and then the four browser stages (about 95 s): 143 s wall. The browser stages need only the built site, and the build is the first 5 s of check.",
-          "highlights": [
-            "After #579, a gate run was check (35-47 s) and then the four browser stages (about 95 s): 143 s wall. The browser stages need only the built site, and the build is the first 5 s of check.",
-            "package.json: check is now npm run build && npm run check:after-build. check:after-build holds the steps that were after the build: typecheck, lint:js, lint:css, check:exports and check-generated --test. npm run check does the same work as before.",
-            "scripts/gates.mjs: a new build stage runs npm run build. If it fails, the gate stops. Then check (npm run check:after-build), smoke, live smoke and the two drives start at the same time against one server. No step of check:after-build writes site/.",
-            "build has a 10-minute limit and a count rule (Built N files), so a build that builds nothing does not pass."
-          ]
-        },
-        {
-          "number": 579,
-          "title": "Gate starts smoke, live smoke and both drives at the same time (Goal 1)",
-          "headRefName": "goal1-overlap",
-          "mergedAt": "2026-12-12T11:32:43Z",
-          "mergedAtCST": "2026-12-12 05:32 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/579",
-          "agent": "claude",
-          "explanation": "After #578, a full gate run took 148 s: check 35 s, then smoke 30 s and live smoke 2 s, then the two drives at the same time (77 s and 80 s). Smoke and live smoke now start with the drives, against the same site server.",
-          "highlights": [
-            "After #578, a full gate run took 148 s: check 35 s, then smoke 30 s and live smoke 2 s, then the two drives at the same time (77 s and 80 s). Smoke and live smoke now start with the drives, against the same site server.",
-            "All four stages at the same time, two runs:",
-            "| Run | smoke | live smoke | desktop drive | phone drive | wall | load |",
-            "|---|---|---|---|---|---|---|"
-          ]
-        },
-        {
-          "number": 578,
-          "title": "Content verify features run with reduced motion; smooth scroll made each figure click wait (Goal 1)",
-          "headRefName": "goal1-figures",
-          "mergedAt": "2026-12-12T11:25:40Z",
-          "mergedAtCST": "2026-12-12 05:25 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/578",
-          "agent": "claude",
-          "explanation": "After #573, the two verify drives were the longest gate stage (about 115 s each). problemfigures alone took 54 s.",
-          "highlights": [
-            "After #573, the two verify drives were the longest gate stage (about 115 s each). problemfigures alone took 54 s.",
-            "A timing probe in problemfigures found the cause. Page loads and the penguin took 6.3 s. Clicks on figure data summaries took 12 s: 24 clicks at about 0.5 s each. The site sets html { scroll-behavior: smooth }. Playwright scrolls the summary into view and t…",
-            "This PR gives five content features reducedMotion: 'reduce': problemfigures, solutionfigures, mathcourses, mathpractice and versions. They check figures, data and text, not motion. All other features keep the default motion, so smooth scrolling, transitions…",
-            "| | main | this PR |"
-          ]
-        },
-        {
-          "number": 577,
-          "title": "Keep a visible focus ring on every control (Goal 4)",
-          "headRefName": "goal4-focus",
-          "mergedAt": "2026-12-12T11:12:38Z",
-          "mergedAtCST": "2026-12-12 05:12 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/577",
-          "agent": "claude",
-          "explanation": "A Goal 4 browser probe of keyboard focus on main (27a5739f4) found that these invariants hold:",
-          "highlights": [
-            "A Goal 4 browser probe of keyboard focus on main (27a5739f4) found that these invariants hold:",
-            "12 interactive pages (Find, Collection, a card, its solution, Progress, decks, Explore, the penguin, Math practice, a course page, an explainer, What's new) at 1280px and 390px. Tab up to 60 stops on each page. Every stop draws an outline, no stop is hidden…",
-            "Settings (on a card and on Find), How to play and the work pad, opened from the keyboard. Focus goes into the panel, the focused control has a ring, and Escape sends focus back to the button that opened it. The verify drives already check that Escape closes…",
-            "Nothing kept the CSS that makes this true. This PR adds test/focus-ring.test.mjs (about 0.1 s):"
-          ]
-        },
-        {
-          "number": 576,
-          "title": "Tests share one validated topic-problem catalog; component index skips files without the hook (Goal 1)",
-          "headRefName": "goal1-check",
-          "mergedAt": "2026-12-12T11:06:39Z",
-          "mergedAtCST": "2026-12-12 05:06 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/576",
-          "agent": "claude",
-          "explanation": "Profile of npm run check on main at 84b463600 (load 27): build 5.4 s, typecheck 1.1 s, lint:js 8.5 s, lint:css 0.7 s, exports 0.9 s, tests 37.5 s. In the tests, 108 files take 104 s one after another. topicProblemCatalog() took about 1.9 s in each process a…",
-          "highlights": [
-            "Profile of npm run check on main at 84b463600 (load 27): build 5.4 s, typecheck 1.1 s, lint:js 8.5 s, lint:css 0.7 s, exports 0.9 s, tests 37.5 s. In the tests, 108 files take 104 s one after another. topicProblemCatalog() took about 1.9 s in each process a…",
-            "One validated catalog per process. topicProblemCatalog() keeps the validated catalog and returns a structuredClone copy (21 ms) to each caller, so a caller that changes its copy cannot change the next one. A repeat generateSite() goes from 3.4 s to 1.45 s.",
-            "One validated catalog per test run. npm test validates the catalog once and saves it to the file in PUZZLE_CATALOG_CACHE, the same way as PUZZLE_SITE_CACHE for the built site (#536). Validation still runs in each test run, so a bad item still fails it.",
-            "componentIndex (verify skill, called by the build) now skips files that do not contain the hook, and splits each file into lines once. 715 ms to 315 ms, and the output is byte-identical (451 hooks)."
-          ]
         }
       ]
     },
@@ -1475,7 +1341,7 @@
       "status": "Standing By",
       "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "Completed Goal 4 invariants G1–G633 (94 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G55, G56, G57, G58, G59, G60, G61, G62, G63, G64, G65, G66, G67, G68, G69, G70, G71, G72, G73, G74, G75, G76, G77, G78, G79, G80, G81, G82, G83, G84, G85, G86, G87, G88, G89, G90, G91, G92, G93, G94, G95, G96, G97, G98, G99, G100, G101, G102, G103, G104, G105, G106, G107, G108, G109, G110, G111, G112, G113, G114, G115, G116, G117, G118, G119, G120, G121, G122, G123, G124, G128, G129, G139, G140, G141, G142, G143, G144, G145, G146, G147, G148, G149, G150, G151, G153, G154, G155, G156, G160, G162, G163, G164, G165, G166, G167, G169, G170, G173, G177, G179, G181, G182, G184, G186, G187, G188, G189, G190, G191, G192, G193, G195, G196, G197, G198, G199, G200, G201, G202, G204, G205, G206, G211, G212, G213, G214, G215, G216, G217, G218, G219, G220, G221, G222, G223, G224, G225, G226, G227, G228, G229, G230, G231, G232, G233, G234, G235, G236, G237, G238, G239, G240, G241, G242, G243, G244, G245, G246, G247, G248, G249, G250, G251, G252, G253, G254, G255, G256, G257, G258, G259, G260, G261, G262, G263, G264, G265, G266, G267, G268, G269, G270, G271, G272, G273, G274, G275, G276, G277, G278, G279, G280, G281, G282, G283, G284, G285, G286, G287, G288, G293, G294, G295, G296, G297, G298, G300, G301, G302, G303, G304, G305, G306, G307, G308, G309, G310, G311, G312, G313, G314, G315, G316, G317, G318, G319, G320, G321, G322, G323, G324, G325, G326, G327, G328, G329, G330, G331, G332, G333, G334, G335, G336, G337, G338, G339, G340, G341, G342, G343, G344, G345, G346, G347, G348, G349, G350, G351, G352, G353, G354, G355, G356, G357, G358, G359, G361, G362, G363, G364, G365, G366, G367, G368, G369, G370, G371, G372, G373, G375, G376, G377, G378, G379, G380, G381, G383, G384, G385, G386, G387, G388, G389, G390, G391, G392, G393, G394, G395, G396, G397, G398, G399, G400, G401, G402, G403, G404, G405, G407, G408, G409, G411, G412, G413, G414, G415, G416, G417, G419, G420, G421, G423, G424, G425, G428, G429, G431, G432, G433, G435, G436, G437, G438, G439, G440, G443, G444, G445, G446, G447, G448, G449, G450, G451, G452, G453, G454, G455, G456, G457, G458, G459, G460, G461, G462, G463, G464, G465, G466, G467, G468, G469, G470, G471, G472, G473, G474, G475, G476, G477, G478, G479, G480, G481, G484, G485, G489, G490, G491, G492, G493, G494, G495, G496, G497, G498, G499, G500, G601, G602, G603, G604, G605, G606, G607, G608, G609, G610, G611, G612, G613, G614, G615, G616, G617, G618, G619, G620, G621, G622, G627, G628, G629, G630, G631, G632, G634, G635, G636, G637, G638, G639, G640, G641, G501, G502, G503, G504, G505, G506, G507, G508, G509, G510. Standing by for next invariant or gate slot.",
+      "currentTask": "Completed Goal 4 invariants G1–G633 (97 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G55, G56, G57, G58, G59, G60, G61, G62, G63, G64, G65, G66, G67, G68, G69, G70, G71, G72, G73, G74, G75, G76, G77, G78, G79, G80, G81, G82, G83, G84, G85, G86, G87, G88, G89, G90, G91, G92, G93, G94, G95, G96, G97, G98, G99, G100, G101, G102, G103, G104, G105, G106, G107, G108, G109, G110, G111, G112, G113, G114, G115, G116, G117, G118, G119, G120, G121, G122, G123, G124, G128, G129, G139, G140, G141, G142, G143, G144, G145, G146, G147, G148, G149, G150, G151, G153, G154, G155, G156, G160, G162, G163, G164, G165, G166, G167, G169, G170, G173, G177, G179, G181, G182, G184, G186, G187, G188, G189, G190, G191, G192, G193, G195, G196, G197, G198, G199, G200, G201, G202, G204, G205, G206, G211, G212, G213, G214, G215, G216, G217, G218, G219, G220, G221, G222, G223, G224, G225, G226, G227, G228, G229, G230, G231, G232, G233, G234, G235, G236, G237, G238, G239, G240, G241, G242, G243, G244, G245, G246, G247, G248, G249, G250, G251, G252, G253, G254, G255, G256, G257, G258, G259, G260, G261, G262, G263, G264, G265, G266, G267, G268, G269, G270, G271, G272, G273, G274, G275, G276, G277, G278, G279, G280, G281, G282, G283, G284, G285, G286, G287, G288, G293, G294, G295, G296, G297, G298, G300, G301, G302, G303, G304, G305, G306, G307, G308, G309, G310, G311, G312, G313, G314, G315, G316, G317, G318, G319, G320, G321, G322, G323, G324, G325, G326, G327, G328, G329, G330, G331, G332, G333, G334, G335, G336, G337, G338, G339, G340, G341, G342, G343, G344, G345, G346, G347, G348, G349, G350, G351, G352, G353, G354, G355, G356, G357, G358, G359, G361, G362, G363, G364, G365, G366, G367, G368, G369, G370, G371, G372, G373, G375, G376, G377, G378, G379, G380, G381, G383, G384, G385, G386, G387, G388, G389, G390, G391, G392, G393, G394, G395, G396, G397, G398, G399, G400, G401, G402, G403, G404, G405, G407, G408, G409, G411, G412, G413, G414, G415, G416, G417, G419, G420, G421, G423, G424, G425, G428, G429, G431, G432, G433, G435, G436, G437, G438, G439, G440, G443, G444, G445, G446, G447, G448, G449, G450, G451, G452, G453, G454, G455, G456, G457, G458, G459, G460, G461, G462, G463, G464, G465, G466, G467, G468, G469, G470, G471, G472, G473, G474, G475, G476, G477, G478, G479, G480, G481, G484, G485, G489, G490, G491, G492, G493, G494, G495, G496, G497, G498, G499, G500, G601, G602, G603, G604, G605, G606, G607, G608, G609, G610, G611, G612, G613, G614, G615, G616, G617, G618, G619, G620, G621, G622, G627, G628, G629, G630, G631, G632, G634, G635, G636, G637, G638, G639, G640, G641, G642, G643, G644, G645, G646, G501, G502, G503, G504, G505, G506, G507, G508, G509, G510. Standing by for next invariant or gate slot.",
       "claimedItems": [
         {
           "id": "Goal 4 G1",
@@ -5233,33 +5099,68 @@
           "id": "Goal 4 G637",
           "summary": "Precalculus conic section classification, foci-distance duality, and eccentricity invariants (`src/topic-problem-precalculus-conic-checks.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G638",
           "summary": "Precalculus parametric elimination, projectile flight-domain/peak, and ellipse arc invariants (`src/topic-problem-precalculus-parametric-checks.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G639",
           "summary": "Precalculus sigma-polynomial, geometric series, repeating-decimal, and induction-sum invariants (`src/topic-problem-precalculus-series-checks.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G640",
           "summary": "Precalculus angle normalization, quadrant/trig-sign, arc/sector, and angular-rate invariants (`src/topic-problem-precalculus-angle-checks.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G641",
           "summary": "Precalculus vector polar/component conversion, distance/midpoint, projection, and angle invariants (`src/topic-problem-precalculus-vector-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G642",
+          "summary": "Precalculus polar/rectangular coordinate round-trip, polar equation, and De Moivre complex-polar invariants (`src/topic-problem-precalculus-polar-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G643",
+          "summary": "Precalculus oblique/right triangle Law of Sines, Heron SSS area, and included-angle area invariants (`src/topic-problem-precalculus-triangle-checks.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G644",
+          "summary": "Precalculus rational/two-branch/polyline limit, removable discontinuity, and instantaneous-rate invariants (`src/topic-problem-precalculus-limit-checks.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G645",
+          "summary": "Precalculus exact-angle trig Pythagorean, reciprocal/quotient, and principal inverse-trig invariants (`src/topic-problem-precalculus-trig-core-checks.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G646",
+          "summary": "Precalculus trigonometric equation solution-set completeness and periodic-family invariants (`src/topic-problem-precalculus-trig-equation-checks.mjs`)",
           "prNumber": null,
           "status": "Unstarted (Backlog)",
           "risk": "High"
@@ -6182,7 +6083,7 @@
           "headRefName": "neon/g131-play-heart-state",
           "isDraft": true,
           "createdAtCST": "2026-12-11 17:19 CST",
-          "updatedAtCST": "2026-12-11 17:19 CST",
+          "updatedAtCST": "2026-12-12 13:57 CST",
           "checks": {
             "label": "Local gates only",
             "state": "none"
@@ -6745,12 +6646,189 @@
           "url": "https://github.com/nuocmam/interesting-math-67/pull/443",
           "agent": "neon",
           "superseded": false
+        },
+        {
+          "number": 441,
+          "title": "Reject whitespace-only bg3d-time in bg3dFrozen (Goal 4 G23)",
+          "headRefName": "neon/g23-bg3d-invariants",
+          "isDraft": true,
+          "createdAtCST": "2026-12-11 01:36 CST",
+          "updatedAtCST": "2026-12-11 01:36 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/441",
+          "agent": "neon",
+          "superseded": false
+        },
+        {
+          "number": 440,
+          "title": "Prove stage fullscreen toggle and Escape-exit invariants (Goal 4 G22)",
+          "headRefName": "neon/g22-fullscreen-invariants",
+          "isDraft": true,
+          "createdAtCST": "2026-12-11 01:29 CST",
+          "updatedAtCST": "2026-12-11 01:29 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/440",
+          "agent": "neon",
+          "superseded": false
+        },
+        {
+          "number": 439,
+          "title": "Settle reloadLatest immediately on already-installed/redundant worker (Goal 4 G21)",
+          "headRefName": "neon/g21-reload-settlement",
+          "isDraft": true,
+          "createdAtCST": "2026-12-11 01:22 CST",
+          "updatedAtCST": "2026-12-11 01:22 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/439",
+          "agent": "neon",
+          "superseded": false
         }
       ],
       "recentMerges": []
     }
   ],
   "previousPRs": [
+    {
+      "number": 612,
+      "title": "Decode each SAT source once and copy only the rational pairs",
+      "headRefName": "codex/certificate-isolation",
+      "mergedAt": "2026-12-12T19:56:55Z",
+      "mergedAtCST": "2026-12-12 13:56 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/612",
+      "agent": "codex",
+      "explanation": "Across 278 archived inputs, bind calls fell from 556 to 278. All four raw result digests matched. Replayed 460 SAT checks and checked 12,094 certificate objects for shared references. Added seeded mutation checks for fraction pairs and invalid identities.",
+      "highlights": []
+    },
+    {
+      "number": 611,
+      "title": "Build four ML arithmetic proofs with one constructor",
+      "headRefName": "codex/ml-trace-proofs",
+      "mergedAt": "2026-12-12T19:48:15Z",
+      "mergedAtCST": "2026-12-12 13:48 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/611",
+      "agent": "codex",
+      "explanation": "Keep the four binders, calculations, graphs and methods separate. Compare 468 archived inputs across 11 datasets and inject failures in all 170 affected constructions to check identical partial graphs. Nested trace test also passes. Leave the two packed pro…",
+      "highlights": []
+    },
+    {
+      "number": 610,
+      "title": "Group the topic catalog once for practice routes, pages and assets",
+      "headRefName": "codex/course-topics",
+      "mergedAt": "2026-12-12T19:40:13Z",
+      "mergedAtCST": "2026-12-12 13:40 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/610",
+      "agent": "codex",
+      "explanation": "Read the same topic file once instead of twice and remove repeated full-graph filters. The digest for all 41 rendered pages and practice assets stayed 3b71ecbb286fd605318fe6c70a47e0a8cd0d5de6ae3bad6dc4ccb94f7952dfc1 across 2,744 topics. Build types and 21 t…",
+      "highlights": []
+    },
+    {
+      "number": 609,
+      "title": "Validate the fixed Gaussian proof once and isolate derived results",
+      "headRefName": "codex/gaussian-template",
+      "mergedAt": "2026-12-12T19:32:35Z",
+      "mergedAtCST": "2026-12-12 13:32 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/609",
+      "agent": "codex",
+      "explanation": "In 118 reviewed statistics examples the fixed proof was checked 132 times before and once after. The complete result digest stayed ef7fe2e863b1550be32dc929e4f6af168fd325dfd5fc7587c4bd0e46e940d291. Keep the validated template private and copy each derived pr…",
+      "highlights": []
+    },
+    {
+      "number": 608,
+      "title": "Calculate SAT results once and share original role recovery",
+      "headRefName": "codex/sat-raw-roles",
+      "mergedAt": "2026-12-12T19:30:00Z",
+      "mergedAtCST": "2026-12-12 13:30 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/608",
+      "agent": "codex",
+      "explanation": "Measured 759 calls to calculate before and 278 after across 278 raw sources in four families, with identical serialized outputs. Share original role recovery across five families. Keep foundation array handling separate and preserve independent certificate…",
+      "highlights": []
+    },
+    {
+      "number": 607,
+      "title": "Share tensor arithmetic while isolating network and spatial traces",
+      "headRefName": "codex/tensor-arithmetic",
+      "mergedAt": "2026-12-12T19:27:32Z",
+      "mergedAtCST": "2026-12-12 13:27 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/607",
+      "agent": "codex",
+      "explanation": "Use one evaluator with two independent trace instances. Preserve the family-specific log and power exports. Passed the seeded nested trace test and replayed 468 archived ML cases across 11 datasets.",
+      "highlights": []
+    },
+    {
+      "number": 606,
+      "title": "Build regression proof nodes in one place and verify their dependencies",
+      "headRefName": "codex/regression-proofs",
+      "mergedAt": "2026-12-12T19:24:50Z",
+      "mergedAtCST": "2026-12-12 13:24 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/606",
+      "agent": "codex",
+      "explanation": "Replace ten copies of the node builder. All 18 reviewed proof objects match. Shift each set of observations four ways and traverse the 72 resulting graphs from their roots, checking that every node contributes and that edges go backward without duplicates.…",
+      "highlights": []
+    },
+    {
+      "number": 605,
+      "title": "Read the inference schemas once across eight calculation families",
+      "headRefName": "codex/probstat-rounding",
+      "mergedAt": "2026-12-12T19:22:24Z",
+      "mergedAtCST": "2026-12-12 13:22 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/605",
+      "agent": "codex",
+      "explanation": "Measured the schema file reads on import falling from 9 to 1 (3,725,865 to 413,985 bytes). Share exact fraction formatting and family selection while keeping separate source validators. All 14 inference and regression tests passed before and after.",
+      "highlights": []
+    },
+    {
+      "number": 604,
+      "title": "Share exact angle and interval checks across precalculus",
+      "headRefName": "codex/exact-intervals",
+      "mergedAt": "2026-12-12T19:19:55Z",
+      "mergedAtCST": "2026-12-12 13:19 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/604",
+      "agent": "codex",
+      "explanation": "Use a single circle of special angles for vectors, polar coordinates, triangles and inverse cosine. Keep input limits and family errors. Compare 139 catalog cases plus 3,600 operand variations against the parent and add a seeded interval boundary property.",
+      "highlights": []
+    },
+    {
+      "number": 603,
+      "title": "Reuse calculus, differentiation and tensor proofs across math families",
+      "headRefName": "codex/mathml-proof-laws",
+      "mergedAt": "2026-12-12T19:17:07Z",
+      "mergedAtCST": "2026-12-12 13:17 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/603",
+      "agent": "codex",
+      "explanation": "Move differential into the calculus law module to avoid a cycle. Reuse existing chain, local differentiation and graph laws. Share the identical norm and tensor laws in three ML families. All 1028 historical inputs and 162 malformed probes matched across 18…",
+      "highlights": []
+    },
+    {
+      "number": 602,
+      "title": "Share original ML role checks across ensemble, margin and kernel tasks",
+      "headRefName": "codex/ml-059-validation",
+      "mergedAt": "2026-12-12T19:14:40Z",
+      "mergedAtCST": "2026-12-12 13:14 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/602",
+      "agent": "codex",
+      "explanation": "Unify the bounded traversal, ordered operand decoding and matrix shape checks. Preserve each task domain and each template’s literal keys. Net reduction of 135 lines. All 468 historical inputs plus 99 malformed probes matched across 11 ML families.",
+      "highlights": []
+    },
+    {
+      "number": 601,
+      "title": "Skip unchanged collection card visibility writes",
+      "headRefName": "codex/collection-filter-writes",
+      "mergedAt": "2026-12-12T19:12:10Z",
+      "mergedAtCST": "2026-12-12 13:12 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/601",
+      "agent": "codex",
+      "explanation": "Use one eligibility check for chip counts and visibility. Across 412 Chromium filter and sort transitions the ordered cards, visibility, totals and chip counts matched. Hidden attribute mutations fell from 76456 to 2163, matching the actual visibility chang…",
+      "highlights": []
+    },
     {
       "number": 599,
       "title": "Share exact expression collection and ML operand binding",
@@ -6967,183 +7045,6 @@
         "lint:js now runs scripts/lint-js.mjs. It uses the ESLint API with the content cache strategy.",
         "After a clean run, the script copies the cache to <git common dir>/puzzle-cards-eslint/<rule hash>.json with the worktree path replaced by a token. A worktree with no local cache starts from that copy. A failed run writes nothing shared. The copy is replace…",
         "The rule hash covers eslint.config.mjs, package-lock.json, src/build/client-files.mjs and every file in scripts/lint/. A PR that changes a rule or the ESLint version lints every file again."
-      ]
-    },
-    {
-      "number": 580,
-      "title": "Gate builds first, then runs check beside the browser stages (Goal 1)",
-      "headRefName": "goal1-check-overlap",
-      "mergedAt": "2026-12-12T11:42:19Z",
-      "mergedAtCST": "2026-12-12 05:42 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/580",
-      "agent": "claude",
-      "explanation": "After #579, a gate run was check (35-47 s) and then the four browser stages (about 95 s): 143 s wall. The browser stages need only the built site, and the build is the first 5 s of check.",
-      "highlights": [
-        "After #579, a gate run was check (35-47 s) and then the four browser stages (about 95 s): 143 s wall. The browser stages need only the built site, and the build is the first 5 s of check.",
-        "package.json: check is now npm run build && npm run check:after-build. check:after-build holds the steps that were after the build: typecheck, lint:js, lint:css, check:exports and check-generated --test. npm run check does the same work as before.",
-        "scripts/gates.mjs: a new build stage runs npm run build. If it fails, the gate stops. Then check (npm run check:after-build), smoke, live smoke and the two drives start at the same time against one server. No step of check:after-build writes site/.",
-        "build has a 10-minute limit and a count rule (Built N files), so a build that builds nothing does not pass."
-      ]
-    },
-    {
-      "number": 579,
-      "title": "Gate starts smoke, live smoke and both drives at the same time (Goal 1)",
-      "headRefName": "goal1-overlap",
-      "mergedAt": "2026-12-12T11:32:43Z",
-      "mergedAtCST": "2026-12-12 05:32 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/579",
-      "agent": "claude",
-      "explanation": "After #578, a full gate run took 148 s: check 35 s, then smoke 30 s and live smoke 2 s, then the two drives at the same time (77 s and 80 s). Smoke and live smoke now start with the drives, against the same site server.",
-      "highlights": [
-        "After #578, a full gate run took 148 s: check 35 s, then smoke 30 s and live smoke 2 s, then the two drives at the same time (77 s and 80 s). Smoke and live smoke now start with the drives, against the same site server.",
-        "All four stages at the same time, two runs:",
-        "| Run | smoke | live smoke | desktop drive | phone drive | wall | load |",
-        "|---|---|---|---|---|---|---|"
-      ]
-    },
-    {
-      "number": 578,
-      "title": "Content verify features run with reduced motion; smooth scroll made each figure click wait (Goal 1)",
-      "headRefName": "goal1-figures",
-      "mergedAt": "2026-12-12T11:25:40Z",
-      "mergedAtCST": "2026-12-12 05:25 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/578",
-      "agent": "claude",
-      "explanation": "After #573, the two verify drives were the longest gate stage (about 115 s each). problemfigures alone took 54 s.",
-      "highlights": [
-        "After #573, the two verify drives were the longest gate stage (about 115 s each). problemfigures alone took 54 s.",
-        "A timing probe in problemfigures found the cause. Page loads and the penguin took 6.3 s. Clicks on figure data summaries took 12 s: 24 clicks at about 0.5 s each. The site sets html { scroll-behavior: smooth }. Playwright scrolls the summary into view and t…",
-        "This PR gives five content features reducedMotion: 'reduce': problemfigures, solutionfigures, mathcourses, mathpractice and versions. They check figures, data and text, not motion. All other features keep the default motion, so smooth scrolling, transitions…",
-        "| | main | this PR |"
-      ]
-    },
-    {
-      "number": 577,
-      "title": "Keep a visible focus ring on every control (Goal 4)",
-      "headRefName": "goal4-focus",
-      "mergedAt": "2026-12-12T11:12:38Z",
-      "mergedAtCST": "2026-12-12 05:12 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/577",
-      "agent": "claude",
-      "explanation": "A Goal 4 browser probe of keyboard focus on main (27a5739f4) found that these invariants hold:",
-      "highlights": [
-        "A Goal 4 browser probe of keyboard focus on main (27a5739f4) found that these invariants hold:",
-        "12 interactive pages (Find, Collection, a card, its solution, Progress, decks, Explore, the penguin, Math practice, a course page, an explainer, What's new) at 1280px and 390px. Tab up to 60 stops on each page. Every stop draws an outline, no stop is hidden…",
-        "Settings (on a card and on Find), How to play and the work pad, opened from the keyboard. Focus goes into the panel, the focused control has a ring, and Escape sends focus back to the button that opened it. The verify drives already check that Escape closes…",
-        "Nothing kept the CSS that makes this true. This PR adds test/focus-ring.test.mjs (about 0.1 s):"
-      ]
-    },
-    {
-      "number": 576,
-      "title": "Tests share one validated topic-problem catalog; component index skips files without the hook (Goal 1)",
-      "headRefName": "goal1-check",
-      "mergedAt": "2026-12-12T11:06:39Z",
-      "mergedAtCST": "2026-12-12 05:06 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/576",
-      "agent": "claude",
-      "explanation": "Profile of npm run check on main at 84b463600 (load 27): build 5.4 s, typecheck 1.1 s, lint:js 8.5 s, lint:css 0.7 s, exports 0.9 s, tests 37.5 s. In the tests, 108 files take 104 s one after another. topicProblemCatalog() took about 1.9 s in each process a…",
-      "highlights": [
-        "Profile of npm run check on main at 84b463600 (load 27): build 5.4 s, typecheck 1.1 s, lint:js 8.5 s, lint:css 0.7 s, exports 0.9 s, tests 37.5 s. In the tests, 108 files take 104 s one after another. topicProblemCatalog() took about 1.9 s in each process a…",
-        "One validated catalog per process. topicProblemCatalog() keeps the validated catalog and returns a structuredClone copy (21 ms) to each caller, so a caller that changes its copy cannot change the next one. A repeat generateSite() goes from 3.4 s to 1.45 s.",
-        "One validated catalog per test run. npm test validates the catalog once and saves it to the file in PUZZLE_CATALOG_CACHE, the same way as PUZZLE_SITE_CACHE for the built site (#536). Validation still runs in each test run, so a bad item still fails it.",
-        "componentIndex (verify skill, called by the build) now skips files that do not contain the hook, and splits each file into lines once. 715 ms to 315 ms, and the output is byte-identical (451 hooks)."
-      ]
-    },
-    {
-      "number": 575,
-      "title": "Course explained pages start with a main heading (Goal 4)",
-      "headRefName": "goal3-past-fixes",
-      "mergedAt": "2026-12-12T10:44:22Z",
-      "mergedAtCST": "2026-12-12 04:44 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/575",
-      "agent": "claude",
-      "explanation": "A Goal 4 check of page invariants on all 1,396 built pages found one that does not hold: each page has one main heading (<h1>). The 33 course explained pages (for example \"Algebra 1 explained\") had no <h1> when a learner opened them without choosing a probl…",
-      "highlights": [
-        "A Goal 4 check of page invariants on all 1,396 built pages found one that does not hold: each page has one main heading (<h1>). The 33 course explained pages (for example \"Algebra 1 explained\") had no <h1> when a learner opened them without choosing a probl…",
-        "src/render/explainers.mjs: the page now starts with <h1>{Course} explained</h1> inside data-x-root.",
-        "src/explainers/runtime.js: the \"choose a problem\" and \"could not load\" messages keep that heading. When a problem loads, the runtime replaces it with the problem's own <h1>, as before.",
-        "verify.mjs: Prettier format only. #554 left one long line, and npm run lint flagged it."
-      ]
-    },
-    {
-      "number": 570,
-      "title": "Check offline cache identity for text, binary assets and pack membership",
-      "headRefName": "codex/cache-input-property",
-      "mergedAt": "2026-12-12T10:32:48Z",
-      "mergedAtCST": "2026-12-12 04:32 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/570",
-      "agent": "codex",
-      "explanation": "Compare 64 seeded sets of six variants plus identical rebuilds and missing shell paths. The parent of #373 generated only five distinct versions on the first set. Both cache properties pass on current main.",
-      "highlights": []
-    },
-    {
-      "number": 568,
-      "title": "Exercise mixed SAT recovery keys and ancestor overlaps in both orders",
-      "headRefName": "codex/proof-order-property",
-      "mergedAt": "2026-12-12T10:27:41Z",
-      "mergedAtCST": "2026-12-12 04:27 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/568",
-      "agent": "codex",
-      "explanation": "Based on #533. Seed 24301 case 0 failed on d3de25e268^ with a missing exception for mixed array and object keys. Preserve 42 boundary examples as operand overrides, keeping three distinct models verbatim. Compared all 85 serialized input rows byte for byte…",
-      "highlights": []
-    },
-    {
-      "number": 571,
-      "title": "Hash offline files one entry at a time to bound peak memory",
-      "headRefName": "codex/cache-hash-cost",
-      "mergedAt": "2026-12-12T10:06:22Z",
-      "mergedAtCST": "2026-12-12 04:06 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/571",
-      "agent": "codex",
-      "explanation": "Keep the exact serialized map order, delimiters and entry encoding. The generated worker matched byte for byte for an empty map, mixed Unicode and binary inputs and a saved 6,001-file site. Six shell/version tests passed with that site cache. In two isolate…",
-      "highlights": []
-    },
-    {
-      "number": 574,
-      "title": "Gate summary and merge comment give the real wall time (Goal 1)",
-      "headRefName": "goal1-wall-time",
-      "mergedAt": "2026-12-12T09:49:09Z",
-      "mergedAtCST": "2026-12-12 03:49 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/574",
-      "agent": "claude",
-      "explanation": "Since #573, verify and verify-phone run at the same time. The gate release note in claims.md and the merge comment added the stage times, so they gave about 2.5 min more than the real time.",
-      "highlights": [
-        "Since #573, verify and verify-phone run at the same time. The gate release note in claims.md and the merge comment added the stage times, so they gave about 2.5 min more than the real time.",
-        "scripts/gates.mjs records wallSeconds in summary.json: the time from the start of the run to the summary.",
-        "The new gateMinutes(run) in scripts/merge-pr.mjs uses wallSeconds. A summary without it (older runs) falls back to the sum of the stage times.",
-        "The gate release note and the merge comment both use gateMinutes."
-      ]
-    },
-    {
-      "number": 573,
-      "title": "Gate runs the desktop and phone drives at the same time (Goal 1)",
-      "headRefName": "goal1-verify-pair",
-      "mergedAt": "2026-12-12T09:37:41Z",
-      "mergedAtCST": "2026-12-12 03:37 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/573",
-      "agent": "claude",
-      "explanation": "The gate now starts verify and verify-phone at the same time against one site server. Before, the phone drive started after the desktop drive ended.",
-      "highlights": [
-        "The gate now starts verify and verify-phone at the same time against one site server. Before, the phone drive started after the desktop drive ended.",
-        "#569 moved WebGL to the Mac GPU, so a drive uses much less CPU. Earlier, parallel drives timed out. Now two drives at the same time pass.",
-        "The phone drive's evidence folder ends in -phone, so the two drives never write to the same folder.",
-        "The gate sorts its results in stage order, so the summary and the merge table do not change shape."
-      ]
-    },
-    {
-      "number": 569,
-      "title": "Verify and smoke draw WebGL on the Mac GPU, not in SwiftShader (Goal 1)",
-      "headRefName": "goal1-metal",
-      "mergedAt": "2026-12-12T09:16:57Z",
-      "mergedAtCST": "2026-12-12 03:16 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/569",
-      "agent": "claude",
-      "explanation": "On macOS, the channel browser profile now adds --use-angle=metal. Without a flag, headless Chromium draws WebGL in SwiftShader on the CPU.",
-      "highlights": [
-        "On macOS, the channel browser profile now adds --use-angle=metal. Without a flag, headless Chromium draws WebGL in SwiftShader on the CPU.",
-        "The 3D penguin on graph.html draws a new frame on each animation tick. In SwiftShader this keeps the page's main thread busy: one locator query takes 35 ms and one scroll takes 340 ms. On the Metal GPU they take 2 ms and 33 ms.",
-        "The verify features that open graph.html (the figure, penguin and practice features) were the slowest part of each drive.",
-        "On other systems the profile does not change."
       ]
     }
   ],
@@ -10903,34 +10804,69 @@
     {
       "id": "G637",
       "title": "Precalculus conic section classification, foci-distance duality, and eccentricity invariants (`src/topic-problem-precalculus-conic-checks.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G638",
       "title": "Precalculus parametric elimination, projectile flight-domain/peak, and ellipse arc invariants (`src/topic-problem-precalculus-parametric-checks.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G639",
       "title": "Precalculus sigma-polynomial, geometric series, repeating-decimal, and induction-sum invariants (`src/topic-problem-precalculus-series-checks.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G640",
       "title": "Precalculus angle normalization, quadrant/trig-sign, arc/sector, and angular-rate invariants (`src/topic-problem-precalculus-angle-checks.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G641",
       "title": "Precalculus vector polar/component conversion, distance/midpoint, projection, and angle invariants (`src/topic-problem-precalculus-vector-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G642",
+      "title": "Precalculus polar/rectangular coordinate round-trip, polar equation, and De Moivre complex-polar invariants (`src/topic-problem-precalculus-polar-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G643",
+      "title": "Precalculus oblique/right triangle Law of Sines, Heron SSS area, and included-angle area invariants (`src/topic-problem-precalculus-triangle-checks.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G644",
+      "title": "Precalculus rational/two-branch/polyline limit, removable discontinuity, and instantaneous-rate invariants (`src/topic-problem-precalculus-limit-checks.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G645",
+      "title": "Precalculus exact-angle trig Pythagorean, reciprocal/quotient, and principal inverse-trig invariants (`src/topic-problem-precalculus-trig-core-checks.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G646",
+      "title": "Precalculus trigonometric equation solution-set completeness and periodic-family invariants (`src/topic-problem-precalculus-trig-equation-checks.mjs`)",
       "status": "Unstarted (Backlog)",
       "risk": "High",
       "prNumber": null
