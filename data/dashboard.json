@@ -1,46 +1,26 @@
 {
   "repo": "nuocmam/interesting-math-67",
   "repoUrl": "https://github.com/nuocmam/interesting-math-67",
-  "lastUpdatedISO": "2026-12-12T11:11:31.789Z",
-  "lastUpdatedCST": "2026-12-12 05:11 CST",
+  "lastUpdatedISO": "2026-12-12T12:11:23.700Z",
+  "lastUpdatedCST": "2026-12-12 06:11 CST",
   "mainHead": {
-    "sha": "27a5739f43",
-    "timeCST": "2026-12-12 05:06 CST",
-    "subject": "Tests share one validated topic-problem catalog; component index skips files without the hook (Goal 1) (#576)"
+    "sha": "477f340419",
+    "timeCST": "2026-12-12 06:10 CST",
+    "subject": "Tests: shell pages load only shell files offline; arrow keys never turn a card from inside a widget (Goal 4) (#582)"
   },
   "summary": {
     "totalOpenPRs": 100,
     "workerOpenPRs": 99,
     "queuedForGates": 99,
     "recentMergesTracked": 30,
-    "activeGateHolder": "claude"
+    "activeGateHolder": "free"
   },
   "gateSlot": {
-    "held": true,
-    "active": {
-      "agent": "claude",
-      "prNumber": 577,
-      "prTitle": "Keep a visible focus ring on every control (Goal 4)",
-      "prUrl": "https://github.com/nuocmam/interesting-math-67/pull/577",
-      "branch": "goal4-focus",
-      "commit": "e5cacc60c",
-      "sinceCST": "2026-12-12 05:09 CST",
-      "stage": "Holding the exclusive gate slot for PR #577 (Keep a visible focus ring on every control (Goal 4)) since 2026-12-12 05:09 CST. 1 open PRs through #577. Backlog 18 (diff-aware explainer skip, 7 tests passing) is ready to open once this gate run finishes."
-    },
+    "held": false,
+    "active": null,
     "queue": [
       {
         "position": 1,
-        "prNumber": 577,
-        "title": "Keep a visible focus ring on every control (Goal 4)",
-        "branch": "goal4-focus",
-        "agent": "claude",
-        "isDraft": false,
-        "url": "https://github.com/nuocmam/interesting-math-67/pull/577",
-        "role": "active",
-        "statusText": "Holding slot since 2026-12-12 05:09 CST"
-      },
-      {
-        "position": 2,
         "prNumber": 450,
         "title": "test: audit fixed bugs through #408",
         "branch": "codex/goal3-audit-402-408",
@@ -51,7 +31,7 @@
         "statusText": "Queued (Codex Goal 3 audit — after #405)"
       },
       {
-        "position": 3,
+        "position": 2,
         "prNumber": 537,
         "title": "Check Git isolation, hand-run URLs and cross-tab edits through #560",
         "branch": "codex/past-fix-survival",
@@ -60,6 +40,17 @@
         "url": "https://github.com/nuocmam/interesting-math-67/pull/537",
         "role": "queued",
         "statusText": "Queued (Codex)"
+      },
+      {
+        "position": 3,
+        "prNumber": 439,
+        "title": "Settle reloadLatest immediately on already-installed/redundant worker (Goal 4 G21)",
+        "branch": "neon/g21-reload-settlement",
+        "agent": "neon",
+        "isDraft": true,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/439",
+        "role": "queued",
+        "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
         "position": 4,
@@ -1128,7 +1119,7 @@
       "status": "Queued Next (#405 Retry)",
       "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "PR #405 hit two explainers-gate timeouts overnight (all other gates passed; left open as draft). Queued next after #577 releases the gate slot. Draft PR #450 (Goal 3 audit through #408) is queued behind #405, with local Goal 2 pruning refactors (SAT graph helper, SAT bounds, shared gcd) staged across worktrees.",
+      "currentTask": "PR #405 hit two explainers-gate timeouts overnight (all other gates passed; left open as draft). Waiting to retry #405 in the gate slot. Draft PR #450 (Goal 3 audit through #408) is queued behind #405, with local Goal 2 pruning refactors (SAT graph helper, SAT bounds, shared gcd) staged across worktrees.",
       "claimedItems": [
         {
           "id": "Goal 3 Audit (#402–#408)",
@@ -1277,17 +1268,11 @@
       "name": "Claude",
       "focus": "Phase 2 Feedback Loops, Phase 3 Card Checks & Gate Tooling",
       "accent": "indigo",
-      "status": "Running Full Gates",
-      "statusTone": "active",
+      "status": "Watching Gate Slot",
+      "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "Holding the exclusive gate slot for PR #577 (Keep a visible focus ring on every control (Goal 4)) since 2026-12-12 05:09 CST. 1 open PRs through #577. Backlog 18 (diff-aware explainer skip, 7 tests passing) is ready to open once this gate run finishes.",
+      "currentTask": "Managing 0 open Phase 2 & Phase 3 PRs (up to #?) queued for full gates.",
       "claimedItems": [
-        {
-          "id": "goal4-focus",
-          "summary": "Keep a visible focus ring on every control (Goal 4)",
-          "prNumber": 577,
-          "status": "Holding gate slot"
-        },
         {
           "id": "phase2-explainer-skip",
           "summary": "Backlog 18 (Goal 1 speed): skip explainers gate when built explainers, verifier, src/ and vendor/ are byte-identical to main (7 tests pass)",
@@ -1295,24 +1280,104 @@
           "status": "Ready locally — opens after #403"
         }
       ],
-      "openPRs": [
+      "openPRs": [],
+      "recentMerges": [
+        {
+          "number": 582,
+          "title": "Tests: shell pages load only shell files offline; arrow keys never turn a card from inside a widget (Goal 4)",
+          "headRefName": "goal4-offline",
+          "mergedAt": "2026-12-12T12:11:00Z",
+          "mergedAtCST": "2026-12-12 06:11 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/582",
+          "agent": "claude",
+          "explanation": "Two invariants held on main, but no test guarded them.",
+          "highlights": [
+            "Two invariants held on main, but no test guarded them.",
+            "After a first visit, the service worker holds only the shell: 27 files in CORE. decks.test.mjs proves that each built file is in the shell or the \"all\" pack. It does not prove that a shell page can open offline. The new test reads each shell page and styles…",
+            "manifest.webmanifest is the one exception. Every page links it, but the build leaves it out of both lists on purpose (#75). It is used only to install the site, and installing needs a connection.",
+            "On a card page, play.js turns ← and → into the previous and next card. It skips form fields, buttons, summaries and keys that a widget has already handled. The test proves two facts:"
+          ]
+        },
+        {
+          "number": 581,
+          "title": "lint:js shares a content cache between worktrees; client files keep a whole-bundle check (Goal 1)",
+          "headRefName": "goal1-decks",
+          "mergedAt": "2026-12-12T12:06:11Z",
+          "mergedAtCST": "2026-12-12 06:06 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/581",
+          "agent": "claude",
+          "explanation": "npm run lint:js took 8.7 s in each new worktree, because the ESLint cache lived in that worktree's node_modules and used file times. Each PR starts in a new worktree, so each first check linted all 1000 files.",
+          "highlights": [
+            "npm run lint:js took 8.7 s in each new worktree, because the ESLint cache lived in that worktree's node_modules and used file times. Each PR starts in a new worktree, so each first check linted all 1000 files.",
+            "lint:js now runs scripts/lint-js.mjs. It uses the ESLint API with the content cache strategy.",
+            "After a clean run, the script copies the cache to <git common dir>/puzzle-cards-eslint/<rule hash>.json with the worktree path replaced by a token. A worktree with no local cache starts from that copy. A failed run writes nothing shared. The copy is replace…",
+            "The rule hash covers eslint.config.mjs, package-lock.json, src/build/client-files.mjs and every file in scripts/lint/. A PR that changes a rule or the ESLint version lints every file again."
+          ]
+        },
+        {
+          "number": 580,
+          "title": "Gate builds first, then runs check beside the browser stages (Goal 1)",
+          "headRefName": "goal1-check-overlap",
+          "mergedAt": "2026-12-12T11:42:19Z",
+          "mergedAtCST": "2026-12-12 05:42 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/580",
+          "agent": "claude",
+          "explanation": "After #579, a gate run was check (35-47 s) and then the four browser stages (about 95 s): 143 s wall. The browser stages need only the built site, and the build is the first 5 s of check.",
+          "highlights": [
+            "After #579, a gate run was check (35-47 s) and then the four browser stages (about 95 s): 143 s wall. The browser stages need only the built site, and the build is the first 5 s of check.",
+            "package.json: check is now npm run build && npm run check:after-build. check:after-build holds the steps that were after the build: typecheck, lint:js, lint:css, check:exports and check-generated --test. npm run check does the same work as before.",
+            "scripts/gates.mjs: a new build stage runs npm run build. If it fails, the gate stops. Then check (npm run check:after-build), smoke, live smoke and the two drives start at the same time against one server. No step of check:after-build writes site/.",
+            "build has a 10-minute limit and a count rule (Built N files), so a build that builds nothing does not pass."
+          ]
+        },
+        {
+          "number": 579,
+          "title": "Gate starts smoke, live smoke and both drives at the same time (Goal 1)",
+          "headRefName": "goal1-overlap",
+          "mergedAt": "2026-12-12T11:32:43Z",
+          "mergedAtCST": "2026-12-12 05:32 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/579",
+          "agent": "claude",
+          "explanation": "After #578, a full gate run took 148 s: check 35 s, then smoke 30 s and live smoke 2 s, then the two drives at the same time (77 s and 80 s). Smoke and live smoke now start with the drives, against the same site server.",
+          "highlights": [
+            "After #578, a full gate run took 148 s: check 35 s, then smoke 30 s and live smoke 2 s, then the two drives at the same time (77 s and 80 s). Smoke and live smoke now start with the drives, against the same site server.",
+            "All four stages at the same time, two runs:",
+            "| Run | smoke | live smoke | desktop drive | phone drive | wall | load |",
+            "|---|---|---|---|---|---|---|"
+          ]
+        },
+        {
+          "number": 578,
+          "title": "Content verify features run with reduced motion; smooth scroll made each figure click wait (Goal 1)",
+          "headRefName": "goal1-figures",
+          "mergedAt": "2026-12-12T11:25:40Z",
+          "mergedAtCST": "2026-12-12 05:25 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/578",
+          "agent": "claude",
+          "explanation": "After #573, the two verify drives were the longest gate stage (about 115 s each). problemfigures alone took 54 s.",
+          "highlights": [
+            "After #573, the two verify drives were the longest gate stage (about 115 s each). problemfigures alone took 54 s.",
+            "A timing probe in problemfigures found the cause. Page loads and the penguin took 6.3 s. Clicks on figure data summaries took 12 s: 24 clicks at about 0.5 s each. The site sets html { scroll-behavior: smooth }. Playwright scrolls the summary into view and t…",
+            "This PR gives five content features reducedMotion: 'reduce': problemfigures, solutionfigures, mathcourses, mathpractice and versions. They check figures, data and text, not motion. All other features keep the default motion, so smooth scrolling, transitions…",
+            "| | main | this PR |"
+          ]
+        },
         {
           "number": 577,
           "title": "Keep a visible focus ring on every control (Goal 4)",
           "headRefName": "goal4-focus",
-          "isDraft": false,
-          "createdAtCST": "2026-12-12 05:09 CST",
-          "updatedAtCST": "2026-12-12 05:09 CST",
-          "checks": {
-            "label": "Local gates only",
-            "state": "none"
-          },
+          "mergedAt": "2026-12-12T11:12:38Z",
+          "mergedAtCST": "2026-12-12 05:12 CST",
           "url": "https://github.com/nuocmam/interesting-math-67/pull/577",
           "agent": "claude",
-          "superseded": false
-        }
-      ],
-      "recentMerges": [
+          "explanation": "A Goal 4 browser probe of keyboard focus on main (27a5739f4) found that these invariants hold:",
+          "highlights": [
+            "A Goal 4 browser probe of keyboard focus on main (27a5739f4) found that these invariants hold:",
+            "12 interactive pages (Find, Collection, a card, its solution, Progress, decks, Explore, the penguin, Math practice, a course page, an explainer, What's new) at 1280px and 390px. Tab up to 60 stops on each page. Every stop draws an outline, no stop is hidden…",
+            "Settings (on a card and on Find), How to play and the work pad, opened from the keyboard. Focus goes into the panel, the focused control has a ring, and Escape sends focus back to the button that opened it. The verify drives already check that Escape closes…",
+            "Nothing kept the CSS that makes this true. This PR adds test/focus-ring.test.mjs (about 0.1 s):"
+          ]
+        },
         {
           "number": 576,
           "title": "Tests share one validated topic-problem catalog; component index skips files without the hook (Goal 1)",
@@ -1344,102 +1409,6 @@
             "src/explainers/runtime.js: the \"choose a problem\" and \"could not load\" messages keep that heading. When a problem loads, the runtime replaces it with the problem's own <h1>, as before.",
             "verify.mjs: Prettier format only. #554 left one long line, and npm run lint flagged it."
           ]
-        },
-        {
-          "number": 574,
-          "title": "Gate summary and merge comment give the real wall time (Goal 1)",
-          "headRefName": "goal1-wall-time",
-          "mergedAt": "2026-12-12T09:49:09Z",
-          "mergedAtCST": "2026-12-12 03:49 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/574",
-          "agent": "claude",
-          "explanation": "Since #573, verify and verify-phone run at the same time. The gate release note in claims.md and the merge comment added the stage times, so they gave about 2.5 min more than the real time.",
-          "highlights": [
-            "Since #573, verify and verify-phone run at the same time. The gate release note in claims.md and the merge comment added the stage times, so they gave about 2.5 min more than the real time.",
-            "scripts/gates.mjs records wallSeconds in summary.json: the time from the start of the run to the summary.",
-            "The new gateMinutes(run) in scripts/merge-pr.mjs uses wallSeconds. A summary without it (older runs) falls back to the sum of the stage times.",
-            "The gate release note and the merge comment both use gateMinutes."
-          ]
-        },
-        {
-          "number": 573,
-          "title": "Gate runs the desktop and phone drives at the same time (Goal 1)",
-          "headRefName": "goal1-verify-pair",
-          "mergedAt": "2026-12-12T09:37:41Z",
-          "mergedAtCST": "2026-12-12 03:37 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/573",
-          "agent": "claude",
-          "explanation": "The gate now starts verify and verify-phone at the same time against one site server. Before, the phone drive started after the desktop drive ended.",
-          "highlights": [
-            "The gate now starts verify and verify-phone at the same time against one site server. Before, the phone drive started after the desktop drive ended.",
-            "#569 moved WebGL to the Mac GPU, so a drive uses much less CPU. Earlier, parallel drives timed out. Now two drives at the same time pass.",
-            "The phone drive's evidence folder ends in -phone, so the two drives never write to the same folder.",
-            "The gate sorts its results in stage order, so the summary and the merge table do not change shape."
-          ]
-        },
-        {
-          "number": 569,
-          "title": "Verify and smoke draw WebGL on the Mac GPU, not in SwiftShader (Goal 1)",
-          "headRefName": "goal1-metal",
-          "mergedAt": "2026-12-12T09:16:57Z",
-          "mergedAtCST": "2026-12-12 03:16 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/569",
-          "agent": "claude",
-          "explanation": "On macOS, the channel browser profile now adds --use-angle=metal. Without a flag, headless Chromium draws WebGL in SwiftShader on the CPU.",
-          "highlights": [
-            "On macOS, the channel browser profile now adds --use-angle=metal. Without a flag, headless Chromium draws WebGL in SwiftShader on the CPU.",
-            "The 3D penguin on graph.html draws a new frame on each animation tick. In SwiftShader this keeps the page's main thread busy: one locator query takes 35 ms and one scroll takes 340 ms. On the Metal GPU they take 2 ms and 33 ms.",
-            "The verify features that open graph.html (the figure, penguin and practice features) were the slowest part of each drive.",
-            "On other systems the profile does not change."
-          ]
-        },
-        {
-          "number": 560,
-          "title": "Smoke, live and offline checks start Chromium without software WebGL (Goal 1)",
-          "headRefName": "goal1-smoke-profile",
-          "mergedAt": "2026-12-12T08:47:47Z",
-          "mergedAtCST": "2026-12-12 02:47 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/560",
-          "agent": "claude",
-          "explanation": "The smoke, live and offline checks now start Chromium with the channel profile. Before, they used softwareGl, which adds three SwiftShader flags.",
-          "highlights": [
-            "The smoke, live and offline checks now start Chromium with the channel profile. Before, they used softwareGl, which adds three SwiftShader flags.",
-            "Software WebGL made each page load about 8 times slower: 234 ms against 30 ms on the same card pages (60 loads each).",
-            "No page that these checks open uses WebGL. #467 removed the WebGL backgrounds. The only WebGL page is graph.html, and these checks do not open it.",
-            "The contrast check keeps softwareGl, so its pixel measurements do not change."
-          ]
-        },
-        {
-          "number": 554,
-          "title": "Gate drives keep screenshots only on failure; seconds per feature (Goal 1)",
-          "headRefName": "goal1-gate-shots",
-          "mergedAt": "2026-12-12T08:09:50Z",
-          "mergedAtCST": "2026-12-12 02:09 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/554",
-          "agent": "claude",
-          "explanation": "Goal 1: make the feedback loop faster.",
-          "highlights": [
-            "Goal 1: make the feedback loop faster.",
-            "In each gate run, verify and verify-phone take about 100 screenshots each, at about 0.5 s per screenshot. That is about 50 MB of PNG files per gate run. Nobody reads them unless a step fails. The disk had 21 GiB free.",
-            "report.json did not record how long each feature takes, so the slow features were hard to find.",
-            "scripts/gates.mjs sets VERIFY_SHOTS=failure for the browser stages. With it, t.shot saves nothing, except failure.png when a step fails. #384 did the same for the explainer check."
-          ]
-        },
-        {
-          "number": 550,
-          "title": "Stored progress: one merge-on-write path for every read-change-write (vote #10)",
-          "headRefName": "phase3-one-store",
-          "mergedAt": "2026-12-12T07:58:20Z",
-          "mergedAtCST": "2026-12-12 01:58 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/550",
-          "agent": "claude",
-          "explanation": "Jack's vote #10 (approved 2026-12-11): put the progress, gold, hearts and peek writes behind one compare-and-merge store. Keep every missing-pieces:* key.",
-          "highlights": [
-            "Jack's vote #10 (approved 2026-12-11): put the progress, gold, hearts and peek writes behind one compare-and-merge store. Keep every missing-pieces:* key.",
-            "Since #390, only src/client/progress.js writes storage. But each writer reads, changes and writes its key with its own code. Only updateCard read the key again to merge another tab's write.",
-            "Result: if another tab saved an idea, gold or a lost heart between this tab's read and write, this tab overwrote it.",
-            "New mergeWrite(key, read, change) in progress.js:"
-          ]
         }
       ]
     },
@@ -1448,10 +1417,10 @@
       "name": "Neon",
       "focus": "Goal 4 Multi-Tab, Widget & Game-State Invariants",
       "accent": "emerald",
-      "status": "Session unreachable",
-      "statusTone": "neutral",
-      "sessionActive": false,
-      "currentTask": "Tmux session could not be inspected during the last refresh.",
+      "status": "Standing By",
+      "statusTone": "waiting",
+      "sessionActive": true,
+      "currentTask": "Completed Goal 4 invariants G1–G633 (97 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G55, G56, G57, G58, G59, G60, G61, G62, G63, G64, G65, G66, G67, G68, G69, G70, G71, G72, G73, G74, G75, G76, G77, G78, G79, G80, G81, G82, G83, G84, G85, G86, G87, G88, G89, G90, G91, G92, G93, G94, G95, G96, G97, G98, G99, G100, G101, G102, G103, G104, G105, G106, G107, G108, G109, G110, G111, G112, G113, G114, G115, G116, G117, G118, G119, G120, G121, G122, G123, G124, G128, G129, G139, G140, G141, G142, G143, G144, G145, G146, G147, G148, G149, G150, G151, G153, G154, G155, G156, G160, G162, G163, G164, G165, G166, G167, G169, G170, G173, G177, G179, G181, G182, G184, G186, G187, G188, G189, G190, G191, G192, G193, G195, G196, G197, G198, G199, G200, G201, G202, G204, G205, G206, G211, G212, G213, G214, G215, G216, G217, G218, G219, G220, G221, G222, G223, G224, G225, G226, G227, G228, G229, G230, G231, G232, G233, G234, G235, G236, G237, G238, G239, G240, G241, G242, G243, G244, G245, G246, G247, G248, G249, G250, G251, G252, G253, G254, G255, G256, G257, G258, G259, G260, G261, G262, G263, G264, G265, G266, G267, G268, G269, G270, G271, G272, G273, G274, G275, G276, G277, G278, G279, G280, G281, G282, G283, G284, G285, G286, G287, G288, G293, G294, G295, G296, G297, G298, G300, G301, G302, G303, G304, G305, G306, G307, G308, G309, G310, G311, G312, G313, G314, G315, G316, G317, G318, G319, G320, G321, G322, G323, G324, G325, G326, G327, G328, G329, G330, G331, G332, G333, G334, G335, G336, G337, G338, G339, G340, G341, G342, G343, G344, G345, G346, G347, G348, G349, G350, G351, G352, G353, G354, G355, G356, G357, G358, G359, G361, G362, G363, G364, G365, G366, G367, G368, G369, G370, G371, G372, G373, G375, G376, G377, G378, G379, G380, G381, G383, G384, G385, G386, G387, G388, G389, G390, G391, G392, G393, G394, G395, G396, G397, G398, G399, G400, G401, G402, G403, G404, G405, G407, G408, G409, G411, G412, G413, G414, G415, G416, G417, G419, G420, G421, G423, G424, G425, G428, G429, G431, G432, G433, G435, G436, G437, G438, G439, G440, G443, G444, G445, G446, G447, G448, G449, G450, G451, G452, G453, G454, G455, G456, G457, G458, G459, G460, G461, G462, G463, G464, G465, G466, G467, G468, G469, G470, G471, G472, G473, G474, G475, G476, G477, G478, G479, G480, G481, G484, G485, G489, G490, G491, G492, G493, G494, G495, G496, G497, G498, G499, G500, G601, G602, G603, G604, G605, G606, G607, G608, G609, G610, G611, G612, G613, G614, G615, G616, G617, G618, G619, G620, G621, G622, G627, G628, G629, G630, G631, G632, G634, G635, G636, G637, G638, G639, G640, G501, G502, G503, G504, G505, G506, G507, G508, G509, G510. Standing by for next invariant or gate slot.",
       "claimedItems": [
         {
           "id": "Goal 4 G1",
@@ -6744,12 +6713,123 @@
           "url": "https://github.com/nuocmam/interesting-math-67/pull/440",
           "agent": "neon",
           "superseded": false
+        },
+        {
+          "number": 439,
+          "title": "Settle reloadLatest immediately on already-installed/redundant worker (Goal 4 G21)",
+          "headRefName": "neon/g21-reload-settlement",
+          "isDraft": true,
+          "createdAtCST": "2026-12-11 01:22 CST",
+          "updatedAtCST": "2026-12-11 01:22 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/439",
+          "agent": "neon",
+          "superseded": false
         }
       ],
       "recentMerges": []
     }
   ],
   "previousPRs": [
+    {
+      "number": 582,
+      "title": "Tests: shell pages load only shell files offline; arrow keys never turn a card from inside a widget (Goal 4)",
+      "headRefName": "goal4-offline",
+      "mergedAt": "2026-12-12T12:11:00Z",
+      "mergedAtCST": "2026-12-12 06:11 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/582",
+      "agent": "claude",
+      "explanation": "Two invariants held on main, but no test guarded them.",
+      "highlights": [
+        "Two invariants held on main, but no test guarded them.",
+        "After a first visit, the service worker holds only the shell: 27 files in CORE. decks.test.mjs proves that each built file is in the shell or the \"all\" pack. It does not prove that a shell page can open offline. The new test reads each shell page and styles…",
+        "manifest.webmanifest is the one exception. Every page links it, but the build leaves it out of both lists on purpose (#75). It is used only to install the site, and installing needs a connection.",
+        "On a card page, play.js turns ← and → into the previous and next card. It skips form fields, buttons, summaries and keys that a widget has already handled. The test proves two facts:"
+      ]
+    },
+    {
+      "number": 581,
+      "title": "lint:js shares a content cache between worktrees; client files keep a whole-bundle check (Goal 1)",
+      "headRefName": "goal1-decks",
+      "mergedAt": "2026-12-12T12:06:11Z",
+      "mergedAtCST": "2026-12-12 06:06 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/581",
+      "agent": "claude",
+      "explanation": "npm run lint:js took 8.7 s in each new worktree, because the ESLint cache lived in that worktree's node_modules and used file times. Each PR starts in a new worktree, so each first check linted all 1000 files.",
+      "highlights": [
+        "npm run lint:js took 8.7 s in each new worktree, because the ESLint cache lived in that worktree's node_modules and used file times. Each PR starts in a new worktree, so each first check linted all 1000 files.",
+        "lint:js now runs scripts/lint-js.mjs. It uses the ESLint API with the content cache strategy.",
+        "After a clean run, the script copies the cache to <git common dir>/puzzle-cards-eslint/<rule hash>.json with the worktree path replaced by a token. A worktree with no local cache starts from that copy. A failed run writes nothing shared. The copy is replace…",
+        "The rule hash covers eslint.config.mjs, package-lock.json, src/build/client-files.mjs and every file in scripts/lint/. A PR that changes a rule or the ESLint version lints every file again."
+      ]
+    },
+    {
+      "number": 580,
+      "title": "Gate builds first, then runs check beside the browser stages (Goal 1)",
+      "headRefName": "goal1-check-overlap",
+      "mergedAt": "2026-12-12T11:42:19Z",
+      "mergedAtCST": "2026-12-12 05:42 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/580",
+      "agent": "claude",
+      "explanation": "After #579, a gate run was check (35-47 s) and then the four browser stages (about 95 s): 143 s wall. The browser stages need only the built site, and the build is the first 5 s of check.",
+      "highlights": [
+        "After #579, a gate run was check (35-47 s) and then the four browser stages (about 95 s): 143 s wall. The browser stages need only the built site, and the build is the first 5 s of check.",
+        "package.json: check is now npm run build && npm run check:after-build. check:after-build holds the steps that were after the build: typecheck, lint:js, lint:css, check:exports and check-generated --test. npm run check does the same work as before.",
+        "scripts/gates.mjs: a new build stage runs npm run build. If it fails, the gate stops. Then check (npm run check:after-build), smoke, live smoke and the two drives start at the same time against one server. No step of check:after-build writes site/.",
+        "build has a 10-minute limit and a count rule (Built N files), so a build that builds nothing does not pass."
+      ]
+    },
+    {
+      "number": 579,
+      "title": "Gate starts smoke, live smoke and both drives at the same time (Goal 1)",
+      "headRefName": "goal1-overlap",
+      "mergedAt": "2026-12-12T11:32:43Z",
+      "mergedAtCST": "2026-12-12 05:32 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/579",
+      "agent": "claude",
+      "explanation": "After #578, a full gate run took 148 s: check 35 s, then smoke 30 s and live smoke 2 s, then the two drives at the same time (77 s and 80 s). Smoke and live smoke now start with the drives, against the same site server.",
+      "highlights": [
+        "After #578, a full gate run took 148 s: check 35 s, then smoke 30 s and live smoke 2 s, then the two drives at the same time (77 s and 80 s). Smoke and live smoke now start with the drives, against the same site server.",
+        "All four stages at the same time, two runs:",
+        "| Run | smoke | live smoke | desktop drive | phone drive | wall | load |",
+        "|---|---|---|---|---|---|---|"
+      ]
+    },
+    {
+      "number": 578,
+      "title": "Content verify features run with reduced motion; smooth scroll made each figure click wait (Goal 1)",
+      "headRefName": "goal1-figures",
+      "mergedAt": "2026-12-12T11:25:40Z",
+      "mergedAtCST": "2026-12-12 05:25 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/578",
+      "agent": "claude",
+      "explanation": "After #573, the two verify drives were the longest gate stage (about 115 s each). problemfigures alone took 54 s.",
+      "highlights": [
+        "After #573, the two verify drives were the longest gate stage (about 115 s each). problemfigures alone took 54 s.",
+        "A timing probe in problemfigures found the cause. Page loads and the penguin took 6.3 s. Clicks on figure data summaries took 12 s: 24 clicks at about 0.5 s each. The site sets html { scroll-behavior: smooth }. Playwright scrolls the summary into view and t…",
+        "This PR gives five content features reducedMotion: 'reduce': problemfigures, solutionfigures, mathcourses, mathpractice and versions. They check figures, data and text, not motion. All other features keep the default motion, so smooth scrolling, transitions…",
+        "| | main | this PR |"
+      ]
+    },
+    {
+      "number": 577,
+      "title": "Keep a visible focus ring on every control (Goal 4)",
+      "headRefName": "goal4-focus",
+      "mergedAt": "2026-12-12T11:12:38Z",
+      "mergedAtCST": "2026-12-12 05:12 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/577",
+      "agent": "claude",
+      "explanation": "A Goal 4 browser probe of keyboard focus on main (27a5739f4) found that these invariants hold:",
+      "highlights": [
+        "A Goal 4 browser probe of keyboard focus on main (27a5739f4) found that these invariants hold:",
+        "12 interactive pages (Find, Collection, a card, its solution, Progress, decks, Explore, the penguin, Math practice, a course page, an explainer, What's new) at 1280px and 390px. Tab up to 60 stops on each page. Every stop draws an outline, no stop is hidden…",
+        "Settings (on a card and on Find), How to play and the work pad, opened from the keyboard. Focus goes into the panel, the focused control has a ring, and Escape sends focus back to the button that opened it. The verify drives already check that Escape closes…",
+        "Nothing kept the CSS that makes this true. This PR adds test/focus-ring.test.mjs (about 0.1 s):"
+      ]
+    },
     {
       "number": 576,
       "title": "Tests share one validated topic-problem catalog; component index skips files without the hook (Goal 1)",
@@ -7050,54 +7130,6 @@
       ]
     },
     {
-      "number": 466,
-      "title": "Ask for a What's new entry only when a learner-visible page changes",
-      "headRefName": "phase2-whats-new-scope",
-      "mergedAt": "2026-12-12T01:29:41Z",
-      "mergedAtCST": "2026-12-11 19:29 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/466",
-      "agent": "claude",
-      "explanation": "Jack's vote #5 (2026-12-11): ask for a What's new entry only for changes that learners see.",
-      "highlights": [
-        "Jack's vote #5 (2026-12-11): ask for a What's new entry only for changes that learners see.",
-        "A PR needs an entry in src/whats-new.mjs only when a built page in site/ changes.",
-        "site/sw.js and site/whats-new.html do not count. They change with every entry.",
-        "A tool, test, doc or refactor PR that leaves every page byte-identical needs no entry. It then does not conflict on src/whats-new.mjs and site/sw.js."
-      ]
-    },
-    {
-      "number": 462,
-      "title": "Hearts refill on a later day, at least 12 hours after the last refill",
-      "headRefName": "phase3-hearts-refill",
-      "mergedAt": "2026-12-12T01:11:30Z",
-      "mergedAtCST": "2026-12-11 19:11 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/462",
-      "agent": "claude",
-      "explanation": "Backlog 22 (B1). Jack decided the rule on 2026-12-11 (through the orchestrator).",
-      "highlights": [
-        "Backlog 22 (B1). Jack decided the rule on 2026-12-11 (through the orchestrator).",
-        "Hearts refill only when both are true:",
-        "the local date is later than the date of the hearts record;",
-        "at least 12 real (UTC) hours passed since the last refill."
-      ]
-    },
-    {
-      "number": 461,
-      "title": "Card prerequisites: Jack's second review of the low tags",
-      "headRefName": "phase3-prereq-low",
-      "mergedAt": "2026-12-12T00:12:06Z",
-      "mergedAtCST": "2026-12-11 18:12 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/461",
-      "agent": "claude",
-      "explanation": "Backlog 21. Jack decided these tags on 2026-12-11 (through the orchestrator).",
-      "highlights": [
-        "Backlog 21. Jack decided these tags on 2026-12-11 (through the orchestrator).",
-        "Approved and shown (low tag, approved: 'Jack 2026-12-11'): No. 49 The Hundredth Digit, No. 70 Donkey Riding, No. 75 The Thirty-Three Pearls, No. 101 The Three Clocks.",
-        "No tag (noPrereqTopic, with a reason): No. 59 and No. 102.",
-        "New medium tags:"
-      ]
-    },
-    {
       "number": 470,
       "title": "Remove three slow meta tests",
       "headRefName": "phase2-trim-meta-tests",
@@ -7143,54 +7175,6 @@
         "scripts/gates.mjs runs these stages: whats-new, check, smoke, live-smoke, verify, verify-phone.",
         "Removed from the gate: smoke-offline (about 16 to 19 min), contrast (about 27 to 31 min) and explainers (about 18 to 95 min). A full run takes about 15 to 18 minutes.",
         "The --themes flag is gone. npm run contrast:themes still works by hand."
-      ]
-    },
-    {
-      "number": 460,
-      "title": "Name the SAT final geometry modules by topic",
-      "headRefName": "phase3-sat-names",
-      "mergedAt": "2026-12-11T18:11:43Z",
-      "mergedAtCST": "2026-12-11 12:11 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/460",
-      "agent": "claude",
-      "explanation": "Backlog 14 part 4 (phase 3, A3 step 3), the last part. It is stacked on #448.",
-      "highlights": [
-        "Backlog 14 part 4 (phase 3, A3 step 3), the last part. It is stacked on #448.",
-        "npm run move renamed 37 files. sat-final-geometry-* becomes sat-triangles-circles-*:",
-        "22 modules in src/;",
-        "3 tests (test/sat-triangles-circles*.test.mjs);"
-      ]
-    },
-    {
-      "number": 458,
-      "title": "Name the discrete and probstat final modules by topic",
-      "headRefName": "phase3-discrete-probstat-names",
-      "mergedAt": "2026-12-11T18:11:43Z",
-      "mergedAtCST": "2026-12-11 12:11 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/458",
-      "agent": "claude",
-      "explanation": "Backlog 14 part 3 (phase 3, A3 step 3). It is stacked on #448.",
-      "highlights": [
-        "Backlog 14 part 3 (phase 3, A3 step 3). It is stacked on #448.",
-        "npm run move renamed 27 files:",
-        "| Old | New | Topics |",
-        "|---|---|---|"
-      ]
-    },
-    {
-      "number": 457,
-      "title": "Name the mathml batch modules by topic",
-      "headRefName": "phase3-mathml-names",
-      "mergedAt": "2026-12-11T18:11:43Z",
-      "mergedAtCST": "2026-12-11 12:11 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/457",
-      "agent": "claude",
-      "explanation": "Backlog 14 part 2 (phase 3, A3 step 3). It is stacked on #448, because it uses the move tool fixes in #448.",
-      "highlights": [
-        "Backlog 14 part 2 (phase 3, A3 step 3). It is stacked on #448, because it uses the move tool fixes in #448.",
-        "npm run move renamed 27 modules and 8 fixtures. Each batch gets a name from its task list:",
-        "| Old | New | Tasks (examples) |",
-        "|---|---|---|"
       ]
     }
   ],
