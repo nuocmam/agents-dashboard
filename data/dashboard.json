@@ -1,8 +1,8 @@
 {
   "repo": "nuocmam/interesting-math-67",
   "repoUrl": "https://github.com/nuocmam/interesting-math-67",
-  "lastUpdatedISO": "2026-12-12T21:11:18.992Z",
-  "lastUpdatedCST": "2026-12-12 15:11 CST",
+  "lastUpdatedISO": "2026-12-12T22:11:15.764Z",
+  "lastUpdatedCST": "2026-12-12 16:11 CST",
   "mainHead": {
     "sha": "f1c1d9987d",
     "timeCST": "2026-12-12 13:56 CST",
@@ -487,7 +487,7 @@
         "title": "Fix G131 play.js second-try offer cross-tab heart and caught guards",
         "branch": "neon/g131-play-heart-state",
         "agent": "neon",
-        "isDraft": true,
+        "isDraft": false,
         "url": "https://github.com/nuocmam/interesting-math-67/pull/499",
         "role": "queued",
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
@@ -6081,9 +6081,9 @@
           "number": 499,
           "title": "Fix G131 play.js second-try offer cross-tab heart and caught guards",
           "headRefName": "neon/g131-play-heart-state",
-          "isDraft": true,
+          "isDraft": false,
           "createdAtCST": "2026-12-11 17:19 CST",
-          "updatedAtCST": "2026-12-12 13:57 CST",
+          "updatedAtCST": "2026-12-12 15:48 CST",
           "checks": {
             "label": "Local gates only",
             "state": "none"
