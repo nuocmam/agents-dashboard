@@ -1,12 +1,12 @@
 {
   "repo": "nuocmam/interesting-math-67",
   "repoUrl": "https://github.com/nuocmam/interesting-math-67",
-  "lastUpdatedISO": "2026-12-13T01:11:21.308Z",
-  "lastUpdatedCST": "2026-12-12 19:11 CST",
+  "lastUpdatedISO": "2026-12-13T02:11:18.284Z",
+  "lastUpdatedCST": "2026-12-12 20:11 CST",
   "mainHead": {
-    "sha": "f2f2ec4a2d",
-    "timeCST": "2026-12-12 19:10 CST",
-    "subject": "Share SAT proof recovery while keeping family ordering rules (#627)"
+    "sha": "88d85f1fce",
+    "timeCST": "2026-12-12 19:13 CST",
+    "subject": "Pack SAT and ML proof fragments in one place (#628)"
   },
   "summary": {
     "totalOpenPRs": 100,
@@ -1153,6 +1153,17 @@
       ],
       "recentMerges": [
         {
+          "number": 628,
+          "title": "Pack SAT and ML proof fragments in one place",
+          "headRefName": "codex/packing-counts",
+          "mergedAt": "2026-12-13T01:13:37Z",
+          "mergedAtCST": "2026-12-12 19:13 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/628",
+          "agent": "codex",
+          "explanation": "Share splitting, path compression and first-fit grouping. When an empty group cannot hold a single item, split it without repeating the identical probe. All 1,000 generated inputs matched with 59,556 fit checks versus 66,635 before. Replayed 468 historical…",
+          "highlights": []
+        },
+        {
           "number": 627,
           "title": "Share SAT proof recovery while keeping family ordering rules",
           "headRefName": "codex/sat-recovery",
@@ -1227,17 +1238,6 @@
           "url": "https://github.com/nuocmam/interesting-math-67/pull/621",
           "agent": "codex",
           "explanation": "For known task names, let the existing binder validate the entire source before use. Preserve validation before reporting unknown tasks and leave figure binders unchanged. Six internal calculator modules collapse into one shared entry. Validation walks fell…",
-          "highlights": []
-        },
-        {
-          "number": 620,
-          "title": "Use one query graph for ML classifiers and validation",
-          "headRefName": "codex/query-leaves",
-          "mergedAt": "2026-12-13T00:35:28Z",
-          "mergedAtCST": "2026-12-12 18:35 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/620",
-          "agent": "codex",
-          "explanation": "The two graphs use the same bounds and grouping. Supply their original rule prefixes at construction. Compared outputs and exceptions across 1,146 archived source occurrences in four ML foundation files. Trace isolation and unused export checks passed.",
           "highlights": []
         }
       ]
@@ -6649,6 +6649,17 @@
   ],
   "previousPRs": [
     {
+      "number": 628,
+      "title": "Pack SAT and ML proof fragments in one place",
+      "headRefName": "codex/packing-counts",
+      "mergedAt": "2026-12-13T01:13:37Z",
+      "mergedAtCST": "2026-12-12 19:13 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/628",
+      "agent": "codex",
+      "explanation": "Share splitting, path compression and first-fit grouping. When an empty group cannot hold a single item, split it without repeating the identical probe. All 1,000 generated inputs matched with 59,556 fit checks versus 66,635 before. Replayed 468 historical…",
+      "highlights": []
+    },
+    {
       "number": 627,
       "title": "Share SAT proof recovery while keeping family ordering rules",
       "headRefName": "codex/sat-recovery",
@@ -6965,17 +6976,6 @@
       "url": "https://github.com/nuocmam/interesting-math-67/pull/598",
       "agent": "codex",
       "explanation": "Extend the fixed recent-error example to a seeded sequence of local and external script filenames, query strings, fragments and rejection objects. Check all retained entries and persisted redaction after each event. All six tests passed. Separate finding re…",
-      "highlights": []
-    },
-    {
-      "number": 597,
-      "title": "Reuse bounded integer roots and intervals across Algebra 2 checks",
-      "headRefName": "codex/algebra-exact-roots",
-      "mergedAt": "2026-12-12T14:53:25Z",
-      "mergedAtCST": "2026-12-12 08:53 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/597",
-      "agent": "codex",
-      "explanation": "All four families already constrain indices to 1 through 6. Keep each family error and reject negative even roots and inexact results while reusing the shared bounded root search. Added a seeded signed-power and neighboring-input property. Compared 236 live…",
       "highlights": []
     }
   ],
