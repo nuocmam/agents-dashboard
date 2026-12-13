@@ -1,12 +1,12 @@
 {
   "repo": "nuocmam/interesting-math-67",
   "repoUrl": "https://github.com/nuocmam/interesting-math-67",
-  "lastUpdatedISO": "2026-12-13T07:11:39.922Z",
-  "lastUpdatedCST": "2026-12-13 01:11 CST",
+  "lastUpdatedISO": "2026-12-13T08:11:21.189Z",
+  "lastUpdatedCST": "2026-12-13 02:11 CST",
   "mainHead": {
-    "sha": "b82681891f",
-    "timeCST": "2026-12-13 01:07 CST",
-    "subject": "Collection property: any stored view marks the grid as filtered (#633) (Goal 3) (#661)"
+    "sha": "378b528faa",
+    "timeCST": "2026-12-13 02:09 CST",
+    "subject": "Fixed-bug inventory through #661 (Goal 3) (#662)"
   },
   "summary": {
     "totalOpenPRs": 100,
@@ -1292,6 +1292,22 @@
       "openPRs": [],
       "recentMerges": [
         {
+          "number": 662,
+          "title": "Fixed-bug inventory through #661 (Goal 3)",
+          "headRefName": "goal3-inventory-661",
+          "mergedAt": "2026-12-13T08:09:18Z",
+          "mergedAtCST": "2026-12-13 02:09 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/662",
+          "agent": "claude",
+          "explanation": "test/past-fixes-inventory.md stopped at #638. This PR adds a section for the 22 merges from #639 through #661.",
+          "highlights": [
+            "test/past-fixes-inventory.md stopped at #638. This PR adds a section for the 22 merges from #639 through #661.",
+            "#657 is the one learner bug repaired in this range: on a phone, the answers moved 24 to 49 px when the coach's text changed, so a quick tap could cost a heart. Three checks cover it, and each fails on the old code:",
+            "coach-rules.test.mjs: before a pick the coach keeps one height, for any order of events.",
+            "coach-rules.test.mjs (#660): after a resize, the coach still fits every pre-pick message."
+          ]
+        },
+        {
           "number": 661,
           "title": "Collection property: any stored view marks the grid as filtered (#633) (Goal 3)",
           "headRefName": "goal3-collection-mark-property",
@@ -1402,22 +1418,6 @@
             "For each sequence:",
             "The coach shows and first says \"New here?\"."
           ]
-        },
-        {
-          "number": 653,
-          "title": "Offline smoke checks the collection grid mark (#633) and card paper texture (#631) with no network (Goal 4)",
-          "headRefName": "goal4-offline-marks",
-          "mergedAt": "2026-12-13T06:21:22Z",
-          "mergedAtCST": "2026-12-13 00:21 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/653",
-          "agent": "claude",
-          "explanation": "Two recent changes depend on client code that must also run offline:",
-          "highlights": [
-            "Two recent changes depend on client code that must also run offline:",
-            "#633: under html.js, the collection grid hides its cards until initCollection sets data-filtered on the grid. If the script did not run offline, the collection would show no cards.",
-            "#631: the card paper texture is now cached in session storage as a PNG data URL.",
-            "npm run smoke:offline opened these pages offline, but it only counted main. It did not check that the grid was marked or that the paper texture was set."
-          ]
         }
       ]
     },
@@ -1429,7 +1429,7 @@
       "status": "Standing By",
       "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "Completed Goal 4 invariants G1–G633 (96 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G55, G56, G57, G58, G59, G60, G61, G62, G63, G64, G65, G66, G67, G68, G69, G70, G71, G72, G73, G74, G75, G76, G77, G78, G79, G80, G81, G82, G83, G84, G85, G86, G87, G88, G89, G90, G91, G92, G93, G94, G95, G96, G97, G98, G99, G100, G101, G102, G103, G104, G105, G106, G107, G108, G109, G110, G111, G112, G113, G114, G115, G116, G117, G118, G119, G120, G121, G122, G123, G124, G128, G129, G139, G140, G141, G142, G143, G144, G145, G146, G147, G148, G149, G150, G151, G153, G154, G155, G156, G160, G162, G163, G164, G165, G166, G167, G169, G170, G173, G177, G179, G181, G182, G184, G186, G187, G188, G189, G190, G191, G192, G193, G195, G196, G197, G198, G199, G200, G201, G202, G204, G205, G206, G211, G212, G213, G214, G215, G216, G217, G218, G219, G220, G221, G222, G223, G224, G225, G226, G227, G228, G229, G230, G231, G232, G233, G234, G235, G236, G237, G238, G239, G240, G241, G242, G243, G244, G245, G246, G247, G248, G249, G250, G251, G252, G253, G254, G255, G256, G257, G258, G259, G260, G261, G262, G263, G264, G265, G266, G267, G268, G269, G270, G271, G272, G273, G274, G275, G276, G277, G278, G279, G280, G281, G282, G283, G284, G285, G286, G287, G288, G293, G294, G295, G296, G297, G298, G300, G301, G302, G303, G304, G305, G306, G307, G308, G309, G310, G311, G312, G313, G314, G315, G316, G317, G318, G319, G320, G321, G322, G323, G324, G325, G326, G327, G328, G329, G330, G331, G332, G333, G334, G335, G336, G337, G338, G339, G340, G341, G342, G343, G344, G345, G346, G347, G348, G349, G350, G351, G352, G353, G354, G355, G356, G357, G358, G359, G361, G362, G363, G364, G365, G366, G367, G368, G369, G370, G371, G372, G373, G375, G376, G377, G378, G379, G380, G381, G383, G384, G385, G386, G387, G388, G389, G390, G391, G392, G393, G394, G395, G396, G397, G398, G399, G400, G401, G402, G403, G404, G405, G407, G408, G409, G411, G412, G413, G414, G415, G416, G417, G419, G420, G421, G423, G424, G425, G428, G429, G431, G432, G433, G435, G436, G437, G438, G439, G440, G443, G444, G445, G446, G447, G448, G449, G450, G451, G452, G453, G454, G455, G456, G457, G458, G459, G460, G461, G462, G463, G464, G465, G466, G467, G468, G469, G470, G471, G472, G473, G474, G475, G476, G477, G478, G479, G480, G481, G484, G485, G489, G490, G491, G492, G493, G494, G495, G496, G497, G498, G499, G500, G601, G602, G603, G604, G605, G606, G607, G608, G609, G610, G611, G612, G613, G614, G615, G616, G617, G618, G619, G620, G621, G622, G627, G628, G629, G630, G631, G632, G634, G635, G636, G637, G638, G639, G640, G641, G642, G643, G644, G645, G646, G647, G648, G649, G650, G651, G652, G653, G654, G655, G656, G657, G658, G659, G660, G661, G662, G663, G664, G665, G666, G667, G668, G669, G670, G671, G672, G673, G674, G675, G676, G677, G678, G679, G680, G681, G682, G683, G684, G685, G686, G687, G688, G689, G690, G691, G692, G693, G694, G695, G696, G697, G698, G699, G700, G701, G702, G703, G704, G705, G706, G707, G708, G709, G710, G711, G712, G713, G714, G715, G716, G717, G718, G719, G720, G721, G722, G723, G724, G725, G726, G727, G728, G729, G730, G731, G732, G733, G734, G735, G736, G737, G738, G739, G740, G741, G742, G743, G744, G745, G746, G747, G748, G749, G750, G751, G752, G753, G754, G755, G756, G757, G758, G759, G760, G761, G762, G763, G764, G765, G766, G767, G768, G769, G770, G771, G501, G502, G503, G504, G505, G506, G507, G508, G509, G510. Standing by for next invariant or gate slot.",
+      "currentTask": "Completed Goal 4 invariants G1–G633 (96 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G55, G56, G57, G58, G59, G60, G61, G62, G63, G64, G65, G66, G67, G68, G69, G70, G71, G72, G73, G74, G75, G76, G77, G78, G79, G80, G81, G82, G83, G84, G85, G86, G87, G88, G89, G90, G91, G92, G93, G94, G95, G96, G97, G98, G99, G100, G101, G102, G103, G104, G105, G106, G107, G108, G109, G110, G111, G112, G113, G114, G115, G116, G117, G118, G119, G120, G121, G122, G123, G124, G128, G129, G139, G140, G141, G142, G143, G144, G145, G146, G147, G148, G149, G150, G151, G153, G154, G155, G156, G160, G162, G163, G164, G165, G166, G167, G169, G170, G173, G177, G179, G181, G182, G184, G186, G187, G188, G189, G190, G191, G192, G193, G195, G196, G197, G198, G199, G200, G201, G202, G204, G205, G206, G211, G212, G213, G214, G215, G216, G217, G218, G219, G220, G221, G222, G223, G224, G225, G226, G227, G228, G229, G230, G231, G232, G233, G234, G235, G236, G237, G238, G239, G240, G241, G242, G243, G244, G245, G246, G247, G248, G249, G250, G251, G252, G253, G254, G255, G256, G257, G258, G259, G260, G261, G262, G263, G264, G265, G266, G267, G268, G269, G270, G271, G272, G273, G274, G275, G276, G277, G278, G279, G280, G281, G282, G283, G284, G285, G286, G287, G288, G293, G294, G295, G296, G297, G298, G300, G301, G302, G303, G304, G305, G306, G307, G308, G309, G310, G311, G312, G313, G314, G315, G316, G317, G318, G319, G320, G321, G322, G323, G324, G325, G326, G327, G328, G329, G330, G331, G332, G333, G334, G335, G336, G337, G338, G339, G340, G341, G342, G343, G344, G345, G346, G347, G348, G349, G350, G351, G352, G353, G354, G355, G356, G357, G358, G359, G361, G362, G363, G364, G365, G366, G367, G368, G369, G370, G371, G372, G373, G375, G376, G377, G378, G379, G380, G381, G383, G384, G385, G386, G387, G388, G389, G390, G391, G392, G393, G394, G395, G396, G397, G398, G399, G400, G401, G402, G403, G404, G405, G407, G408, G409, G411, G412, G413, G414, G415, G416, G417, G419, G420, G421, G423, G424, G425, G428, G429, G431, G432, G433, G435, G436, G437, G438, G439, G440, G443, G444, G445, G446, G447, G448, G449, G450, G451, G452, G453, G454, G455, G456, G457, G458, G459, G460, G461, G462, G463, G464, G465, G466, G467, G468, G469, G470, G471, G472, G473, G474, G475, G476, G477, G478, G479, G480, G481, G484, G485, G489, G490, G491, G492, G493, G494, G495, G496, G497, G498, G499, G500, G601, G602, G603, G604, G605, G606, G607, G608, G609, G610, G611, G612, G613, G614, G615, G616, G617, G618, G619, G620, G621, G622, G627, G628, G629, G630, G631, G632, G634, G635, G636, G637, G638, G639, G640, G641, G642, G643, G644, G645, G646, G647, G648, G649, G650, G651, G652, G653, G654, G655, G656, G657, G658, G659, G660, G661, G662, G663, G664, G665, G666, G667, G668, G669, G670, G671, G672, G673, G674, G675, G676, G677, G678, G679, G680, G681, G682, G683, G684, G685, G686, G687, G688, G689, G690, G691, G692, G693, G694, G695, G696, G697, G698, G699, G700, G701, G702, G703, G704, G705, G706, G707, G708, G709, G710, G711, G712, G713, G714, G715, G716, G717, G718, G719, G720, G721, G722, G723, G724, G725, G726, G727, G728, G729, G730, G731, G732, G733, G734, G735, G736, G737, G738, G739, G740, G741, G742, G743, G744, G745, G746, G747, G748, G749, G750, G751, G752, G753, G754, G755, G756, G757, G758, G759, G760, G761, G762, G763, G764, G765, G766, G767, G768, G769, G770, G771, G772, G773, G774, G775, G776, G777, G778, G779, G780, G781, G782, G783, G784, G785, G786, G787, G788, G789, G790, G791, G792, G793, G794, G795, G796, G797, G798, G799, G800, G801, G802, G803, G804, G805, G806, G807, G808, G809, G810, G811, G812, G813, G814, G815, G816, G817, G818, G819, G820, G821, G822, G823, G824, G825, G826, G501, G502, G503, G504, G505, G506, G507, G508, G509, G510. Standing by for next invariant or gate slot.",
       "claimedItems": [
         {
           "id": "Goal 4 G1",
@@ -6097,33 +6097,418 @@
           "id": "Goal 4 G767",
           "summary": "ML margin end-to-end construct proof-graph invariants (`src/topic-problem-ml-margin-construct.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G768",
           "summary": "ML kernel-clustering end-to-end construct proof-graph invariants (`src/topic-problem-ml-kernel-clustering-construct.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G769",
           "summary": "ML neural-methods end-to-end construct proof-graph invariants (`src/topic-problem-ml-neural-methods-construct.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G770",
           "summary": "ML training-dynamics end-to-end construct proof-graph invariants (`src/topic-problem-ml-training-dynamics-construct.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G771",
           "summary": "ML network-operations end-to-end construct proof-graph invariants (`src/topic-problem-ml-network-operations-construct.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G772",
+          "summary": "ML spatial-sequence end-to-end construct proof-graph invariants (`src/topic-problem-ml-spatial-sequence-construct.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G773",
+          "summary": "ML sequence-attention end-to-end construct proof-graph invariants (`src/topic-problem-ml-sequence-attention-construct.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G774",
+          "summary": "ML latent-spectral end-to-end construct proof-graph invariants (`src/topic-problem-ml-latent-spectral-construct.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G775",
+          "summary": "SAT algebra end-to-end construct recovery invariants (`src/topic-problem-sat-algebra-construct.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G776",
+          "summary": "SAT quadratic-functions end-to-end construct recovery invariants (`src/topic-problem-sat-quadratic-functions-construct.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G777",
+          "summary": "SAT quantitative-data end-to-end construct recovery invariants (`src/topic-problem-sat-quantitative-data-construct.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G778",
+          "summary": "SAT statistics-geometry end-to-end construct recovery invariants (`src/topic-problem-sat-statistics-geometry-construct.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G779",
+          "summary": "SAT triangles-circles end-to-end construct recovery invariants (`src/topic-problem-sat-triangles-circles-construct.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G780",
+          "summary": "SAT algebra proof-bundle recovery and tamper-rejection invariants (`src/topic-problem-sat-algebra-recover.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G781",
+          "summary": "SAT quadratic-functions proof-bundle recovery and tamper-rejection invariants (`src/topic-problem-sat-quadratic-functions-recover.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G782",
+          "summary": "SAT quantitative-data proof-bundle recovery and tamper-rejection invariants (`src/topic-problem-sat-quantitative-data-recover.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G783",
+          "summary": "SAT geometry proof-bundle recovery and tamper-rejection invariants (`src/topic-problem-sat-geometry-recover.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G784",
+          "summary": "SAT algebra proof-graph packing and cap invariants (`src/topic-problem-sat-algebra-graph.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G785",
+          "summary": "SAT quadratic-functions proof-graph packing and cap invariants (`src/topic-problem-sat-quadratic-functions-graph.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G786",
+          "summary": "SAT quantitative-data proof-graph packing and cap invariants (`src/topic-problem-sat-quantitative-data-graph.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G787",
+          "summary": "SAT geometry proof-graph packing and cap invariants (`src/topic-problem-sat-geometry-graph.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G788",
+          "summary": "SAT fragment reader/writer path-partitioning and round-trip invariants (`src/topic-problem-sat-fragments.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G789",
+          "summary": "SAT equation role-binding closed-key and prototype-task rejection invariants (`src/topic-problem-sat-bind-equation.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G790",
+          "summary": "SAT role-binding closed-key and variable-array invariants (`src/topic-problem-sat-bind-roles.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G791",
+          "summary": "SAT source validation and family registration invariants (`src/topic-problem-sat-source.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G792",
+          "summary": "SAT algebra exact calculation invariants (`src/topic-problem-sat-algebra-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G793",
+          "summary": "SAT quadratic-functions exact calculation invariants (`src/topic-problem-sat-quadratic-functions-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G794",
+          "summary": "SAT quantitative-data exact calculation invariants (`src/topic-problem-sat-quantitative-data-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G795",
+          "summary": "SAT statistics-geometry exact calculation invariants (`src/topic-problem-sat-statistics-geometry-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G796",
+          "summary": "SAT triangles-circles exact calculation invariants (`src/topic-problem-sat-triangles-circles-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G797",
+          "summary": "SAT algebra expression parsing and AST invariants (`src/topic-problem-sat-algebra-expressions.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G798",
+          "summary": "SAT quadratic-functions expression parsing and AST invariants (`src/topic-problem-sat-quadratic-functions-expressions.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G799",
+          "summary": "SAT quantitative-data expression parsing and AST invariants (`src/topic-problem-sat-quantitative-data-expressions.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G800",
+          "summary": "SAT algebra figure-spec geometry and viewport invariants (`src/topic-problem-sat-algebra-figures.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G801",
+          "summary": "SAT quantitative-data figure-spec geometry and viewport invariants (`src/topic-problem-sat-quantitative-data-figures.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G802",
+          "summary": "SAT statistics-geometry figure-spec geometry and viewport invariants (`src/topic-problem-sat-statistics-geometry-figures.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G803",
+          "summary": "SAT triangles-circles figure-spec geometry and viewport invariants (`src/topic-problem-sat-triangles-circles-figures.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G804",
+          "summary": "SAT foundation figure-spec geometry and viewport invariants (`src/topic-problem-sat-foundation-figures.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G805",
+          "summary": "SAT foundation exact calculation invariants (`src/topic-problem-sat-foundation-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G806",
+          "summary": "SAT foundation end-to-end construct recovery invariants (`src/topic-problem-sat-foundation-construct.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G807",
+          "summary": "SAT foundation arithmetic trace and exact-operation invariants (`src/topic-problem-sat-foundation-arithmetic.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G808",
+          "summary": "SAT core rational, closed-key, and preflight invariants (`src/topic-problem-sat-core.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G809",
+          "summary": "SAT generic proof-graph builder and passive-packing invariants (`src/topic-problem-sat-graph.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G810",
+          "summary": "SAT original-roles provenance and value-recovery invariants (`src/topic-problem-sat-original-roles.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G811",
+          "summary": "SAT method-witness DAG builder and cap invariants (`src/topic-problem-sat-method-witness.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G812",
+          "summary": "SAT quadratic-functions radical-field Algebra invariants (`src/topic-problem-sat-quadratic-functions-algebra.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G813",
+          "summary": "SAT geometry certificate validation invariants (`src/topic-problem-sat-geometry-certificates.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G814",
+          "summary": "SAT sharing-tools encoding and lossless decoding invariants (`src/topic-problem-sat-sharing-tools.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G815",
+          "summary": "SAT quadratic-functions sharing encoding and lossless decoding invariants (`src/topic-problem-sat-quadratic-functions-sharing.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G816",
+          "summary": "SAT triangles-circles exact-geometry arithmetic invariants (`src/topic-problem-sat-triangles-circles-exact-geometry.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G817",
+          "summary": "SAT generic proof-graph recovery and passive-payload invariants (`src/topic-problem-sat-recover.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G818",
+          "summary": "SAT quadratic-functions growth and transformation calculation invariants (`src/topic-problem-sat-quadratic-functions-calculate-functions-growth.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G819",
+          "summary": "SAT quadratic-functions polynomial zeros and remainder invariants (`src/topic-problem-sat-quadratic-functions-calculate-polynomials.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G820",
+          "summary": "SAT triangles-circles angle and radian calculation invariants (`src/topic-problem-sat-triangles-circles-calculate-angles.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G821",
+          "summary": "SAT triangles-circles triangle similarity and right-triangle invariants (`src/topic-problem-sat-triangles-circles-calculate-triangles.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G822",
+          "summary": "SAT triangles-circles circle form and line-intersection invariants (`src/topic-problem-sat-triangles-circles-calculate-circles.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G823",
+          "summary": "SAT quadratic-functions vertex and linear-quadratic system invariants (`src/topic-problem-sat-quadratic-functions-calculate-quadratic.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G824",
+          "summary": "SAT algebra method-witness DAG and task-coverage invariants (`src/topic-problem-sat-algebra-laws.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G825",
+          "summary": "SAT foundation method-witness DAG and task-coverage invariants (`src/topic-problem-sat-foundation-laws.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G826",
+          "summary": "SAT quadratic-functions method-witness DAG and task-coverage invariants (`src/topic-problem-sat-quadratic-functions-laws.mjs`)",
           "prNumber": null,
           "status": "Unstarted (Backlog)",
           "risk": "High"
@@ -7646,6 +8031,22 @@
   ],
   "previousPRs": [
     {
+      "number": 662,
+      "title": "Fixed-bug inventory through #661 (Goal 3)",
+      "headRefName": "goal3-inventory-661",
+      "mergedAt": "2026-12-13T08:09:18Z",
+      "mergedAtCST": "2026-12-13 02:09 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/662",
+      "agent": "claude",
+      "explanation": "test/past-fixes-inventory.md stopped at #638. This PR adds a section for the 22 merges from #639 through #661.",
+      "highlights": [
+        "test/past-fixes-inventory.md stopped at #638. This PR adds a section for the 22 merges from #639 through #661.",
+        "#657 is the one learner bug repaired in this range: on a phone, the answers moved 24 to 49 px when the coach's text changed, so a quick tap could cost a heart. Three checks cover it, and each fails on the old code:",
+        "coach-rules.test.mjs: before a pick the coach keeps one height, for any order of events.",
+        "coach-rules.test.mjs (#660): after a resize, the coach still fits every pre-pick message."
+      ]
+    },
+    {
       "number": 661,
       "title": "Collection property: any stored view marks the grid as filtered (#633) (Goal 3)",
       "headRefName": "goal3-collection-mark-property",
@@ -8067,22 +8468,6 @@
         "| Page | site.js | paperTile | initAmbient |",
         "|---|---|---|---|",
         "| card | 78 ms | 31 ms | 24 ms |"
-      ]
-    },
-    {
-      "number": 630,
-      "title": "Port Neon's G133 (#501): caught cards keep seen, recatch gold is exact and survives other tabs (Goal 4)",
-      "headRefName": "goal4-progress-seen",
-      "mergedAt": "2026-12-13T03:56:19Z",
-      "mergedAtCST": "2026-12-12 21:56 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/630",
-      "agent": "claude",
-      "explanation": "Neon found three bugs in src/client/progress.js on neon/g133-progress-semilattice (draft #501). That branch is older than #550, which moved the gold and shop writes to mergeWrite, so it cannot merge as it is. neon3 approved this port. I did not change Neon'…",
-      "highlights": [
-        "Neon found three bugs in src/client/progress.js on neon/g133-progress-semilattice (draft #501). That branch is older than #550, which moved the gold and shop writes to mergeWrite, so it cannot merge as it is. neon3 approved this port. I did not change Neon'…",
-        "On main at 88d85f1fc, Neon's own test failed 2 of 3:",
-        "keepEarned restored beaten: 1 without seen: 1. A caught card that another tab overwrote then showed as \"not met yet\" (statusOf checks seen first).",
-        "awardRecatch did not record its gold in gains.earned. The cross-tab sync also restored a card's gold only when the card had none (!ledger.earned[no]). So an older copy from another tab could remove recatch gold."
       ]
     }
   ],
@@ -12752,34 +13137,419 @@
     {
       "id": "G767",
       "title": "ML margin end-to-end construct proof-graph invariants (`src/topic-problem-ml-margin-construct.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G768",
       "title": "ML kernel-clustering end-to-end construct proof-graph invariants (`src/topic-problem-ml-kernel-clustering-construct.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G769",
       "title": "ML neural-methods end-to-end construct proof-graph invariants (`src/topic-problem-ml-neural-methods-construct.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G770",
       "title": "ML training-dynamics end-to-end construct proof-graph invariants (`src/topic-problem-ml-training-dynamics-construct.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G771",
       "title": "ML network-operations end-to-end construct proof-graph invariants (`src/topic-problem-ml-network-operations-construct.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G772",
+      "title": "ML spatial-sequence end-to-end construct proof-graph invariants (`src/topic-problem-ml-spatial-sequence-construct.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G773",
+      "title": "ML sequence-attention end-to-end construct proof-graph invariants (`src/topic-problem-ml-sequence-attention-construct.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G774",
+      "title": "ML latent-spectral end-to-end construct proof-graph invariants (`src/topic-problem-ml-latent-spectral-construct.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G775",
+      "title": "SAT algebra end-to-end construct recovery invariants (`src/topic-problem-sat-algebra-construct.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G776",
+      "title": "SAT quadratic-functions end-to-end construct recovery invariants (`src/topic-problem-sat-quadratic-functions-construct.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G777",
+      "title": "SAT quantitative-data end-to-end construct recovery invariants (`src/topic-problem-sat-quantitative-data-construct.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G778",
+      "title": "SAT statistics-geometry end-to-end construct recovery invariants (`src/topic-problem-sat-statistics-geometry-construct.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G779",
+      "title": "SAT triangles-circles end-to-end construct recovery invariants (`src/topic-problem-sat-triangles-circles-construct.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G780",
+      "title": "SAT algebra proof-bundle recovery and tamper-rejection invariants (`src/topic-problem-sat-algebra-recover.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G781",
+      "title": "SAT quadratic-functions proof-bundle recovery and tamper-rejection invariants (`src/topic-problem-sat-quadratic-functions-recover.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G782",
+      "title": "SAT quantitative-data proof-bundle recovery and tamper-rejection invariants (`src/topic-problem-sat-quantitative-data-recover.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G783",
+      "title": "SAT geometry proof-bundle recovery and tamper-rejection invariants (`src/topic-problem-sat-geometry-recover.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G784",
+      "title": "SAT algebra proof-graph packing and cap invariants (`src/topic-problem-sat-algebra-graph.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G785",
+      "title": "SAT quadratic-functions proof-graph packing and cap invariants (`src/topic-problem-sat-quadratic-functions-graph.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G786",
+      "title": "SAT quantitative-data proof-graph packing and cap invariants (`src/topic-problem-sat-quantitative-data-graph.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G787",
+      "title": "SAT geometry proof-graph packing and cap invariants (`src/topic-problem-sat-geometry-graph.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G788",
+      "title": "SAT fragment reader/writer path-partitioning and round-trip invariants (`src/topic-problem-sat-fragments.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G789",
+      "title": "SAT equation role-binding closed-key and prototype-task rejection invariants (`src/topic-problem-sat-bind-equation.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G790",
+      "title": "SAT role-binding closed-key and variable-array invariants (`src/topic-problem-sat-bind-roles.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G791",
+      "title": "SAT source validation and family registration invariants (`src/topic-problem-sat-source.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G792",
+      "title": "SAT algebra exact calculation invariants (`src/topic-problem-sat-algebra-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G793",
+      "title": "SAT quadratic-functions exact calculation invariants (`src/topic-problem-sat-quadratic-functions-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G794",
+      "title": "SAT quantitative-data exact calculation invariants (`src/topic-problem-sat-quantitative-data-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G795",
+      "title": "SAT statistics-geometry exact calculation invariants (`src/topic-problem-sat-statistics-geometry-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G796",
+      "title": "SAT triangles-circles exact calculation invariants (`src/topic-problem-sat-triangles-circles-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G797",
+      "title": "SAT algebra expression parsing and AST invariants (`src/topic-problem-sat-algebra-expressions.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G798",
+      "title": "SAT quadratic-functions expression parsing and AST invariants (`src/topic-problem-sat-quadratic-functions-expressions.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G799",
+      "title": "SAT quantitative-data expression parsing and AST invariants (`src/topic-problem-sat-quantitative-data-expressions.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G800",
+      "title": "SAT algebra figure-spec geometry and viewport invariants (`src/topic-problem-sat-algebra-figures.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G801",
+      "title": "SAT quantitative-data figure-spec geometry and viewport invariants (`src/topic-problem-sat-quantitative-data-figures.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G802",
+      "title": "SAT statistics-geometry figure-spec geometry and viewport invariants (`src/topic-problem-sat-statistics-geometry-figures.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G803",
+      "title": "SAT triangles-circles figure-spec geometry and viewport invariants (`src/topic-problem-sat-triangles-circles-figures.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G804",
+      "title": "SAT foundation figure-spec geometry and viewport invariants (`src/topic-problem-sat-foundation-figures.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G805",
+      "title": "SAT foundation exact calculation invariants (`src/topic-problem-sat-foundation-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G806",
+      "title": "SAT foundation end-to-end construct recovery invariants (`src/topic-problem-sat-foundation-construct.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G807",
+      "title": "SAT foundation arithmetic trace and exact-operation invariants (`src/topic-problem-sat-foundation-arithmetic.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G808",
+      "title": "SAT core rational, closed-key, and preflight invariants (`src/topic-problem-sat-core.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G809",
+      "title": "SAT generic proof-graph builder and passive-packing invariants (`src/topic-problem-sat-graph.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G810",
+      "title": "SAT original-roles provenance and value-recovery invariants (`src/topic-problem-sat-original-roles.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G811",
+      "title": "SAT method-witness DAG builder and cap invariants (`src/topic-problem-sat-method-witness.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G812",
+      "title": "SAT quadratic-functions radical-field Algebra invariants (`src/topic-problem-sat-quadratic-functions-algebra.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G813",
+      "title": "SAT geometry certificate validation invariants (`src/topic-problem-sat-geometry-certificates.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G814",
+      "title": "SAT sharing-tools encoding and lossless decoding invariants (`src/topic-problem-sat-sharing-tools.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G815",
+      "title": "SAT quadratic-functions sharing encoding and lossless decoding invariants (`src/topic-problem-sat-quadratic-functions-sharing.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G816",
+      "title": "SAT triangles-circles exact-geometry arithmetic invariants (`src/topic-problem-sat-triangles-circles-exact-geometry.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G817",
+      "title": "SAT generic proof-graph recovery and passive-payload invariants (`src/topic-problem-sat-recover.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G818",
+      "title": "SAT quadratic-functions growth and transformation calculation invariants (`src/topic-problem-sat-quadratic-functions-calculate-functions-growth.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G819",
+      "title": "SAT quadratic-functions polynomial zeros and remainder invariants (`src/topic-problem-sat-quadratic-functions-calculate-polynomials.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G820",
+      "title": "SAT triangles-circles angle and radian calculation invariants (`src/topic-problem-sat-triangles-circles-calculate-angles.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G821",
+      "title": "SAT triangles-circles triangle similarity and right-triangle invariants (`src/topic-problem-sat-triangles-circles-calculate-triangles.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G822",
+      "title": "SAT triangles-circles circle form and line-intersection invariants (`src/topic-problem-sat-triangles-circles-calculate-circles.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G823",
+      "title": "SAT quadratic-functions vertex and linear-quadratic system invariants (`src/topic-problem-sat-quadratic-functions-calculate-quadratic.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G824",
+      "title": "SAT algebra method-witness DAG and task-coverage invariants (`src/topic-problem-sat-algebra-laws.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G825",
+      "title": "SAT foundation method-witness DAG and task-coverage invariants (`src/topic-problem-sat-foundation-laws.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G826",
+      "title": "SAT quadratic-functions method-witness DAG and task-coverage invariants (`src/topic-problem-sat-quadratic-functions-laws.mjs`)",
       "status": "Unstarted (Backlog)",
       "risk": "High",
       "prNumber": null
