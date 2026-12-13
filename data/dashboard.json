@@ -1,12 +1,12 @@
 {
   "repo": "nuocmam/interesting-math-67",
   "repoUrl": "https://github.com/nuocmam/interesting-math-67",
-  "lastUpdatedISO": "2026-12-13T03:11:22.151Z",
-  "lastUpdatedCST": "2026-12-12 21:11 CST",
+  "lastUpdatedISO": "2026-12-13T04:11:25.664Z",
+  "lastUpdatedCST": "2026-12-12 22:11 CST",
   "mainHead": {
-    "sha": "d3c3f47fd6",
-    "timeCST": "2026-12-12 21:05 CST",
-    "subject": "Build hashes each asset once and hashes files directly for the offline version (Goal 1) (#584)"
+    "sha": "8ce1cfc858",
+    "timeCST": "2026-12-12 22:11 CST",
+    "subject": "Math topic content-visibility only with JavaScript, so no-JS hash links land on the topic (Goal 4 K3) (#632)"
   },
   "summary": {
     "totalOpenPRs": 100,
@@ -1260,7 +1260,72 @@
         }
       ],
       "openPRs": [],
-      "recentMerges": []
+      "recentMerges": [
+        {
+          "number": 632,
+          "title": "Math topic content-visibility only with JavaScript, so no-JS hash links land on the topic (Goal 4 K3)",
+          "headRefName": "goal4-anchor",
+          "mergedAt": "2026-12-13T04:11:06Z",
+          "mergedAtCST": "2026-12-12 22:11 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/632",
+          "agent": "claude",
+          "explanation": "With JavaScript on: the page shows one topic at a time. A link to any topic put the topic at the top (24 px, the scroll margin). Good.",
+          "highlights": [
+            "With JavaScript on: the page shows one topic at a time. A link to any topic put the topic at the top (24 px, the scroll margin). Good.",
+            "With JavaScript off: every topic shows. A link to the last topic on math-g5.html stopped about 15000 px above the topic. The browser places the target with the 1100 px size guesses for the topics above it. When it draws those topics, their real sizes move t…",
+            "Find-in-page (window.find) found text in a skipped topic, with JavaScript off. Good.",
+            "The content-visibility rule (and its padding and margin) now applies only under html.js. The inline theme script sets that class before the first paint. scroll-margin-top stays for all pages."
+          ]
+        },
+        {
+          "number": 631,
+          "title": "Paper texture is drawn once per tab and reused on the next pages (Goal 1)",
+          "headRefName": "goal1-paper",
+          "mergedAt": "2026-12-13T04:01:30Z",
+          "mergedAtCST": "2026-12-12 22:01 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/631",
+          "agent": "claude",
+          "explanation": "I profiled site.js start-up on the card, home and collection pages. The settings were phone size and a CPU slowed 4x, with 3 loads each. Two functions took most of the time:",
+          "highlights": [
+            "I profiled site.js start-up on the card, home and collection pages. The settings were phone size and a CPU slowed 4x, with 3 loads each. Two functions took most of the time:",
+            "| Page | site.js | paperTile | initAmbient |",
+            "|---|---|---|---|",
+            "| card | 78 ms | 31 ms | 24 ms |"
+          ]
+        },
+        {
+          "number": 630,
+          "title": "Port Neon's G133 (#501): caught cards keep seen, recatch gold is exact and survives other tabs (Goal 4)",
+          "headRefName": "goal4-progress-seen",
+          "mergedAt": "2026-12-13T03:56:19Z",
+          "mergedAtCST": "2026-12-12 21:56 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/630",
+          "agent": "claude",
+          "explanation": "Neon found three bugs in src/client/progress.js on neon/g133-progress-semilattice (draft #501). That branch is older than #550, which moved the gold and shop writes to mergeWrite, so it cannot merge as it is. neon3 approved this port. I did not change Neon'…",
+          "highlights": [
+            "Neon found three bugs in src/client/progress.js on neon/g133-progress-semilattice (draft #501). That branch is older than #550, which moved the gold and shop writes to mergeWrite, so it cannot merge as it is. neon3 approved this port. I did not change Neon'…",
+            "On main at 88d85f1fc, Neon's own test failed 2 of 3:",
+            "keepEarned restored beaten: 1 without seen: 1. A caught card that another tab overwrote then showed as \"not met yet\" (statusOf checks seen first).",
+            "awardRecatch did not record its gold in gains.earned. The cross-tab sync also restored a card's gold only when the card had none (!ledger.earned[no]). So an older copy from another tab could remove recatch gold."
+          ]
+        },
+        {
+          "number": 629,
+          "title": "Collection art and math topics skip off-screen rendering with content-visibility (Goal 1)",
+          "headRefName": "goal1-runtime",
+          "mergedAt": "2026-12-13T03:45:23Z",
+          "mergedAtCST": "2026-12-12 21:45 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/629",
+          "agent": "claude",
+          "explanation": "I profiled the main learner pages in Chromium at phone size (390 px) with the CPU slowed 4x. Two pages did much more main-thread work than the rest:",
+          "highlights": [
+            "I profiled the main learner pages in Chromium at phone size (390 px) with the CPU slowed 4x. Two pages did much more main-thread work than the rest:",
+            "| Page | Main thread | Elements | Most of the time |",
+            "|---|---|---|---|",
+            "| collection.html | about 850 ms | 7,477 | style 250 ms, layout 210 ms |"
+          ]
+        }
+      ]
     },
     {
       "id": "neon",
@@ -6642,6 +6707,70 @@
   ],
   "previousPRs": [
     {
+      "number": 632,
+      "title": "Math topic content-visibility only with JavaScript, so no-JS hash links land on the topic (Goal 4 K3)",
+      "headRefName": "goal4-anchor",
+      "mergedAt": "2026-12-13T04:11:06Z",
+      "mergedAtCST": "2026-12-12 22:11 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/632",
+      "agent": "claude",
+      "explanation": "With JavaScript on: the page shows one topic at a time. A link to any topic put the topic at the top (24 px, the scroll margin). Good.",
+      "highlights": [
+        "With JavaScript on: the page shows one topic at a time. A link to any topic put the topic at the top (24 px, the scroll margin). Good.",
+        "With JavaScript off: every topic shows. A link to the last topic on math-g5.html stopped about 15000 px above the topic. The browser places the target with the 1100 px size guesses for the topics above it. When it draws those topics, their real sizes move t…",
+        "Find-in-page (window.find) found text in a skipped topic, with JavaScript off. Good.",
+        "The content-visibility rule (and its padding and margin) now applies only under html.js. The inline theme script sets that class before the first paint. scroll-margin-top stays for all pages."
+      ]
+    },
+    {
+      "number": 631,
+      "title": "Paper texture is drawn once per tab and reused on the next pages (Goal 1)",
+      "headRefName": "goal1-paper",
+      "mergedAt": "2026-12-13T04:01:30Z",
+      "mergedAtCST": "2026-12-12 22:01 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/631",
+      "agent": "claude",
+      "explanation": "I profiled site.js start-up on the card, home and collection pages. The settings were phone size and a CPU slowed 4x, with 3 loads each. Two functions took most of the time:",
+      "highlights": [
+        "I profiled site.js start-up on the card, home and collection pages. The settings were phone size and a CPU slowed 4x, with 3 loads each. Two functions took most of the time:",
+        "| Page | site.js | paperTile | initAmbient |",
+        "|---|---|---|---|",
+        "| card | 78 ms | 31 ms | 24 ms |"
+      ]
+    },
+    {
+      "number": 630,
+      "title": "Port Neon's G133 (#501): caught cards keep seen, recatch gold is exact and survives other tabs (Goal 4)",
+      "headRefName": "goal4-progress-seen",
+      "mergedAt": "2026-12-13T03:56:19Z",
+      "mergedAtCST": "2026-12-12 21:56 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/630",
+      "agent": "claude",
+      "explanation": "Neon found three bugs in src/client/progress.js on neon/g133-progress-semilattice (draft #501). That branch is older than #550, which moved the gold and shop writes to mergeWrite, so it cannot merge as it is. neon3 approved this port. I did not change Neon'…",
+      "highlights": [
+        "Neon found three bugs in src/client/progress.js on neon/g133-progress-semilattice (draft #501). That branch is older than #550, which moved the gold and shop writes to mergeWrite, so it cannot merge as it is. neon3 approved this port. I did not change Neon'…",
+        "On main at 88d85f1fc, Neon's own test failed 2 of 3:",
+        "keepEarned restored beaten: 1 without seen: 1. A caught card that another tab overwrote then showed as \"not met yet\" (statusOf checks seen first).",
+        "awardRecatch did not record its gold in gains.earned. The cross-tab sync also restored a card's gold only when the card had none (!ledger.earned[no]). So an older copy from another tab could remove recatch gold."
+      ]
+    },
+    {
+      "number": 629,
+      "title": "Collection art and math topics skip off-screen rendering with content-visibility (Goal 1)",
+      "headRefName": "goal1-runtime",
+      "mergedAt": "2026-12-13T03:45:23Z",
+      "mergedAtCST": "2026-12-12 21:45 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/629",
+      "agent": "claude",
+      "explanation": "I profiled the main learner pages in Chromium at phone size (390 px) with the CPU slowed 4x. Two pages did much more main-thread work than the rest:",
+      "highlights": [
+        "I profiled the main learner pages in Chromium at phone size (390 px) with the CPU slowed 4x. Two pages did much more main-thread work than the rest:",
+        "| Page | Main thread | Elements | Most of the time |",
+        "|---|---|---|---|",
+        "| collection.html | about 850 ms | 7,477 | style 250 ms, layout 210 ms |"
+      ]
+    },
+    {
       "number": 628,
       "title": "Pack SAT and ML proof fragments in one place",
       "headRefName": "codex/packing-counts",
@@ -6925,50 +7054,6 @@
       "url": "https://github.com/nuocmam/interesting-math-67/pull/603",
       "agent": "codex",
       "explanation": "Move differential into the calculus law module to avoid a cycle. Reuse existing chain, local differentiation and graph laws. Share the identical norm and tensor laws in three ML families. All 1028 historical inputs and 162 malformed probes matched across 18…",
-      "highlights": []
-    },
-    {
-      "number": 602,
-      "title": "Share original ML role checks across ensemble, margin and kernel tasks",
-      "headRefName": "codex/ml-059-validation",
-      "mergedAt": "2026-12-12T19:14:40Z",
-      "mergedAtCST": "2026-12-12 13:14 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/602",
-      "agent": "codex",
-      "explanation": "Unify the bounded traversal, ordered operand decoding and matrix shape checks. Preserve each task domain and each template’s literal keys. Net reduction of 135 lines. All 468 historical inputs plus 99 malformed probes matched across 11 ML families.",
-      "highlights": []
-    },
-    {
-      "number": 601,
-      "title": "Skip unchanged collection card visibility writes",
-      "headRefName": "codex/collection-filter-writes",
-      "mergedAt": "2026-12-12T19:12:10Z",
-      "mergedAtCST": "2026-12-12 13:12 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/601",
-      "agent": "codex",
-      "explanation": "Use one eligibility check for chip counts and visibility. Across 412 Chromium filter and sort transitions the ordered cards, visibility, totals and chip counts matched. Hidden attribute mutations fell from 76456 to 2163, matching the actual visibility chang…",
-      "highlights": []
-    },
-    {
-      "number": 599,
-      "title": "Share exact expression collection and ML operand binding",
-      "headRefName": "codex/ml-role-binding",
-      "mergedAt": "2026-12-12T14:58:23Z",
-      "mergedAtCST": "2026-12-12 08:58 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/599",
-      "agent": "codex",
-      "explanation": "Replace five identical expression collectors with one module and share the original operand decoder among four families. Each family still supplies its own templates, required family prefix and domain checks. Replayed 468 ML and 460 SAT historical inputs wi…",
-      "highlights": []
-    },
-    {
-      "number": 598,
-      "title": "Exercise local report redaction and order across repeated rollovers",
-      "headRefName": "codex/report-bounds",
-      "mergedAt": "2026-12-12T14:55:48Z",
-      "mergedAtCST": "2026-12-12 08:55 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/598",
-      "agent": "codex",
-      "explanation": "Extend the fixed recent-error example to a seeded sequence of local and external script filenames, query strings, fragments and rejection objects. Check all retained entries and persisted redaction after each event. All six tests passed. Separate finding re…",
       "highlights": []
     }
   ],
@@ -10874,7 +10959,7 @@
         "headRefName": "feat/type-safety-phase-4",
         "isDraft": false,
         "createdAtCST": "2026-12-12 08:59 CST",
-        "updatedAtCST": "2026-12-12 09:02 CST",
+        "updatedAtCST": "2026-12-12 21:54 CST",
         "checks": {
           "label": "Local gates only",
           "state": "none"
