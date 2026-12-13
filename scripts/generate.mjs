@@ -495,6 +495,8 @@ function summarizePRBody(body, title) {
   const cleanText = (str) =>
     str
       .replace(/https?:\/\/\S+/g, "")
+      .replace(/\/Users\/[A-Za-z0-9._-]+/g, "~")
+      .replace(/\/private\/tmp\/tmux-\S+/g, "[tmux-socket]")
       .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
       .replace(/`([^`]+)`/g, "$1")
       .replace(/\*\*([^*]+)\*\*/g, "$1")
