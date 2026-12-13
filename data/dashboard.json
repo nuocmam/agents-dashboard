@@ -1,17 +1,17 @@
 {
   "repo": "nuocmam/interesting-math-67",
   "repoUrl": "https://github.com/nuocmam/interesting-math-67",
-  "lastUpdatedISO": "2026-12-13T14:11:23.589Z",
-  "lastUpdatedCST": "2026-12-13 08:11 CST",
+  "lastUpdatedISO": "2026-12-13T15:11:24.985Z",
+  "lastUpdatedCST": "2026-12-13 09:11 CST",
   "mainHead": {
-    "sha": "293ece48f5",
-    "timeCST": "2026-12-13 08:08 CST",
-    "subject": "Learner settings and how to play properties: own-data export, admin-only exports, dialog focus (Goal 3, Goal 4) (#724)"
+    "sha": "d1ba6005af",
+    "timeCST": "2026-12-13 08:59 CST",
+    "subject": "Collection and shop statement sweeps: all 58 deletions now fail a test (Goal 3, Goal 4) (#728)"
   },
   "summary": {
     "totalOpenPRs": 100,
-    "workerOpenPRs": 99,
-    "queuedForGates": 99,
+    "workerOpenPRs": 100,
+    "queuedForGates": 100,
     "recentMergesTracked": 30,
     "activeGateHolder": "free"
   },
@@ -1107,6 +1107,17 @@
         "url": "https://github.com/nuocmam/interesting-math-67/pull/720",
         "role": "queued",
         "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
+      },
+      {
+        "position": 100,
+        "prNumber": 726,
+        "title": "Fix G1087 prototype-key crash in multivariable Lagrange checks",
+        "branch": "neon/g1087-multivariable-lagrange-checks",
+        "agent": "neon",
+        "isDraft": true,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/726",
+        "role": "queued",
+        "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       }
     ]
   },
@@ -1140,39 +1151,6 @@
           "agent": "codex",
           "explanation": "Exercise the existing process group timeout with a shell waiting on a bounded sleep. No production runner or timeout changes. Injecting 3500 ms startup latency into Node eval children reproduced the missing PID failure before this change and passed afterwar…",
           "highlights": []
-        },
-        {
-          "number": 689,
-          "title": "Reuse canonical kernel value IDs before parsing fractions",
-          "headRefName": "codex/symbolic-products",
-          "mergedAt": "2026-12-13T10:49:01Z",
-          "mergedAtCST": "2026-12-13 04:49 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/689",
-          "agent": "codex",
-          "explanation": "Key each trace by its actual scalar values. The 88 archived margin and clustering proofs kept identical output hashes with 53517 exact conversions instead of 64782, down 17.4%. All 1728 operation comparisons, 11 archived ML suites and 5 trace tests passed.…",
-          "highlights": []
-        },
-        {
-          "number": 688,
-          "title": "Check SAT role paths against all 60 published layouts",
-          "headRefName": "codex/field-cases",
-          "mergedAt": "2026-12-13T10:44:55Z",
-          "mergedAtCST": "2026-12-13 04:44 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/688",
-          "agent": "codex",
-          "explanation": "Compare the typed paths and operand values produced by decoding and recovery across three SAT families. Change each of 302 operand references and substitute an unknown field in each layout. This isolates the structural checks from numeric domain rules. All…",
-          "highlights": []
-        },
-        {
-          "number": 687,
-          "title": "Share discrete counting checks and reuse bounded exact powers",
-          "headRefName": "codex/mutating-fields",
-          "mergedAt": "2026-12-13T10:41:15Z",
-          "mergedAtCST": "2026-12-13 04:41 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/687",
-          "agent": "codex",
-          "explanation": "Unify six field validators and the repeated operand reference and assertion helpers. Replace three loops with bounded exact powers on nonnegative integer inputs and reuse both factors in polynomial witnesses. Check empty strings and first unsafe powers. The…",
-          "highlights": []
         }
       ]
     },
@@ -1195,6 +1173,54 @@
       ],
       "openPRs": [],
       "recentMerges": [
+        {
+          "number": 728,
+          "title": "Collection and shop statement sweeps: all 58 deletions now fail a test (Goal 3, Goal 4)",
+          "headRefName": "goal4-collection-shop-sweep",
+          "mergedAt": "2026-12-13T14:59:41Z",
+          "mergedAtCST": "2026-12-13 08:59 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/728",
+          "agent": "claude",
+          "explanation": "I deleted each standalone statement in collection.js (40) and shop.js (18) one at a time and ran their tests. 5 deletions in each file passed every test.",
+          "highlights": [
+            "I deleted each standalone statement in collection.js (40) and shop.js (18) one at a time and ran their tests. 5 deletions in each file passed every test.",
+            "test/collection-rules.test.mjs:",
+            "each mini card gets its status mark;",
+            "an unmet card face is turned off, and a click on it does not open the card;"
+          ]
+        },
+        {
+          "number": 727,
+          "title": "Card play statement sweep: 46 unseen deletions down to 7 equivalent ones (Goal 3, Goal 4)",
+          "headRefName": "goal4-play-sweep",
+          "mergedAt": "2026-12-13T14:49:38Z",
+          "mergedAtCST": "2026-12-13 08:49 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/727",
+          "agent": "claude",
+          "explanation": "initPlay runs every card page. card-play.test.mjs covers its rules, but a deletion sweep showed gaps. I deleted each of the 102 standalone statements in initPlay one at a time. For 46 deletions, all tests still passed.",
+          "highlights": [
+            "initPlay runs every card page. card-play.test.mjs covers its rules, but a deletion sweep showed gaps. I deleted each of the 102 standalone statements in initPlay one at a time. For 46 deletions, all tests still passed.",
+            "The play property in test/card-play.test.mjs now also checks:",
+            "the hearts text, when the answer shows, the grade slab and the catch again button;",
+            "the right and wrong marks, the why note and the event log;"
+          ]
+        },
+        {
+          "number": 725,
+          "title": "Scratch pad page property: pages, undo and redo per page, pen and touch, saves and reloads (Goal 3, Goal 4)",
+          "headRefName": "goal4-scratch-page",
+          "mergedAt": "2026-12-13T14:17:13Z",
+          "mergedAtCST": "2026-12-13 08:17 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/725",
+          "agent": "claude",
+          "explanation": "scratch.test.mjs (#686) tests the scratch pad helpers. initScratch, the page code, had no Node test. It keeps pages, undo, redo, Clear and the saved pad.",
+          "highlights": [
+            "scratch.test.mjs (#686) tests the scratch pad helpers. initScratch, the page code, had no Node test. It keeps pages, undo, redo, Clear and the saved pad.",
+            "New test/scratch-page.test.mjs. It runs the built bundle with a fake canvas and real storage:",
+            "Property (300 runs): for any strokes (mouse, pen or touch, sparse or dense, with a second pointer in the middle), undo, redo, Clear, Prev, Next, New, eraser, inks, keys and reloads, the page matches a model. The model checks the saved pad, the page label, e…",
+            "Example: a card holds at most ten pages."
+          ]
+        },
         {
           "number": 724,
           "title": "Learner settings and how to play properties: own-data export, admin-only exports, dialog focus (Goal 3, Goal 4)",
@@ -1274,54 +1300,6 @@
             "Property (300 runs) for the cut-corner domino board: for any clicks, square pairs and resets, each domino covers two touching squares, one dark and one light. Dominoes never overlap. Each square's classes and label match a model. The cut corners stay disabl…",
             "Example: 30 dominoes cover every dark square. The message says why the last 2 light squares cannot take a domino."
           ]
-        },
-        {
-          "number": 718,
-          "title": "Gem board page property: settled board, swaps, chain score, questions, recatch gold and best (Goal 3, Goal 4)",
-          "headRefName": "goal4-next-page",
-          "mergedAt": "2026-12-13T13:35:39Z",
-          "mergedAtCST": "2026-12-13 07:35 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/718",
-          "agent": "claude",
-          "explanation": "initGemBoard in src/client/gemboard.js had no Node test. Only its pure helpers had tests. The page writes progress and gold when a learner answers a recatch question.",
-          "highlights": [
-            "initGemBoard in src/client/gemboard.js had no Node test. Only its pure helpers had tests. The page writes progress and gold when a learner answers a recatch question.",
-            "New test/gem-page.test.mjs. It runs the built bundle on a fake page with saved progress, a fake question dialog and a seeded Math.random. Property (200 games) for any taps, arrow keys, good swaps, answers, Done and Play again:",
-            "The board is always full, with no line of three. It matches a twin board made with the seeded pure helpers.",
-            "Only a swap that lines up three costs a move. The score adds 10 per gem times the chain step."
-          ]
-        },
-        {
-          "number": 717,
-          "title": "Share the bundle cut and fake game page across five tests (Goal 2)",
-          "headRefName": "goal2-bundle-harness",
-          "mergedAt": "2026-12-13T13:23:50Z",
-          "mergedAtCST": "2026-12-13 07:23 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/717",
-          "agent": "claude",
-          "explanation": "Five tests cut the client code out of site/assets/site.js with the same line. Four of them also make the same fake window and document. If a start-up marker moved, indexOf gave -1 and the cut was wrong with no error.",
-          "highlights": [
-            "Five tests cut the client code out of site/assets/site.js with the same line. Four of them also make the same fake window and document. If a start-up marker moved, indexOf gave -1 and the cut was wrong with no error.",
-            "New test/support/bundle.mjs:",
-            "clientBody() makes the cut. It throws with a clear message if a marker moves.",
-            "pageContext(search, extra) makes the fake game page."
-          ]
-        },
-        {
-          "number": 716,
-          "title": "Magic Square page property: model of picks and numbers, solve and repeated numbers (Goal 3, Goal 4)",
-          "headRefName": "goal4-magic-page",
-          "mergedAt": "2026-12-13T13:19:24Z",
-          "mergedAtCST": "2026-12-13 07:19 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/716",
-          "agent": "claude",
-          "explanation": "initMagicSquare in src/client/magicsquare.js had no Node test. Only its pure helpers had tests.",
-          "highlights": [
-            "initMagicSquare in src/client/magicsquare.js had no Node test. Only its pure helpers had tests.",
-            "New test/magic-square-page.test.mjs. It runs the built bundle on a fake page with a seeded game:",
-            "Property (300 runs): for any picks, numbers, clear and new squares, the page matches a model. The model checks the square labels, the picked square, the focus, every line sum and its mark, the other diagonal, the number pad, the total and the status. The mo…",
-            "Example: 200 deals are each a real magic square."
-          ]
         }
       ]
     },
@@ -1333,7 +1311,7 @@
       "status": "Standing By",
       "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "Completed Goal 4 invariants G1–G1032 (99 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G55, G56, G57, G58, G59, G60, G61, G62, G63, G64, G65, G66, G67, G68, G69, G70, G71, G72, G73, G74, G75, G76, G77, G78, G79, G80, G81, G82, G83, G84, G85, G86, G87, G88, G89, G90, G91, G92, G93, G94, G95, G96, G97, G98, G99, G100, G101, G102, G103, G104, G105, G106, G107, G108, G109, G110, G111, G112, G113, G114, G115, G116, G117, G118, G119, G120, G121, G122, G123, G124, G128, G129, G139, G140, G141, G142, G143, G144, G145, G146, G147, G148, G149, G150, G151, G153, G154, G155, G156, G160, G162, G163, G164, G165, G166, G167, G169, G170, G173, G177, G179, G181, G182, G184, G186, G187, G188, G189, G190, G191, G192, G193, G195, G196, G197, G198, G199, G200, G201, G202, G204, G205, G206, G211, G212, G213, G214, G215, G216, G217, G218, G219, G220, G221, G222, G223, G224, G225, G226, G227, G228, G229, G230, G231, G232, G233, G234, G235, G236, G237, G238, G239, G240, G241, G242, G243, G244, G245, G246, G247, G248, G249, G250, G251, G252, G253, G254, G255, G256, G257, G258, G259, G260, G261, G262, G263, G264, G265, G266, G267, G268, G269, G270, G271, G272, G273, G274, G275, G276, G277, G278, G279, G280, G281, G282, G283, G284, G285, G286, G287, G288, G293, G294, G295, G296, G297, G298, G300, G301, G302, G303, G304, G305, G306, G307, G308, G309, G310, G311, G312, G313, G314, G315, G316, G317, G318, G319, G320, G321, G322, G323, G324, G325, G326, G327, G328, G329, G330, G331, G332, G333, G334, G335, G336, G337, G338, G339, G340, G341, G342, G343, G344, G345, G346, G347, G348, G349, G350, G351, G352, G353, G354, G355, G356, G357, G358, G359, G361, G362, G363, G364, G365, G366, G367, G368, G369, G370, G371, G372, G373, G375, G376, G377, G378, G379, G380, G381, G383, G384, G385, G386, G387, G388, G389, G390, G391, G392, G393, G394, G395, G396, G397, G398, G399, G400, G401, G402, G403, G404, G405, G407, G408, G409, G411, G412, G413, G414, G415, G416, G417, G419, G420, G421, G423, G424, G425, G428, G429, G431, G432, G433, G435, G436, G437, G438, G439, G440, G443, G444, G445, G446, G447, G448, G449, G450, G451, G452, G453, G454, G455, G456, G457, G458, G459, G460, G461, G462, G463, G464, G465, G466, G467, G468, G469, G470, G471, G472, G473, G474, G475, G476, G477, G478, G479, G480, G481, G484, G485, G489, G490, G491, G492, G493, G494, G495, G496, G497, G498, G499, G500, G601, G602, G603, G604, G605, G606, G607, G608, G609, G610, G611, G612, G613, G614, G615, G616, G617, G618, G619, G620, G621, G622, G627, G628, G629, G630, G631, G632, G634, G635, G636, G637, G638, G639, G640, G641, G642, G643, G644, G645, G646, G647, G648, G649, G650, G651, G652, G653, G654, G655, G656, G657, G658, G659, G660, G661, G662, G663, G664, G665, G666, G667, G668, G669, G670, G671, G672, G673, G674, G675, G676, G677, G678, G679, G680, G681, G682, G683, G684, G685, G686, G687, G688, G689, G690, G691, G692, G693, G694, G695, G696, G697, G698, G699, G700, G701, G702, G703, G704, G705, G706, G707, G708, G709, G710, G711, G712, G713, G714, G715, G716, G717, G718, G719, G720, G721, G722, G723, G724, G725, G726, G727, G728, G729, G730, G731, G732, G733, G734, G735, G736, G737, G738, G739, G740, G741, G742, G743, G744, G745, G746, G747, G748, G749, G750, G751, G752, G753, G754, G755, G756, G757, G758, G759, G760, G761, G762, G763, G764, G765, G766, G767, G768, G769, G770, G771, G772, G773, G774, G775, G776, G777, G778, G779, G780, G781, G782, G783, G784, G785, G786, G787, G788, G789, G790, G791, G792, G793, G794, G795, G796, G797, G798, G799, G800, G801, G802, G803, G804, G805, G806, G807, G808, G809, G810, G811, G812, G813, G814, G815, G816, G817, G818, G819, G820, G821, G822, G823, G824, G825, G826, G827, G828, G829, G830, G831, G832, G833, G834, G835, G836, G837, G838, G839, G840, G841, G842, G843, G844, G845, G846, G847, G848, G849, G850, G851, G852, G853, G854, G855, G856, G857, G858, G859, G860, G861, G862, G863, G864, G865, G866, G867, G868, G869, G870, G871, G872, G873, G874, G875, G876, G877, G878, G879, G880, G881, G882, G883, G884, G885, G886, G887, G888, G889, G890, G891, G892, G893, G894, G895, G896, G897, G898, G899, G900, G901, G902, G903, G904, G905, G906, G907, G908, G909, G910, G911, G912, G913, G914, G915, G916, G917, G918, G919, G920, G921, G923, G925, G927, G928, G930, G931, G932, G933, G934, G935, G936, G937, G938, G939, G940, G941, G942, G943, G944, G945, G946, G947, G949, G950, G953, G954, G955, G956, G958, G959, G960, G961, G962, G963, G964, G965, G966, G967, G968, G969, G970, G971, G972, G973, G974, G975, G976, G977, G978, G979, G980, G981, G982, G983, G984, G985, G986, G987, G988, G989, G990, G991, G992, G993, G994, G995, G996, G997, G998, G999, G1000, G1001, G1002, G1003, G1004, G1005, G1006, G1007, G1008, G1009, G1010, G1011, G1012, G1013, G1014, G1015, G1016, G1017, G1018, G1019, G1020, G1021, G1022, G1023, G1024, G1025, G1026, G1027, G1028, G1029, G1030, G1031, G1033, G1034, G1035, G1036, G1037, G1038, G1039, G1040, G1041, G1042, G1043, G1044, G1045, G1046, G1047, G1048, G1049, G1050, G1051, G1052, G1053, G1054, G1055, G1056, G1057, G1058, G1059, G1060, G1061, G1062, G1063, G1064, G501, G502, G503, G504, G505, G506, G507, G508, G509, G510. Standing by for next invariant or gate slot.",
+      "currentTask": "Completed Goal 4 invariants G1–G1087 (100 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G55, G56, G57, G58, G59, G60, G61, G62, G63, G64, G65, G66, G67, G68, G69, G70, G71, G72, G73, G74, G75, G76, G77, G78, G79, G80, G81, G82, G83, G84, G85, G86, G87, G88, G89, G90, G91, G92, G93, G94, G95, G96, G97, G98, G99, G100, G101, G102, G103, G104, G105, G106, G107, G108, G109, G110, G111, G112, G113, G114, G115, G116, G117, G118, G119, G120, G121, G122, G123, G124, G128, G129, G139, G140, G141, G142, G143, G144, G145, G146, G147, G148, G149, G150, G151, G153, G154, G155, G156, G160, G162, G163, G164, G165, G166, G167, G169, G170, G173, G177, G179, G181, G182, G184, G186, G187, G188, G189, G190, G191, G192, G193, G195, G196, G197, G198, G199, G200, G201, G202, G204, G205, G206, G211, G212, G213, G214, G215, G216, G217, G218, G219, G220, G221, G222, G223, G224, G225, G226, G227, G228, G229, G230, G231, G232, G233, G234, G235, G236, G237, G238, G239, G240, G241, G242, G243, G244, G245, G246, G247, G248, G249, G250, G251, G252, G253, G254, G255, G256, G257, G258, G259, G260, G261, G262, G263, G264, G265, G266, G267, G268, G269, G270, G271, G272, G273, G274, G275, G276, G277, G278, G279, G280, G281, G282, G283, G284, G285, G286, G287, G288, G293, G294, G295, G296, G297, G298, G300, G301, G302, G303, G304, G305, G306, G307, G308, G309, G310, G311, G312, G313, G314, G315, G316, G317, G318, G319, G320, G321, G322, G323, G324, G325, G326, G327, G328, G329, G330, G331, G332, G333, G334, G335, G336, G337, G338, G339, G340, G341, G342, G343, G344, G345, G346, G347, G348, G349, G350, G351, G352, G353, G354, G355, G356, G357, G358, G359, G361, G362, G363, G364, G365, G366, G367, G368, G369, G370, G371, G372, G373, G375, G376, G377, G378, G379, G380, G381, G383, G384, G385, G386, G387, G388, G389, G390, G391, G392, G393, G394, G395, G396, G397, G398, G399, G400, G401, G402, G403, G404, G405, G407, G408, G409, G411, G412, G413, G414, G415, G416, G417, G419, G420, G421, G423, G424, G425, G428, G429, G431, G432, G433, G435, G436, G437, G438, G439, G440, G443, G444, G445, G446, G447, G448, G449, G450, G451, G452, G453, G454, G455, G456, G457, G458, G459, G460, G461, G462, G463, G464, G465, G466, G467, G468, G469, G470, G471, G472, G473, G474, G475, G476, G477, G478, G479, G480, G481, G484, G485, G489, G490, G491, G492, G493, G494, G495, G496, G497, G498, G499, G500, G601, G602, G603, G604, G605, G606, G607, G608, G609, G610, G611, G612, G613, G614, G615, G616, G617, G618, G619, G620, G621, G622, G627, G628, G629, G630, G631, G632, G634, G635, G636, G637, G638, G639, G640, G641, G642, G643, G644, G645, G646, G647, G648, G649, G650, G651, G652, G653, G654, G655, G656, G657, G658, G659, G660, G661, G662, G663, G664, G665, G666, G667, G668, G669, G670, G671, G672, G673, G674, G675, G676, G677, G678, G679, G680, G681, G682, G683, G684, G685, G686, G687, G688, G689, G690, G691, G692, G693, G694, G695, G696, G697, G698, G699, G700, G701, G702, G703, G704, G705, G706, G707, G708, G709, G710, G711, G712, G713, G714, G715, G716, G717, G718, G719, G720, G721, G722, G723, G724, G725, G726, G727, G728, G729, G730, G731, G732, G733, G734, G735, G736, G737, G738, G739, G740, G741, G742, G743, G744, G745, G746, G747, G748, G749, G750, G751, G752, G753, G754, G755, G756, G757, G758, G759, G760, G761, G762, G763, G764, G765, G766, G767, G768, G769, G770, G771, G772, G773, G774, G775, G776, G777, G778, G779, G780, G781, G782, G783, G784, G785, G786, G787, G788, G789, G790, G791, G792, G793, G794, G795, G796, G797, G798, G799, G800, G801, G802, G803, G804, G805, G806, G807, G808, G809, G810, G811, G812, G813, G814, G815, G816, G817, G818, G819, G820, G821, G822, G823, G824, G825, G826, G827, G828, G829, G830, G831, G832, G833, G834, G835, G836, G837, G838, G839, G840, G841, G842, G843, G844, G845, G846, G847, G848, G849, G850, G851, G852, G853, G854, G855, G856, G857, G858, G859, G860, G861, G862, G863, G864, G865, G866, G867, G868, G869, G870, G871, G872, G873, G874, G875, G876, G877, G878, G879, G880, G881, G882, G883, G884, G885, G886, G887, G888, G889, G890, G891, G892, G893, G894, G895, G896, G897, G898, G899, G900, G901, G902, G903, G904, G905, G906, G907, G908, G909, G910, G911, G912, G913, G914, G915, G916, G917, G918, G919, G920, G921, G923, G925, G927, G928, G930, G931, G932, G933, G934, G935, G936, G937, G938, G939, G940, G941, G942, G943, G944, G945, G946, G947, G949, G950, G953, G954, G955, G956, G958, G959, G960, G961, G962, G963, G964, G965, G966, G967, G968, G969, G970, G971, G972, G973, G974, G975, G976, G977, G978, G979, G980, G981, G982, G983, G984, G985, G986, G987, G988, G989, G990, G991, G992, G993, G994, G995, G996, G997, G998, G999, G1000, G1001, G1002, G1003, G1004, G1005, G1006, G1007, G1008, G1009, G1010, G1011, G1012, G1013, G1014, G1015, G1016, G1017, G1018, G1019, G1020, G1021, G1022, G1023, G1024, G1025, G1026, G1027, G1028, G1029, G1030, G1031, G1033, G1034, G1035, G1036, G1037, G1038, G1039, G1040, G1041, G1042, G1043, G1044, G1045, G1046, G1047, G1048, G1049, G1050, G1051, G1052, G1053, G1054, G1055, G1056, G1057, G1058, G1059, G1060, G1061, G1062, G1063, G1064, G1065, G1066, G1067, G1068, G1069, G1070, G1071, G1072, G1073, G1074, G1075, G1076, G1077, G1078, G1079, G1080, G1081, G1082, G1083, G1084, G1085, G1086, G1088, G1089, G1090, G1091, G1092, G1093, G1094, G1095, G1096, G1097, G1098, G1099, G1100, G1101, G1102, G1103, G1104, G1105, G1106, G1107, G1108, G1109, G1110, G1111, G1112, G1113, G1114, G1115, G1116, G1117, G1118, G1119, G1120, G1121, G1122, G1123, G1124, G1125, G1126, G1127, G1128, G1129, G1130, G1131, G1132, G1133, G1134, G1135, G1136, G1137, G1138, G501, G502, G503, G504, G505, G506, G507, G508, G509, G510. Standing by for next invariant or gate slot.",
       "claimedItems": [
         {
           "id": "Goal 4 G1",
@@ -8059,26 +8037,544 @@
           "id": "Goal 4 G1061",
           "summary": "Linear algebra dynamics checks invariants (`src/topic-problem-linear-algebra-dynamics-checks.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G1062",
           "summary": "Linear algebra euclidean checks invariants (`src/topic-problem-linear-algebra-euclidean-checks.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G1063",
           "summary": "Linear algebra foundation checks invariants (`src/topic-problem-linear-algebra-foundation-checks.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G1064",
           "summary": "Linear algebra inner product checks invariants (`src/topic-problem-linear-algebra-inner-product-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1065",
+          "summary": "Linear algebra least squares checks invariants (`src/topic-problem-linear-algebra-least-squares-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1066",
+          "summary": "Linear algebra matrix checks invariants (`src/topic-problem-linear-algebra-matrix-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1067",
+          "summary": "Linear algebra operator checks invariants (`src/topic-problem-linear-algebra-operator-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1068",
+          "summary": "Linear algebra orthogonal spaces checks invariants (`src/topic-problem-linear-algebra-orthogonal-spaces-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1069",
+          "summary": "Linear algebra PCA checks invariants (`src/topic-problem-linear-algebra-pca-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1070",
+          "summary": "Linear algebra projection/QR checks invariants (`src/topic-problem-linear-algebra-projection-qr-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1071",
+          "summary": "Linear algebra quadratic form checks invariants (`src/topic-problem-linear-algebra-quadratic-form-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1072",
+          "summary": "Linear algebra regression design checks invariants (`src/topic-problem-linear-algebra-regression-design-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1073",
+          "summary": "Linear algebra spectral checks invariants (`src/topic-problem-linear-algebra-spectral-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1074",
+          "summary": "Linear algebra SVD checks invariants (`src/topic-problem-linear-algebra-svd-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1075",
+          "summary": "Linear algebra symmetric spectrum checks invariants (`src/topic-problem-linear-algebra-symmetric-spectrum-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1076",
+          "summary": "Linear algebra system checks invariants (`src/topic-problem-linear-algebra-system-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1077",
+          "summary": "Linear model checks invariants (`src/topic-problem-linear-model-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1078",
+          "summary": "Multivariable affine change checks invariants (`src/topic-problem-multivariable-affine-change-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1079",
+          "summary": "Multivariable chain checks invariants (`src/topic-problem-multivariable-chain-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1080",
+          "summary": "Multivariable conversion checks invariants (`src/topic-problem-multivariable-conversion-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1081",
+          "summary": "Multivariable coordinate checks invariants (`src/topic-problem-multivariable-coordinate-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1082",
+          "summary": "Multivariable curve integral checks invariants (`src/topic-problem-multivariable-curve-integral-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1083",
+          "summary": "Multivariable divergence checks invariants (`src/topic-problem-multivariable-divergence-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1084",
+          "summary": "Multivariable function checks invariants (`src/topic-problem-multivariable-function-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1085",
+          "summary": "Multivariable Green's theorem checks invariants (`src/topic-problem-multivariable-green-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1086",
+          "summary": "Multivariable helix checks invariants (`src/topic-problem-multivariable-helix-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1087",
+          "summary": "Multivariable Lagrange multiplier checks invariants (`src/topic-problem-multivariable-lagrange-checks.mjs`)",
+          "prNumber": 726,
+          "status": "Counterexample Fixed (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1088",
+          "summary": "Multivariable limit checks invariants (`src/topic-problem-multivariable-limit-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1089",
+          "summary": "Multivariable lines/planes checks invariants (`src/topic-problem-multivariable-lines-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1090",
+          "summary": "Multivariable mass/surface checks invariants (`src/topic-problem-multivariable-mass-surface-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1091",
+          "summary": "Multivariable motion checks invariants (`src/topic-problem-multivariable-motion-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1092",
+          "summary": "Multivariable optimization checks invariants (`src/topic-problem-multivariable-optimization-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1093",
+          "summary": "Multivariable parametric surface checks invariants (`src/topic-problem-multivariable-parametric-surface-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1094",
+          "summary": "Multivariable partial derivative checks invariants (`src/topic-problem-multivariable-partial-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1095",
+          "summary": "Multivariable polar integral checks invariants (`src/topic-problem-multivariable-polar-integral-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1096",
+          "summary": "Multivariable polynomial utils invariants (`src/topic-problem-multivariable-polynomial-utils.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1097",
+          "summary": "Multivariable quadric surface checks invariants (`src/topic-problem-multivariable-quadric-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1098",
+          "summary": "Multivariable region integral checks invariants (`src/topic-problem-multivariable-region-integral-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1099",
+          "summary": "Multivariable solid moment checks invariants (`src/topic-problem-multivariable-solid-moment-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1100",
+          "summary": "Multivariable spatial coordinate checks invariants (`src/topic-problem-multivariable-spatial-coordinate-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1101",
+          "summary": "Multivariable Stokes' theorem checks invariants (`src/topic-problem-multivariable-stokes-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1102",
+          "summary": "Multivariable triple integral checks invariants (`src/topic-problem-multivariable-triple-integral-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1103",
+          "summary": "Multivariable vector checks invariants (`src/topic-problem-multivariable-vector-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1104",
+          "summary": "Multivariable vector field checks invariants (`src/topic-problem-multivariable-vector-field-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1105",
+          "summary": "Proof audit & well-ordering checks invariants (`src/topic-problem-proof-audit-well-ordering-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1106",
+          "summary": "Proof biconditional & contradiction checks invariants (`src/topic-problem-proof-biconditional-contradiction-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1107",
+          "summary": "Proof cardinality & injections checks invariants (`src/topic-problem-proof-cardinality-injections-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1108",
+          "summary": "Proof case analysis checks invariants (`src/topic-problem-proof-case-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1109",
+          "summary": "Proof top-level checks invariants (`src/topic-problem-proof-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1110",
+          "summary": "Proof conjecture checks invariants (`src/topic-problem-proof-conjecture-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1111",
+          "summary": "Proof contrapositive checks invariants (`src/topic-problem-proof-contrapositive-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1112",
+          "summary": "Proof diagonalization checks invariants (`src/topic-problem-proof-diagonal-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1113",
+          "summary": "Proof elementary checks invariants (`src/topic-problem-proof-elementary-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1114",
+          "summary": "Proof entailment checks invariants (`src/topic-problem-proof-entailment-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1115",
+          "summary": "Proof Euclid's lemma/infinitude checks invariants (`src/topic-problem-proof-euclid-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1116",
+          "summary": "Proof finite cardinality checks invariants (`src/topic-problem-proof-finite-cardinality-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1117",
+          "summary": "Proof finite quantifier checks invariants (`src/topic-problem-proof-finite-quantifier-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1118",
+          "summary": "Proof fragments invariants (`src/topic-problem-proof-fragments.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1119",
+          "summary": "Proof function checks invariants (`src/topic-problem-proof-function-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1120",
+          "summary": "Proof induction checks invariants (`src/topic-problem-proof-induction-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1121",
+          "summary": "Proof induction utils invariants (`src/topic-problem-proof-induction-utils.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1122",
+          "summary": "Proof integer division checks invariants (`src/topic-problem-proof-integer-division-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1123",
+          "summary": "Proof logic formula checks invariants (`src/topic-problem-proof-logic-formula-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1124",
+          "summary": "Proof logic utils invariants (`src/topic-problem-proof-logic-utils.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1125",
+          "summary": "Proof modular checks invariants (`src/topic-problem-proof-modular-checks.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1126",
+          "summary": "Proof pigeonhole checks invariants (`src/topic-problem-proof-pigeonhole-checks.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1127",
+          "summary": "Proof polynomial utils invariants (`src/topic-problem-proof-polynomial-utils.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1128",
+          "summary": "Proof prime checks invariants (`src/topic-problem-proof-prime-checks.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1129",
+          "summary": "Proof rational countability checks invariants (`src/topic-problem-proof-rational-countability-checks.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1130",
+          "summary": "Proof ray bijection checks invariants (`src/topic-problem-proof-ray-checks.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1131",
+          "summary": "Proof relation checks invariants (`src/topic-problem-proof-relation-checks.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1132",
+          "summary": "Proof ring checks invariants (`src/topic-problem-proof-ring-checks.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1133",
+          "summary": "Proof set checks invariants (`src/topic-problem-proof-set-checks.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1134",
+          "summary": "Proof sqrt irrationality checks invariants (`src/topic-problem-proof-sqrt-irrationality-checks.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1135",
+          "summary": "Proof statement checks invariants (`src/topic-problem-proof-statement-checks.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1136",
+          "summary": "Proof symmetry & existence checks invariants (`src/topic-problem-proof-symmetry-existence-checks.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1137",
+          "summary": "Proof word countability checks invariants (`src/topic-problem-proof-word-checks.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1138",
+          "summary": "Proof integer zigzag checks invariants (`src/topic-problem-proof-zigzag-checks.mjs`)",
           "prNumber": null,
           "status": "Unstarted (Backlog)",
           "risk": "High"
@@ -8155,6 +8651,21 @@
         }
       ],
       "openPRs": [
+        {
+          "number": 726,
+          "title": "Fix G1087 prototype-key crash in multivariable Lagrange checks",
+          "headRefName": "neon/g1087-multivariable-lagrange-checks",
+          "isDraft": true,
+          "createdAtCST": "2026-12-13 08:41 CST",
+          "updatedAtCST": "2026-12-13 08:41 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/726",
+          "agent": "neon",
+          "superseded": false
+        },
         {
           "number": 720,
           "title": "G1032: reject prototype-key axis in geometry axis-plane-intersection",
@@ -9646,6 +10157,70 @@
   ],
   "previousPRs": [
     {
+      "number": 729,
+      "title": "Type-safety Phase 5: brand exact rationals and type all 138 puzzle cards",
+      "headRefName": "feat/type-safety-phase-5",
+      "mergedAt": "2026-12-13T15:03:51Z",
+      "mergedAtCST": "2026-12-13 09:03 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/729",
+      "agent": "other",
+      "explanation": "Phase 5 of the zero-emit TypeScript plan.",
+      "highlights": [
+        "Phase 5 of the zero-emit TypeScript plan.",
+        "Add Rat, BoundedRat, and UnboundedRat brands in src/types/brands.d.ts.",
+        "Type src/topic-problem-exact.mjs so bounded and unbounded rational fields stay separate.",
+        "Expand src/topic-problems.d.mts to cover all public exports of src/topic-problems.mjs while keeping the 573 verifier modules outside strict checking."
+      ]
+    },
+    {
+      "number": 728,
+      "title": "Collection and shop statement sweeps: all 58 deletions now fail a test (Goal 3, Goal 4)",
+      "headRefName": "goal4-collection-shop-sweep",
+      "mergedAt": "2026-12-13T14:59:41Z",
+      "mergedAtCST": "2026-12-13 08:59 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/728",
+      "agent": "claude",
+      "explanation": "I deleted each standalone statement in collection.js (40) and shop.js (18) one at a time and ran their tests. 5 deletions in each file passed every test.",
+      "highlights": [
+        "I deleted each standalone statement in collection.js (40) and shop.js (18) one at a time and ran their tests. 5 deletions in each file passed every test.",
+        "test/collection-rules.test.mjs:",
+        "each mini card gets its status mark;",
+        "an unmet card face is turned off, and a click on it does not open the card;"
+      ]
+    },
+    {
+      "number": 727,
+      "title": "Card play statement sweep: 46 unseen deletions down to 7 equivalent ones (Goal 3, Goal 4)",
+      "headRefName": "goal4-play-sweep",
+      "mergedAt": "2026-12-13T14:49:38Z",
+      "mergedAtCST": "2026-12-13 08:49 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/727",
+      "agent": "claude",
+      "explanation": "initPlay runs every card page. card-play.test.mjs covers its rules, but a deletion sweep showed gaps. I deleted each of the 102 standalone statements in initPlay one at a time. For 46 deletions, all tests still passed.",
+      "highlights": [
+        "initPlay runs every card page. card-play.test.mjs covers its rules, but a deletion sweep showed gaps. I deleted each of the 102 standalone statements in initPlay one at a time. For 46 deletions, all tests still passed.",
+        "The play property in test/card-play.test.mjs now also checks:",
+        "the hearts text, when the answer shows, the grade slab and the catch again button;",
+        "the right and wrong marks, the why note and the event log;"
+      ]
+    },
+    {
+      "number": 725,
+      "title": "Scratch pad page property: pages, undo and redo per page, pen and touch, saves and reloads (Goal 3, Goal 4)",
+      "headRefName": "goal4-scratch-page",
+      "mergedAt": "2026-12-13T14:17:13Z",
+      "mergedAtCST": "2026-12-13 08:17 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/725",
+      "agent": "claude",
+      "explanation": "scratch.test.mjs (#686) tests the scratch pad helpers. initScratch, the page code, had no Node test. It keeps pages, undo, redo, Clear and the saved pad.",
+      "highlights": [
+        "scratch.test.mjs (#686) tests the scratch pad helpers. initScratch, the page code, had no Node test. It keeps pages, undo, redo, Clear and the saved pad.",
+        "New test/scratch-page.test.mjs. It runs the built bundle with a fake canvas and real storage:",
+        "Property (300 runs): for any strokes (mouse, pen or touch, sparse or dense, with a second pointer in the middle), undo, redo, Clear, Prev, Next, New, eraser, inks, keys and reloads, the page matches a model. The model checks the saved pad, the page label, e…",
+        "Example: a card holds at most ten pages."
+      ]
+    },
+    {
       "number": 724,
       "title": "Learner settings and how to play properties: own-data export, admin-only exports, dialog focus (Goal 3, Goal 4)",
       "headRefName": "goal4-howto-settings",
@@ -10054,55 +10629,6 @@
       "url": "https://github.com/nuocmam/interesting-math-67/pull/690",
       "agent": "codex",
       "explanation": "Exercise the existing process group timeout with a shell waiting on a bounded sleep. No production runner or timeout changes. Injecting 3500 ms startup latency into Node eval children reproduced the missing PID failure before this change and passed afterwar…",
-      "highlights": []
-    },
-    {
-      "number": 689,
-      "title": "Reuse canonical kernel value IDs before parsing fractions",
-      "headRefName": "codex/symbolic-products",
-      "mergedAt": "2026-12-13T10:49:01Z",
-      "mergedAtCST": "2026-12-13 04:49 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/689",
-      "agent": "codex",
-      "explanation": "Key each trace by its actual scalar values. The 88 archived margin and clustering proofs kept identical output hashes with 53517 exact conversions instead of 64782, down 17.4%. All 1728 operation comparisons, 11 archived ML suites and 5 trace tests passed.…",
-      "highlights": []
-    },
-    {
-      "number": 688,
-      "title": "Check SAT role paths against all 60 published layouts",
-      "headRefName": "codex/field-cases",
-      "mergedAt": "2026-12-13T10:44:55Z",
-      "mergedAtCST": "2026-12-13 04:44 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/688",
-      "agent": "codex",
-      "explanation": "Compare the typed paths and operand values produced by decoding and recovery across three SAT families. Change each of 302 operand references and substitute an unknown field in each layout. This isolates the structural checks from numeric domain rules. All…",
-      "highlights": []
-    },
-    {
-      "number": 686,
-      "title": "Scratch properties: stored pads read only at version 1 with a time and pages, and the newest pad is always kept (Goal 3)",
-      "headRefName": "goal3-scratch-rules",
-      "mergedAt": "2026-12-13T10:41:18Z",
-      "mergedAtCST": "2026-12-13 04:41 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/686",
-      "agent": "claude",
-      "explanation": "I changed 13 storage rules in src/client/scratch.js one at a time and ran test/scratch.test.mjs. 9 failed a test. 4 passed:",
-      "highlights": [
-        "I changed 13 storage rules in src/client/scratch.js one at a time and ran test/scratch.test.mjs. 9 failed a test. 4 passed:",
-        "scratchTrim may drop the last pad (nos.length > 0). Then a single pad over the size limit, the drawing in progress, is lost.",
-        "scratchEntry without the numeric time check. The time sorts pads newest first.",
-        "scratchEntry without the empty-pages check."
-      ]
-    },
-    {
-      "number": 687,
-      "title": "Share discrete counting checks and reuse bounded exact powers",
-      "headRefName": "codex/mutating-fields",
-      "mergedAt": "2026-12-13T10:41:15Z",
-      "mergedAtCST": "2026-12-13 04:41 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/687",
-      "agent": "codex",
-      "explanation": "Unify six field validators and the repeated operand reference and assertion helpers. Replace three loops with bounded exact powers on nonnegative integer inputs and reuse both factors in polynomial witnesses. Check empty strings and first unsafe powers. The…",
       "highlights": []
     }
   ],
@@ -16830,27 +17356,545 @@
     {
       "id": "G1061",
       "title": "Linear algebra dynamics checks invariants (`src/topic-problem-linear-algebra-dynamics-checks.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G1062",
       "title": "Linear algebra euclidean checks invariants (`src/topic-problem-linear-algebra-euclidean-checks.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G1063",
       "title": "Linear algebra foundation checks invariants (`src/topic-problem-linear-algebra-foundation-checks.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G1064",
       "title": "Linear algebra inner product checks invariants (`src/topic-problem-linear-algebra-inner-product-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1065",
+      "title": "Linear algebra least squares checks invariants (`src/topic-problem-linear-algebra-least-squares-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1066",
+      "title": "Linear algebra matrix checks invariants (`src/topic-problem-linear-algebra-matrix-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1067",
+      "title": "Linear algebra operator checks invariants (`src/topic-problem-linear-algebra-operator-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1068",
+      "title": "Linear algebra orthogonal spaces checks invariants (`src/topic-problem-linear-algebra-orthogonal-spaces-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1069",
+      "title": "Linear algebra PCA checks invariants (`src/topic-problem-linear-algebra-pca-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1070",
+      "title": "Linear algebra projection/QR checks invariants (`src/topic-problem-linear-algebra-projection-qr-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1071",
+      "title": "Linear algebra quadratic form checks invariants (`src/topic-problem-linear-algebra-quadratic-form-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1072",
+      "title": "Linear algebra regression design checks invariants (`src/topic-problem-linear-algebra-regression-design-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1073",
+      "title": "Linear algebra spectral checks invariants (`src/topic-problem-linear-algebra-spectral-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1074",
+      "title": "Linear algebra SVD checks invariants (`src/topic-problem-linear-algebra-svd-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1075",
+      "title": "Linear algebra symmetric spectrum checks invariants (`src/topic-problem-linear-algebra-symmetric-spectrum-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1076",
+      "title": "Linear algebra system checks invariants (`src/topic-problem-linear-algebra-system-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1077",
+      "title": "Linear model checks invariants (`src/topic-problem-linear-model-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1078",
+      "title": "Multivariable affine change checks invariants (`src/topic-problem-multivariable-affine-change-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1079",
+      "title": "Multivariable chain checks invariants (`src/topic-problem-multivariable-chain-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1080",
+      "title": "Multivariable conversion checks invariants (`src/topic-problem-multivariable-conversion-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1081",
+      "title": "Multivariable coordinate checks invariants (`src/topic-problem-multivariable-coordinate-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1082",
+      "title": "Multivariable curve integral checks invariants (`src/topic-problem-multivariable-curve-integral-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1083",
+      "title": "Multivariable divergence checks invariants (`src/topic-problem-multivariable-divergence-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1084",
+      "title": "Multivariable function checks invariants (`src/topic-problem-multivariable-function-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1085",
+      "title": "Multivariable Green's theorem checks invariants (`src/topic-problem-multivariable-green-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1086",
+      "title": "Multivariable helix checks invariants (`src/topic-problem-multivariable-helix-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1087",
+      "title": "Multivariable Lagrange multiplier checks invariants (`src/topic-problem-multivariable-lagrange-checks.mjs`)",
+      "status": "Counterexample Fixed (Draft PR)",
+      "risk": "High",
+      "prNumber": 726
+    },
+    {
+      "id": "G1088",
+      "title": "Multivariable limit checks invariants (`src/topic-problem-multivariable-limit-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1089",
+      "title": "Multivariable lines/planes checks invariants (`src/topic-problem-multivariable-lines-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1090",
+      "title": "Multivariable mass/surface checks invariants (`src/topic-problem-multivariable-mass-surface-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1091",
+      "title": "Multivariable motion checks invariants (`src/topic-problem-multivariable-motion-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1092",
+      "title": "Multivariable optimization checks invariants (`src/topic-problem-multivariable-optimization-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1093",
+      "title": "Multivariable parametric surface checks invariants (`src/topic-problem-multivariable-parametric-surface-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1094",
+      "title": "Multivariable partial derivative checks invariants (`src/topic-problem-multivariable-partial-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1095",
+      "title": "Multivariable polar integral checks invariants (`src/topic-problem-multivariable-polar-integral-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1096",
+      "title": "Multivariable polynomial utils invariants (`src/topic-problem-multivariable-polynomial-utils.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1097",
+      "title": "Multivariable quadric surface checks invariants (`src/topic-problem-multivariable-quadric-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1098",
+      "title": "Multivariable region integral checks invariants (`src/topic-problem-multivariable-region-integral-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1099",
+      "title": "Multivariable solid moment checks invariants (`src/topic-problem-multivariable-solid-moment-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1100",
+      "title": "Multivariable spatial coordinate checks invariants (`src/topic-problem-multivariable-spatial-coordinate-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1101",
+      "title": "Multivariable Stokes' theorem checks invariants (`src/topic-problem-multivariable-stokes-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1102",
+      "title": "Multivariable triple integral checks invariants (`src/topic-problem-multivariable-triple-integral-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1103",
+      "title": "Multivariable vector checks invariants (`src/topic-problem-multivariable-vector-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1104",
+      "title": "Multivariable vector field checks invariants (`src/topic-problem-multivariable-vector-field-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1105",
+      "title": "Proof audit & well-ordering checks invariants (`src/topic-problem-proof-audit-well-ordering-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1106",
+      "title": "Proof biconditional & contradiction checks invariants (`src/topic-problem-proof-biconditional-contradiction-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1107",
+      "title": "Proof cardinality & injections checks invariants (`src/topic-problem-proof-cardinality-injections-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1108",
+      "title": "Proof case analysis checks invariants (`src/topic-problem-proof-case-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1109",
+      "title": "Proof top-level checks invariants (`src/topic-problem-proof-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1110",
+      "title": "Proof conjecture checks invariants (`src/topic-problem-proof-conjecture-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1111",
+      "title": "Proof contrapositive checks invariants (`src/topic-problem-proof-contrapositive-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1112",
+      "title": "Proof diagonalization checks invariants (`src/topic-problem-proof-diagonal-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1113",
+      "title": "Proof elementary checks invariants (`src/topic-problem-proof-elementary-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1114",
+      "title": "Proof entailment checks invariants (`src/topic-problem-proof-entailment-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1115",
+      "title": "Proof Euclid's lemma/infinitude checks invariants (`src/topic-problem-proof-euclid-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1116",
+      "title": "Proof finite cardinality checks invariants (`src/topic-problem-proof-finite-cardinality-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1117",
+      "title": "Proof finite quantifier checks invariants (`src/topic-problem-proof-finite-quantifier-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1118",
+      "title": "Proof fragments invariants (`src/topic-problem-proof-fragments.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1119",
+      "title": "Proof function checks invariants (`src/topic-problem-proof-function-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1120",
+      "title": "Proof induction checks invariants (`src/topic-problem-proof-induction-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1121",
+      "title": "Proof induction utils invariants (`src/topic-problem-proof-induction-utils.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1122",
+      "title": "Proof integer division checks invariants (`src/topic-problem-proof-integer-division-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1123",
+      "title": "Proof logic formula checks invariants (`src/topic-problem-proof-logic-formula-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1124",
+      "title": "Proof logic utils invariants (`src/topic-problem-proof-logic-utils.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1125",
+      "title": "Proof modular checks invariants (`src/topic-problem-proof-modular-checks.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1126",
+      "title": "Proof pigeonhole checks invariants (`src/topic-problem-proof-pigeonhole-checks.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1127",
+      "title": "Proof polynomial utils invariants (`src/topic-problem-proof-polynomial-utils.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1128",
+      "title": "Proof prime checks invariants (`src/topic-problem-proof-prime-checks.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1129",
+      "title": "Proof rational countability checks invariants (`src/topic-problem-proof-rational-countability-checks.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1130",
+      "title": "Proof ray bijection checks invariants (`src/topic-problem-proof-ray-checks.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1131",
+      "title": "Proof relation checks invariants (`src/topic-problem-proof-relation-checks.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1132",
+      "title": "Proof ring checks invariants (`src/topic-problem-proof-ring-checks.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1133",
+      "title": "Proof set checks invariants (`src/topic-problem-proof-set-checks.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1134",
+      "title": "Proof sqrt irrationality checks invariants (`src/topic-problem-proof-sqrt-irrationality-checks.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1135",
+      "title": "Proof statement checks invariants (`src/topic-problem-proof-statement-checks.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1136",
+      "title": "Proof symmetry & existence checks invariants (`src/topic-problem-proof-symmetry-existence-checks.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1137",
+      "title": "Proof word countability checks invariants (`src/topic-problem-proof-word-checks.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1138",
+      "title": "Proof integer zigzag checks invariants (`src/topic-problem-proof-zigzag-checks.mjs`)",
       "status": "Unstarted (Backlog)",
       "risk": "High",
       "prNumber": null
@@ -16927,23 +17971,24 @@
     }
   ],
   "otherPRs": {
-    "open": [
+    "open": [],
+    "recentMerges": [
       {
-        "number": 600,
-        "title": "Type service worker, explainers, and practice clients (Phase 4)",
-        "headRefName": "feat/type-safety-phase-4",
-        "isDraft": false,
-        "createdAtCST": "2026-12-12 08:59 CST",
-        "updatedAtCST": "2026-12-13 07:32 CST",
-        "checks": {
-          "label": "Local gates only",
-          "state": "none"
-        },
-        "url": "https://github.com/nuocmam/interesting-math-67/pull/600",
+        "number": 729,
+        "title": "Type-safety Phase 5: brand exact rationals and type all 138 puzzle cards",
+        "headRefName": "feat/type-safety-phase-5",
+        "mergedAt": "2026-12-13T15:03:51Z",
+        "mergedAtCST": "2026-12-13 09:03 CST",
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/729",
         "agent": "other",
-        "superseded": false
+        "explanation": "Phase 5 of the zero-emit TypeScript plan.",
+        "highlights": [
+          "Phase 5 of the zero-emit TypeScript plan.",
+          "Add Rat, BoundedRat, and UnboundedRat brands in src/types/brands.d.ts.",
+          "Type src/topic-problem-exact.mjs so bounded and unbounded rational fields stay separate.",
+          "Expand src/topic-problems.d.mts to cover all public exports of src/topic-problems.mjs while keeping the 573 verifier modules outside strict checking."
+        ]
       }
-    ],
-    "recentMerges": []
+    ]
   }
 }
