@@ -1,46 +1,26 @@
 {
   "repo": "nuocmam/interesting-math-67",
   "repoUrl": "https://github.com/nuocmam/interesting-math-67",
-  "lastUpdatedISO": "2026-12-13T10:11:49.437Z",
-  "lastUpdatedCST": "2026-12-13 04:11 CST",
+  "lastUpdatedISO": "2026-12-13T11:11:42.848Z",
+  "lastUpdatedCST": "2026-12-13 05:11 CST",
   "mainHead": {
-    "sha": "9a2ce877eb",
-    "timeCST": "2026-12-13 04:06 CST",
-    "subject": "Gold rules properties: 12 gold and shop rule changes that passed every test now fail one (Goal 3) (#684)"
+    "sha": "edb8c79135",
+    "timeCST": "2026-12-13 05:04 CST",
+    "subject": "Profile rules tests: lock hosts and query, learner lookup, sign-in scope, start-up lock and blank work notes (Goal 3) (#692)"
   },
   "summary": {
     "totalOpenPRs": 100,
     "workerOpenPRs": 99,
     "queuedForGates": 99,
     "recentMergesTracked": 30,
-    "activeGateHolder": "claude"
+    "activeGateHolder": "free"
   },
   "gateSlot": {
-    "held": true,
-    "active": {
-      "agent": "claude",
-      "prNumber": 685,
-      "prTitle": "Card fields property: stored hints, version and stage read back in range; recatch and card-reading sweep (Goal 3)",
-      "prUrl": "https://github.com/nuocmam/interesting-math-67/pull/685",
-      "branch": "goal3-card-fields",
-      "commit": "f67480666",
-      "sinceCST": "2026-12-13 04:10 CST",
-      "stage": "Holding the exclusive gate slot for PR #685 (Card fields property: stored hints, version and stage read back in range; recatch and card-reading sweep (Goal 3)) since 2026-12-13 04:10 CST. 1 open PRs through #685. Backlog 18 (diff-aware explainer skip, 7 tests passing) is ready to open once this gate run finishes."
-    },
+    "held": false,
+    "active": null,
     "queue": [
       {
         "position": 1,
-        "prNumber": 685,
-        "title": "Card fields property: stored hints, version and stage read back in range; recatch and card-reading sweep (Goal 3)",
-        "branch": "goal3-card-fields",
-        "agent": "claude",
-        "isDraft": false,
-        "url": "https://github.com/nuocmam/interesting-math-67/pull/685",
-        "role": "active",
-        "statusText": "Holding slot since 2026-12-13 04:10 CST"
-      },
-      {
-        "position": 2,
         "prNumber": 450,
         "title": "test: audit fixed bugs through #408",
         "branch": "codex/goal3-audit-402-408",
@@ -51,26 +31,37 @@
         "statusText": "Queued (Codex Goal 3 audit — after #405)"
       },
       {
-        "position": 3,
-        "prNumber": 652,
-        "title": "Check exact proof fields without sorting both key lists",
-        "branch": "codex/sat-shape",
-        "agent": "codex",
-        "isDraft": true,
-        "url": "https://github.com/nuocmam/interesting-math-67/pull/652",
+        "position": 2,
+        "prNumber": 693,
+        "title": "Collection rules tests: Show all, empty text, type sort, saved view, recatch marks and unmet faces (Goal 3)",
+        "branch": "goal3-collection-rules",
+        "agent": "claude",
+        "isDraft": false,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/693",
         "role": "queued",
-        "statusText": "Queued (Codex)"
+        "statusText": "Queued (Claude — sync main before gates)"
+      },
+      {
+        "position": 3,
+        "prNumber": 440,
+        "title": "Prove stage fullscreen toggle and Escape-exit invariants (Goal 4 G22)",
+        "branch": "neon/g22-fullscreen-invariants",
+        "agent": "neon",
+        "isDraft": true,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/440",
+        "role": "queued",
+        "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
         "position": 4,
-        "prNumber": 654,
-        "title": "Avoid rebuilding exact fractions for safe integer trace values",
-        "branch": "codex/ml-format",
-        "agent": "codex",
+        "prNumber": 441,
+        "title": "Reject whitespace-only bg3d-time in bg3dFrozen (Goal 4 G23)",
+        "branch": "neon/g23-bg3d-invariants",
+        "agent": "neon",
         "isDraft": true,
-        "url": "https://github.com/nuocmam/interesting-math-67/pull/654",
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/441",
         "role": "queued",
-        "statusText": "Queued (Codex)"
+        "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
       },
       {
         "position": 5,
@@ -1128,7 +1119,7 @@
       "status": "Queued Next (#405 Retry)",
       "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "PR #405 hit two explainers-gate timeouts overnight (all other gates passed; left open as draft). Queued next after #685 releases the gate slot. Draft PR #450 (Goal 3 audit through #408) is queued behind #405, with local Goal 2 pruning refactors (SAT graph helper, SAT bounds, shared gcd) staged across worktrees.",
+      "currentTask": "PR #405 hit two explainers-gate timeouts overnight (all other gates passed; left open as draft). Waiting to retry #405 in the gate slot. Draft PR #450 (Goal 3 audit through #408) is queued behind #405, with local Goal 2 pruning refactors (SAT graph helper, SAT bounds, shared gcd) staged across worktrees.",
       "claimedItems": [
         {
           "id": "Goal 3 Audit (#402–#408)",
@@ -1145,36 +1136,6 @@
       ],
       "openPRs": [
         {
-          "number": 654,
-          "title": "Avoid rebuilding exact fractions for safe integer trace values",
-          "headRefName": "codex/ml-format",
-          "isDraft": true,
-          "createdAtCST": "2026-12-13 00:18 CST",
-          "updatedAtCST": "2026-12-13 00:18 CST",
-          "checks": {
-            "label": "Local gates only",
-            "state": "none"
-          },
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/654",
-          "agent": "codex",
-          "superseded": false
-        },
-        {
-          "number": 652,
-          "title": "Check exact proof fields without sorting both key lists",
-          "headRefName": "codex/sat-shape",
-          "isDraft": true,
-          "createdAtCST": "2026-12-13 00:13 CST",
-          "updatedAtCST": "2026-12-13 00:21 CST",
-          "checks": {
-            "label": "Local gates only",
-            "state": "none"
-          },
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/652",
-          "agent": "codex",
-          "superseded": false
-        },
-        {
           "number": 450,
           "title": "test: audit fixed bugs through #408",
           "headRefName": "codex/goal3-audit-402-408",
@@ -1190,23 +1151,68 @@
           "superseded": false
         }
       ],
-      "recentMerges": []
+      "recentMerges": [
+        {
+          "number": 690,
+          "title": "Start the hanging gate fixture without booting two Node runtimes",
+          "headRefName": "codex/gate-child-fixture",
+          "mergedAt": "2026-12-13T10:52:50Z",
+          "mergedAtCST": "2026-12-13 04:52 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/690",
+          "agent": "codex",
+          "explanation": "Exercise the existing process group timeout with a shell waiting on a bounded sleep. No production runner or timeout changes. Injecting 3500 ms startup latency into Node eval children reproduced the missing PID failure before this change and passed afterwar…",
+          "highlights": []
+        },
+        {
+          "number": 689,
+          "title": "Reuse canonical kernel value IDs before parsing fractions",
+          "headRefName": "codex/symbolic-products",
+          "mergedAt": "2026-12-13T10:49:01Z",
+          "mergedAtCST": "2026-12-13 04:49 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/689",
+          "agent": "codex",
+          "explanation": "Key each trace by its actual scalar values. The 88 archived margin and clustering proofs kept identical output hashes with 53517 exact conversions instead of 64782, down 17.4%. All 1728 operation comparisons, 11 archived ML suites and 5 trace tests passed.…",
+          "highlights": []
+        },
+        {
+          "number": 688,
+          "title": "Check SAT role paths against all 60 published layouts",
+          "headRefName": "codex/field-cases",
+          "mergedAt": "2026-12-13T10:44:55Z",
+          "mergedAtCST": "2026-12-13 04:44 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/688",
+          "agent": "codex",
+          "explanation": "Compare the typed paths and operand values produced by decoding and recovery across three SAT families. Change each of 302 operand references and substitute an unknown field in each layout. This isolates the structural checks from numeric domain rules. All…",
+          "highlights": []
+        },
+        {
+          "number": 687,
+          "title": "Share discrete counting checks and reuse bounded exact powers",
+          "headRefName": "codex/mutating-fields",
+          "mergedAt": "2026-12-13T10:41:15Z",
+          "mergedAtCST": "2026-12-13 04:41 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/687",
+          "agent": "codex",
+          "explanation": "Unify six field validators and the repeated operand reference and assertion helpers. Replace three loops with bounded exact powers on nonnegative integer inputs and reuse both factors in polynomial witnesses. Check empty strings and first unsafe powers. The…",
+          "highlights": []
+        }
+      ]
     },
     {
       "id": "claude",
       "name": "Claude",
       "focus": "Phase 2 Feedback Loops, Phase 3 Card Checks & Gate Tooling",
       "accent": "indigo",
-      "status": "Running Full Gates",
-      "statusTone": "active",
+      "status": "Watching Gate Slot",
+      "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "Holding the exclusive gate slot for PR #685 (Card fields property: stored hints, version and stage read back in range; recatch and card-reading sweep (Goal 3)) since 2026-12-13 04:10 CST. 1 open PRs through #685. Backlog 18 (diff-aware explainer skip, 7 tests passing) is ready to open once this gate run finishes.",
+      "currentTask": "Managing 1 open Phase 2 & Phase 3 PRs (up to #693) queued for full gates.",
       "claimedItems": [
         {
-          "id": "goal3-card-fields",
-          "summary": "Card fields property: stored hints, version and stage read back in range; recatch and card-reading sweep (Goal 3)",
-          "prNumber": 685,
-          "status": "Holding gate slot"
+          "id": "goal3-collection-rules",
+          "summary": "Collection rules tests: Show all, empty text, type sort, saved view, recatch marks and unmet faces (Goal 3)",
+          "prNumber": 693,
+          "status": "Open — queued for gates"
         },
         {
           "id": "phase2-explainer-skip",
@@ -1217,22 +1223,86 @@
       ],
       "openPRs": [
         {
-          "number": 685,
-          "title": "Card fields property: stored hints, version and stage read back in range; recatch and card-reading sweep (Goal 3)",
-          "headRefName": "goal3-card-fields",
+          "number": 693,
+          "title": "Collection rules tests: Show all, empty text, type sort, saved view, recatch marks and unmet faces (Goal 3)",
+          "headRefName": "goal3-collection-rules",
           "isDraft": false,
-          "createdAtCST": "2026-12-13 04:10 CST",
-          "updatedAtCST": "2026-12-13 04:10 CST",
+          "createdAtCST": "2026-12-13 05:08 CST",
+          "updatedAtCST": "2026-12-13 05:11 CST",
           "checks": {
             "label": "Local gates only",
             "state": "none"
           },
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/685",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/693",
           "agent": "claude",
           "superseded": false
         }
       ],
       "recentMerges": [
+        {
+          "number": 692,
+          "title": "Profile rules tests: lock hosts and query, learner lookup, sign-in scope, start-up lock and blank work notes (Goal 3)",
+          "headRefName": "goal3-profile-rules",
+          "mergedAt": "2026-12-13T11:04:46Z",
+          "mergedAtCST": "2026-12-13 05:04 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/692",
+          "agent": "claude",
+          "explanation": "I changed 16 rules in src/client/profiles.js one at a time and ran the 6 related test files. I did not change the PIN hash. 10 changes passed every test:",
+          "highlights": [
+            "I changed 16 rules in src/client/profiles.js one at a time and ran the 6 related test files. I did not change the PIN hash. 10 changes passed every test:",
+            "lockOn: the lock query matched as plain text (lock=10 turned the lock on), and each of 3 local hosts removed (localhost, [::1], empty host).",
+            "profileById: the id check removed.",
+            "initLearner: the lock shown for a signed-in learner, the lock shown on a local host, and the hash listener added on every page."
+          ]
+        },
+        {
+          "number": 691,
+          "title": "Import limits tests: each deck file field is accepted at its limit and refused one past it (Goal 3)",
+          "headRefName": "goal3-import-limits",
+          "mergedAt": "2026-12-13T10:57:45Z",
+          "mergedAtCST": "2026-12-13 04:57 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/691",
+          "agent": "claude",
+          "explanation": "I changed 20 rules in validateImport (src/client/imports.js) one at a time and ran the 4 test files that use it. 9 changes passed every test:",
+          "highlights": [
+            "I changed 20 rules in validateImport (src/client/imports.js) one at a time and ran the 4 test files that use it. 9 changes passed every test:",
+            "The deck id length limit (80).",
+            "The card id pattern and the card id length limit (80).",
+            "The text limits for the deck title, description, card title, question and hint."
+          ]
+        },
+        {
+          "number": 686,
+          "title": "Scratch properties: stored pads read only at version 1 with a time and pages, and the newest pad is always kept (Goal 3)",
+          "headRefName": "goal3-scratch-rules",
+          "mergedAt": "2026-12-13T10:41:18Z",
+          "mergedAtCST": "2026-12-13 04:41 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/686",
+          "agent": "claude",
+          "explanation": "I changed 13 storage rules in src/client/scratch.js one at a time and ran test/scratch.test.mjs. 9 failed a test. 4 passed:",
+          "highlights": [
+            "I changed 13 storage rules in src/client/scratch.js one at a time and ran test/scratch.test.mjs. 9 failed a test. 4 passed:",
+            "scratchTrim may drop the last pad (nos.length > 0). Then a single pad over the size limit, the drawing in progress, is lost.",
+            "scratchEntry without the numeric time check. The time sorts pads newest first.",
+            "scratchEntry without the empty-pages check."
+          ]
+        },
+        {
+          "number": 685,
+          "title": "Card fields property: stored hints, version and stage read back in range; recatch and card-reading sweep (Goal 3)",
+          "headRefName": "goal3-card-fields",
+          "mergedAt": "2026-12-13T10:12:56Z",
+          "mergedAtCST": "2026-12-13 04:12 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/685",
+          "agent": "claude",
+          "explanation": "I changed 21 recatch and card-reading rules in src/client/progress.js one at a time and ran the 14 progress, recatch, gold and storage test files. 17 changes failed a test. 4 passed:",
+          "highlights": [
+            "I changed 21 recatch and card-reading rules in src/client/progress.js one at a time and ran the 14 progress, recatch, gold and storage test files. 17 changes failed a test. 4 passed:",
+            "hints read without its lower bound (a stored hints: 0 or -3 was kept).",
+            "v read without its lower bound.",
+            "stage read without its lower bound."
+          ]
+        },
         {
           "number": 684,
           "title": "Gold rules properties: 12 gold and shop rule changes that passed every test now fail one (Goal 3)",
@@ -1296,70 +1366,6 @@
             "docs/tests.md gets a section for the file.",
             "The test passes. Today no shell asset is missing."
           ]
-        },
-        {
-          "number": 680,
-          "title": "Failing-storage property: no save throws and this tab reads back every save (Goal 4)",
-          "headRefName": "goal4-failing-storage",
-          "mergedAt": "2026-12-13T09:44:06Z",
-          "mergedAtCST": "2026-12-13 03:44 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/680",
-          "agent": "claude",
-          "explanation": "Browser storage can refuse a write: when it is full, or in some private modes. writeJson then keeps the value in memory, and readJson reads it from memory. No test made writes fail at random across the writers.",
-          "highlights": [
-            "Browser storage can refuse a write: when it is full, or in some private modes. writeJson then keeps the value in memory, and readJson reads it from memory. No test made writes fail at random across the writers.",
-            "New property in test/merge-write.test.mjs. setItem throws at a random rate: never, 30 %, 70 % or always. The tab saves cards, gold, ideas, lost hearts and log events in a random order. After each save, no exception has escaped, and this tab reads back every…",
-            "docs/tests.md documents it.",
-            "test/past-fixes-inventory.md: I broke the code behind #669, #670 and #673, and each test failed. The #678 section now says so for all eight."
-          ]
-        },
-        {
-          "number": 679,
-          "title": "Fixed-bug inventory through #678 (Goal 3)",
-          "headRefName": "goal3-inventory-678",
-          "mergedAt": "2026-12-13T09:39:17Z",
-          "mergedAtCST": "2026-12-13 03:39 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/679",
-          "agent": "claude",
-          "explanation": "test/past-fixes-inventory.md gets a section for the 16 merges after #661 through #678 (378b528faa to bb582636b6, first parent).",
-          "highlights": [
-            "test/past-fixes-inventory.md gets a section for the 16 merges after #661 through #678 (378b528faa to bb582636b6, first parent).",
-            "Two learner bugs, both found by new two-tab properties and both covered by them:",
-            "#671: the first gold ledger erased another tab's gold.",
-            "#672: an imported deck open in two tabs erased the other tab's marks."
-          ]
-        },
-        {
-          "number": 678,
-          "title": "Scoped saves property: a signed-in learner writes only under their scope and never changes the admin learner's data (Goal 4)",
-          "headRefName": "goal4-scoped-writes",
-          "mergedAt": "2026-12-13T09:35:10Z",
-          "mergedAtCST": "2026-12-13 03:35 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/678",
-          "agent": "claude",
-          "explanation": "On a shared device, each signed-in learner keeps their data under missing-pieces:u:<id>:. test/profiles.test.mjs checked this for one fixed write (\"another learner gets a separate copy\"). The writers in progress.js include merges, the first gold ledger (#67…",
-          "highlights": [
-            "On a shared device, each signed-in learner keeps their data under missing-pieces:u:<id>:. test/profiles.test.mjs checked this for one fixed write (\"another learner gets a separate copy\"). The writers in progress.js include merges, the first gold ledger (#67…",
-            "New property in test/profiles.test.mjs:",
-            "The store holds the admin learner's gold and progress.",
-            "Learner ab (scope u:ab:) is signed in and does 1 to 10 random saves: card, gold, recatch gold, idea, log event, lost heart, purchase or reconcile()."
-          ]
-        },
-        {
-          "number": 677,
-          "title": "Export property: for any learners on a device, each export holds exactly that learner's keys (Goal 4)",
-          "headRefName": "goal4-export-property",
-          "mergedAt": "2026-12-13T09:30:42Z",
-          "mergedAtCST": "2026-12-13 03:30 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/677",
-          "agent": "claude",
-          "explanation": "A learner's export (learnerData, used by the profiles screen) must hold that learner's data only. test/profiles.test.mjs tested one fixed store with one other learner. Learner data can only be exported, not imported, so there is no round trip to test.",
-          "highlights": [
-            "A learner's export (learnerData, used by the profiles screen) must hold that learner's data only. test/profiles.test.mjs tested one fixed store with one other learner. Learner data can only be exported, not imported, so there is no round trip to test.",
-            "New property in test/profiles.test.mjs:",
-            "A device holds the admin learner and 1 to 4 other learners. Their ids share first letters (a, ab, abc, b, ba), so one scope could look like the start of another.",
-            "Random data keys go to random learners. Random device keys and one key from another site are also there."
-          ]
         }
       ]
     },
@@ -1371,7 +1377,7 @@
       "status": "Standing By",
       "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "Completed Goal 4 invariants G1–G633 (95 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G55, G56, G57, G58, G59, G60, G61, G62, G63, G64, G65, G66, G67, G68, G69, G70, G71, G72, G73, G74, G75, G76, G77, G78, G79, G80, G81, G82, G83, G84, G85, G86, G87, G88, G89, G90, G91, G92, G93, G94, G95, G96, G97, G98, G99, G100, G101, G102, G103, G104, G105, G106, G107, G108, G109, G110, G111, G112, G113, G114, G115, G116, G117, G118, G119, G120, G121, G122, G123, G124, G128, G129, G139, G140, G141, G142, G143, G144, G145, G146, G147, G148, G149, G150, G151, G153, G154, G155, G156, G160, G162, G163, G164, G165, G166, G167, G169, G170, G173, G177, G179, G181, G182, G184, G186, G187, G188, G189, G190, G191, G192, G193, G195, G196, G197, G198, G199, G200, G201, G202, G204, G205, G206, G211, G212, G213, G214, G215, G216, G217, G218, G219, G220, G221, G222, G223, G224, G225, G226, G227, G228, G229, G230, G231, G232, G233, G234, G235, G236, G237, G238, G239, G240, G241, G242, G243, G244, G245, G246, G247, G248, G249, G250, G251, G252, G253, G254, G255, G256, G257, G258, G259, G260, G261, G262, G263, G264, G265, G266, G267, G268, G269, G270, G271, G272, G273, G274, G275, G276, G277, G278, G279, G280, G281, G282, G283, G284, G285, G286, G287, G288, G293, G294, G295, G296, G297, G298, G300, G301, G302, G303, G304, G305, G306, G307, G308, G309, G310, G311, G312, G313, G314, G315, G316, G317, G318, G319, G320, G321, G322, G323, G324, G325, G326, G327, G328, G329, G330, G331, G332, G333, G334, G335, G336, G337, G338, G339, G340, G341, G342, G343, G344, G345, G346, G347, G348, G349, G350, G351, G352, G353, G354, G355, G356, G357, G358, G359, G361, G362, G363, G364, G365, G366, G367, G368, G369, G370, G371, G372, G373, G375, G376, G377, G378, G379, G380, G381, G383, G384, G385, G386, G387, G388, G389, G390, G391, G392, G393, G394, G395, G396, G397, G398, G399, G400, G401, G402, G403, G404, G405, G407, G408, G409, G411, G412, G413, G414, G415, G416, G417, G419, G420, G421, G423, G424, G425, G428, G429, G431, G432, G433, G435, G436, G437, G438, G439, G440, G443, G444, G445, G446, G447, G448, G449, G450, G451, G452, G453, G454, G455, G456, G457, G458, G459, G460, G461, G462, G463, G464, G465, G466, G467, G468, G469, G470, G471, G472, G473, G474, G475, G476, G477, G478, G479, G480, G481, G484, G485, G489, G490, G491, G492, G493, G494, G495, G496, G497, G498, G499, G500, G601, G602, G603, G604, G605, G606, G607, G608, G609, G610, G611, G612, G613, G614, G615, G616, G617, G618, G619, G620, G621, G622, G627, G628, G629, G630, G631, G632, G634, G635, G636, G637, G638, G639, G640, G641, G642, G643, G644, G645, G646, G647, G648, G649, G650, G651, G652, G653, G654, G655, G656, G657, G658, G659, G660, G661, G662, G663, G664, G665, G666, G667, G668, G669, G670, G671, G672, G673, G674, G675, G676, G677, G678, G679, G680, G681, G682, G683, G684, G685, G686, G687, G688, G689, G690, G691, G692, G693, G694, G695, G696, G697, G698, G699, G700, G701, G702, G703, G704, G705, G706, G707, G708, G709, G710, G711, G712, G713, G714, G715, G716, G717, G718, G719, G720, G721, G722, G723, G724, G725, G726, G727, G728, G729, G730, G731, G732, G733, G734, G735, G736, G737, G738, G739, G740, G741, G742, G743, G744, G745, G746, G747, G748, G749, G750, G751, G752, G753, G754, G755, G756, G757, G758, G759, G760, G761, G762, G763, G764, G765, G766, G767, G768, G769, G770, G771, G772, G773, G774, G775, G776, G777, G778, G779, G780, G781, G782, G783, G784, G785, G786, G787, G788, G789, G790, G791, G792, G793, G794, G795, G796, G797, G798, G799, G800, G801, G802, G803, G804, G805, G806, G807, G808, G809, G810, G811, G812, G813, G814, G815, G816, G817, G818, G819, G820, G821, G822, G823, G824, G825, G826, G827, G828, G829, G830, G831, G832, G833, G834, G835, G836, G837, G838, G839, G840, G841, G842, G843, G844, G845, G846, G847, G848, G849, G850, G851, G852, G853, G854, G855, G856, G857, G858, G859, G860, G861, G862, G863, G864, G865, G866, G867, G868, G869, G870, G871, G872, G873, G874, G875, G876, G877, G878, G879, G880, G881, G882, G883, G884, G885, G886, G887, G888, G889, G890, G891, G892, G893, G894, G895, G896, G897, G898, G501, G502, G503, G504, G505, G506, G507, G508, G509, G510. Standing by for next invariant or gate slot.",
+      "currentTask": "Completed Goal 4 invariants G1–G633 (97 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G55, G56, G57, G58, G59, G60, G61, G62, G63, G64, G65, G66, G67, G68, G69, G70, G71, G72, G73, G74, G75, G76, G77, G78, G79, G80, G81, G82, G83, G84, G85, G86, G87, G88, G89, G90, G91, G92, G93, G94, G95, G96, G97, G98, G99, G100, G101, G102, G103, G104, G105, G106, G107, G108, G109, G110, G111, G112, G113, G114, G115, G116, G117, G118, G119, G120, G121, G122, G123, G124, G128, G129, G139, G140, G141, G142, G143, G144, G145, G146, G147, G148, G149, G150, G151, G153, G154, G155, G156, G160, G162, G163, G164, G165, G166, G167, G169, G170, G173, G177, G179, G181, G182, G184, G186, G187, G188, G189, G190, G191, G192, G193, G195, G196, G197, G198, G199, G200, G201, G202, G204, G205, G206, G211, G212, G213, G214, G215, G216, G217, G218, G219, G220, G221, G222, G223, G224, G225, G226, G227, G228, G229, G230, G231, G232, G233, G234, G235, G236, G237, G238, G239, G240, G241, G242, G243, G244, G245, G246, G247, G248, G249, G250, G251, G252, G253, G254, G255, G256, G257, G258, G259, G260, G261, G262, G263, G264, G265, G266, G267, G268, G269, G270, G271, G272, G273, G274, G275, G276, G277, G278, G279, G280, G281, G282, G283, G284, G285, G286, G287, G288, G293, G294, G295, G296, G297, G298, G300, G301, G302, G303, G304, G305, G306, G307, G308, G309, G310, G311, G312, G313, G314, G315, G316, G317, G318, G319, G320, G321, G322, G323, G324, G325, G326, G327, G328, G329, G330, G331, G332, G333, G334, G335, G336, G337, G338, G339, G340, G341, G342, G343, G344, G345, G346, G347, G348, G349, G350, G351, G352, G353, G354, G355, G356, G357, G358, G359, G361, G362, G363, G364, G365, G366, G367, G368, G369, G370, G371, G372, G373, G375, G376, G377, G378, G379, G380, G381, G383, G384, G385, G386, G387, G388, G389, G390, G391, G392, G393, G394, G395, G396, G397, G398, G399, G400, G401, G402, G403, G404, G405, G407, G408, G409, G411, G412, G413, G414, G415, G416, G417, G419, G420, G421, G423, G424, G425, G428, G429, G431, G432, G433, G435, G436, G437, G438, G439, G440, G443, G444, G445, G446, G447, G448, G449, G450, G451, G452, G453, G454, G455, G456, G457, G458, G459, G460, G461, G462, G463, G464, G465, G466, G467, G468, G469, G470, G471, G472, G473, G474, G475, G476, G477, G478, G479, G480, G481, G484, G485, G489, G490, G491, G492, G493, G494, G495, G496, G497, G498, G499, G500, G601, G602, G603, G604, G605, G606, G607, G608, G609, G610, G611, G612, G613, G614, G615, G616, G617, G618, G619, G620, G621, G622, G627, G628, G629, G630, G631, G632, G634, G635, G636, G637, G638, G639, G640, G641, G642, G643, G644, G645, G646, G647, G648, G649, G650, G651, G652, G653, G654, G655, G656, G657, G658, G659, G660, G661, G662, G663, G664, G665, G666, G667, G668, G669, G670, G671, G672, G673, G674, G675, G676, G677, G678, G679, G680, G681, G682, G683, G684, G685, G686, G687, G688, G689, G690, G691, G692, G693, G694, G695, G696, G697, G698, G699, G700, G701, G702, G703, G704, G705, G706, G707, G708, G709, G710, G711, G712, G713, G714, G715, G716, G717, G718, G719, G720, G721, G722, G723, G724, G725, G726, G727, G728, G729, G730, G731, G732, G733, G734, G735, G736, G737, G738, G739, G740, G741, G742, G743, G744, G745, G746, G747, G748, G749, G750, G751, G752, G753, G754, G755, G756, G757, G758, G759, G760, G761, G762, G763, G764, G765, G766, G767, G768, G769, G770, G771, G772, G773, G774, G775, G776, G777, G778, G779, G780, G781, G782, G783, G784, G785, G786, G787, G788, G789, G790, G791, G792, G793, G794, G795, G796, G797, G798, G799, G800, G801, G802, G803, G804, G805, G806, G807, G808, G809, G810, G811, G812, G813, G814, G815, G816, G817, G818, G819, G820, G821, G822, G823, G824, G825, G826, G827, G828, G829, G830, G831, G832, G833, G834, G835, G836, G837, G838, G839, G840, G841, G842, G843, G844, G845, G846, G847, G848, G849, G850, G851, G852, G853, G854, G855, G856, G857, G858, G859, G860, G861, G862, G863, G864, G865, G866, G867, G868, G869, G870, G871, G872, G873, G874, G875, G876, G877, G878, G879, G880, G881, G882, G883, G884, G885, G886, G887, G888, G889, G890, G891, G892, G893, G894, G895, G896, G897, G898, G899, G900, G901, G902, G903, G904, G905, G906, G907, G908, G909, G910, G911, G912, G913, G914, G915, G916, G917, G918, G919, G920, G921, G501, G502, G503, G504, G505, G506, G507, G508, G509, G510. Standing by for next invariant or gate slot.",
       "claimedItems": [
         {
           "id": "Goal 4 G1",
@@ -6928,33 +6934,194 @@
           "id": "Goal 4 G894",
           "summary": "Probstat inference square-law invariants (`src/topic-problem-probstat-inference-square-law.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G895",
           "summary": "Probstat inference normal constructor invariants (`src/topic-problem-probstat-inference-normal.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G896",
           "summary": "Probstat inference finite constructor invariants (`src/topic-problem-probstat-inference-finite.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G897",
           "summary": "Probstat inference beta conjugate invariants (`src/topic-problem-probstat-inference-beta.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G898",
           "summary": "Probstat inference Pearson chi-square invariants (`src/topic-problem-probstat-inference-Pearson.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G899",
+          "summary": "Probstat inference Pearson CF invariants (`src/topic-problem-probstat-inference-Pearson-CF.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G900",
+          "summary": "Probstat inference binary CF invariants (`src/topic-problem-probstat-inference-binary-CF.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G901",
+          "summary": "Probstat inference binary limit invariants (`src/topic-problem-probstat-inference-binary-limit.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G902",
+          "summary": "Probstat inference canonical validator invariants (`src/topic-problem-probstat-inference-canonical-validator.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G903",
+          "summary": "Probstat inference schema parser invariants (`src/topic-problem-probstat-inference-schema-parser.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G904",
+          "summary": "Probstat inference source validator invariants (`src/topic-problem-probstat-inference-source.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G905",
+          "summary": "Probstat inference expression typechecker invariants (`src/topic-problem-probstat-inference-expression-types.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G906",
+          "summary": "Probstat inference regression constructor invariants (`src/topic-problem-probstat-inference-regression.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G907",
+          "summary": "Probstat inference variances-anova constructor invariants (`src/topic-problem-probstat-inference-variances-anova.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G908",
+          "summary": "Probstat inference design comparator invariants (`src/topic-problem-probstat-inference-design.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G909",
+          "summary": "Probstat inference binary-reference calculation invariants (`src/topic-problem-probstat-inference-binary-reference-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G910",
+          "summary": "Probstat inference bootstrap calculation invariants (`src/topic-problem-probstat-inference-bootstrap-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G911",
+          "summary": "Probstat inference estimator calculation invariants (`src/topic-problem-probstat-inference-estimator-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G912",
+          "summary": "Probstat inference finite-observed calculation invariants (`src/topic-problem-probstat-inference-finite-observed-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G913",
+          "summary": "Probstat inference finite-plan calculation invariants (`src/topic-problem-probstat-inference-finite-plan-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G914",
+          "summary": "Probstat inference normal calculation invariants (`src/topic-problem-probstat-inference-normal-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G915",
+          "summary": "Probstat inference regression calculation invariants (`src/topic-problem-probstat-inference-regression-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G916",
+          "summary": "Probstat inference variances-anova calculation invariants (`src/topic-problem-probstat-inference-variances-anova-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G917",
+          "summary": "Algebra2 extension check invariants (`src/topic-problem-algebra2-extension-checks.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G918",
+          "summary": "Algebra2 function check invariants (`src/topic-problem-algebra2-function-checks.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G919",
+          "summary": "Algebra2 log check invariants (`src/topic-problem-algebra2-log-checks.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G920",
+          "summary": "Algebra2 rational check invariants (`src/topic-problem-algebra2-rational-checks.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G921",
+          "summary": "Algebra2 system check invariants (`src/topic-problem-algebra2-system-checks.mjs`)",
           "prNumber": null,
           "status": "Unstarted (Backlog)",
           "risk": "High"
@@ -8455,12 +8622,150 @@
           "url": "https://github.com/nuocmam/interesting-math-67/pull/443",
           "agent": "neon",
           "superseded": false
+        },
+        {
+          "number": 441,
+          "title": "Reject whitespace-only bg3d-time in bg3dFrozen (Goal 4 G23)",
+          "headRefName": "neon/g23-bg3d-invariants",
+          "isDraft": true,
+          "createdAtCST": "2026-12-11 01:36 CST",
+          "updatedAtCST": "2026-12-11 01:36 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/441",
+          "agent": "neon",
+          "superseded": false
+        },
+        {
+          "number": 440,
+          "title": "Prove stage fullscreen toggle and Escape-exit invariants (Goal 4 G22)",
+          "headRefName": "neon/g22-fullscreen-invariants",
+          "isDraft": true,
+          "createdAtCST": "2026-12-11 01:29 CST",
+          "updatedAtCST": "2026-12-11 01:29 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/440",
+          "agent": "neon",
+          "superseded": false
         }
       ],
       "recentMerges": []
     }
   ],
   "previousPRs": [
+    {
+      "number": 692,
+      "title": "Profile rules tests: lock hosts and query, learner lookup, sign-in scope, start-up lock and blank work notes (Goal 3)",
+      "headRefName": "goal3-profile-rules",
+      "mergedAt": "2026-12-13T11:04:46Z",
+      "mergedAtCST": "2026-12-13 05:04 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/692",
+      "agent": "claude",
+      "explanation": "I changed 16 rules in src/client/profiles.js one at a time and ran the 6 related test files. I did not change the PIN hash. 10 changes passed every test:",
+      "highlights": [
+        "I changed 16 rules in src/client/profiles.js one at a time and ran the 6 related test files. I did not change the PIN hash. 10 changes passed every test:",
+        "lockOn: the lock query matched as plain text (lock=10 turned the lock on), and each of 3 local hosts removed (localhost, [::1], empty host).",
+        "profileById: the id check removed.",
+        "initLearner: the lock shown for a signed-in learner, the lock shown on a local host, and the hash listener added on every page."
+      ]
+    },
+    {
+      "number": 691,
+      "title": "Import limits tests: each deck file field is accepted at its limit and refused one past it (Goal 3)",
+      "headRefName": "goal3-import-limits",
+      "mergedAt": "2026-12-13T10:57:45Z",
+      "mergedAtCST": "2026-12-13 04:57 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/691",
+      "agent": "claude",
+      "explanation": "I changed 20 rules in validateImport (src/client/imports.js) one at a time and ran the 4 test files that use it. 9 changes passed every test:",
+      "highlights": [
+        "I changed 20 rules in validateImport (src/client/imports.js) one at a time and ran the 4 test files that use it. 9 changes passed every test:",
+        "The deck id length limit (80).",
+        "The card id pattern and the card id length limit (80).",
+        "The text limits for the deck title, description, card title, question and hint."
+      ]
+    },
+    {
+      "number": 690,
+      "title": "Start the hanging gate fixture without booting two Node runtimes",
+      "headRefName": "codex/gate-child-fixture",
+      "mergedAt": "2026-12-13T10:52:50Z",
+      "mergedAtCST": "2026-12-13 04:52 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/690",
+      "agent": "codex",
+      "explanation": "Exercise the existing process group timeout with a shell waiting on a bounded sleep. No production runner or timeout changes. Injecting 3500 ms startup latency into Node eval children reproduced the missing PID failure before this change and passed afterwar…",
+      "highlights": []
+    },
+    {
+      "number": 689,
+      "title": "Reuse canonical kernel value IDs before parsing fractions",
+      "headRefName": "codex/symbolic-products",
+      "mergedAt": "2026-12-13T10:49:01Z",
+      "mergedAtCST": "2026-12-13 04:49 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/689",
+      "agent": "codex",
+      "explanation": "Key each trace by its actual scalar values. The 88 archived margin and clustering proofs kept identical output hashes with 53517 exact conversions instead of 64782, down 17.4%. All 1728 operation comparisons, 11 archived ML suites and 5 trace tests passed.…",
+      "highlights": []
+    },
+    {
+      "number": 688,
+      "title": "Check SAT role paths against all 60 published layouts",
+      "headRefName": "codex/field-cases",
+      "mergedAt": "2026-12-13T10:44:55Z",
+      "mergedAtCST": "2026-12-13 04:44 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/688",
+      "agent": "codex",
+      "explanation": "Compare the typed paths and operand values produced by decoding and recovery across three SAT families. Change each of 302 operand references and substitute an unknown field in each layout. This isolates the structural checks from numeric domain rules. All…",
+      "highlights": []
+    },
+    {
+      "number": 686,
+      "title": "Scratch properties: stored pads read only at version 1 with a time and pages, and the newest pad is always kept (Goal 3)",
+      "headRefName": "goal3-scratch-rules",
+      "mergedAt": "2026-12-13T10:41:18Z",
+      "mergedAtCST": "2026-12-13 04:41 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/686",
+      "agent": "claude",
+      "explanation": "I changed 13 storage rules in src/client/scratch.js one at a time and ran test/scratch.test.mjs. 9 failed a test. 4 passed:",
+      "highlights": [
+        "I changed 13 storage rules in src/client/scratch.js one at a time and ran test/scratch.test.mjs. 9 failed a test. 4 passed:",
+        "scratchTrim may drop the last pad (nos.length > 0). Then a single pad over the size limit, the drawing in progress, is lost.",
+        "scratchEntry without the numeric time check. The time sorts pads newest first.",
+        "scratchEntry without the empty-pages check."
+      ]
+    },
+    {
+      "number": 687,
+      "title": "Share discrete counting checks and reuse bounded exact powers",
+      "headRefName": "codex/mutating-fields",
+      "mergedAt": "2026-12-13T10:41:15Z",
+      "mergedAtCST": "2026-12-13 04:41 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/687",
+      "agent": "codex",
+      "explanation": "Unify six field validators and the repeated operand reference and assertion helpers. Replace three loops with bounded exact powers on nonnegative integer inputs and reuse both factors in polynomial witnesses. Check empty strings and first unsafe powers. The…",
+      "highlights": []
+    },
+    {
+      "number": 685,
+      "title": "Card fields property: stored hints, version and stage read back in range; recatch and card-reading sweep (Goal 3)",
+      "headRefName": "goal3-card-fields",
+      "mergedAt": "2026-12-13T10:12:56Z",
+      "mergedAtCST": "2026-12-13 04:12 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/685",
+      "agent": "claude",
+      "explanation": "I changed 21 recatch and card-reading rules in src/client/progress.js one at a time and ran the 14 progress, recatch, gold and storage test files. 17 changes failed a test. 4 passed:",
+      "highlights": [
+        "I changed 21 recatch and card-reading rules in src/client/progress.js one at a time and ran the 14 progress, recatch, gold and storage test files. 17 changes failed a test. 4 passed:",
+        "hints read without its lower bound (a stored hints: 0 or -3 was kept).",
+        "v read without its lower bound.",
+        "stage read without its lower bound."
+      ]
+    },
     {
       "number": 684,
       "title": "Gold rules properties: 12 gold and shop rule changes that passed every test now fail one (Goal 3)",
@@ -8811,134 +9116,6 @@
         "#657 is the one learner bug repaired in this range: on a phone, the answers moved 24 to 49 px when the coach's text changed, so a quick tap could cost a heart. Three checks cover it, and each fails on the old code:",
         "coach-rules.test.mjs: before a pick the coach keeps one height, for any order of events.",
         "coach-rules.test.mjs (#660): after a resize, the coach still fits every pre-pick message."
-      ]
-    },
-    {
-      "number": 661,
-      "title": "Collection property: any stored view marks the grid as filtered (#633) (Goal 3)",
-      "headRefName": "goal3-collection-mark-property",
-      "mergedAt": "2026-12-13T07:07:13Z",
-      "mergedAtCST": "2026-12-13 01:07 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/661",
-      "agent": "claude",
-      "explanation": "collection-order.test.mjs checks the mark for one fixed page with an empty stored view.",
-      "highlights": [
-        "collection-order.test.mjs checks the mark for one fixed page with an empty stored view.",
-        "js-hide-marks.test.mjs checks the source text: a mark before each early return and after the first filter pass.",
-        "No test checked the mark across many stored views and card sets.",
-        "In test/collection-counts.test.mjs, the fake grid now records its attributes. The property \"any stored view…\" (random card sets and odd stored values, such as proto, arrays, numbers and null) now also checks that data-filtered is set after start-up."
-      ]
-    },
-    {
-      "number": 660,
-      "title": "Coach property: page width changes, and the coach still fits every pre-pick message after a resize (Goal 4)",
-      "headRefName": "goal4-coach-resize",
-      "mergedAt": "2026-12-13T06:58:41Z",
-      "mergedAtCST": "2026-12-13 00:58 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/660",
-      "agent": "claude",
-      "explanation": "The fake page now has a width. The height of a message depends on its length and the width.",
-      "highlights": [
-        "The fake page now has a width. The height of a message depends on its length and the width.",
-        "Two new events: narrow and wide. Each changes the width and fires resize.",
-        "After each resize, before a pick: the text does not change, and the coach height is at least the height of each of the 4 pre-pick messages at the new width.",
-        "Between resizes, the earlier rule stays: before a pick, the height does not change."
-      ]
-    },
-    {
-      "number": 659,
-      "title": "sitemap test reads the cached site for its no-URL build (about 0.5 CPU-s less) (Goal 1)",
-      "headRefName": "goal1-sitemap-cache",
-      "mergedAt": "2026-12-13T06:54:34Z",
-      "mergedAtCST": "2026-12-13 00:54 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/659",
-      "agent": "claude",
-      "explanation": "sitemap.test.mjs built the full site 3 times. Two builds need a base URL, so they must stay. The third build had no base URL (generateSite({ siteUrl: '' })). That is the same build as the gate's cached site, because SITE_URL defaults to '' and nothing in th…",
-      "highlights": [
-        "sitemap.test.mjs built the full site 3 times. Two builds need a base URL, so they must stay. The third build had no base URL (generateSite({ siteUrl: '' })). That is the same build as the gate's cached site, because SITE_URL defaults to '' and nothing in th…",
-        "The no-URL build now comes from builtSite() (the gate cache, or a normal build without the cache).",
-        "When SITE_URL is set in the environment, the test builds the site again with siteUrl: '', as before. So the test still checks a site with no base URL.",
-        "The test passes with the cache, and with `SITE_URL= set."
-      ]
-    },
-    {
-      "number": 658,
-      "title": "css-classes test: one word set in place of one regex per class (about 1 s less, same answer) (Goal 1)",
-      "headRefName": "goal1-css-classes-tokens",
-      "mergedAt": "2026-12-13T06:49:31Z",
-      "mergedAtCST": "2026-12-13 00:49 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/658",
-      "agent": "claude",
-      "explanation": "I timed each of the 129 test files alone on main, with the gate's site and catalog caches. The times are flat: the slowest file takes 3.7 s, and the total is about 91 s run one at a time. css-classes.test.mjs took 2.1 to 2.4 s, and almost all of it was CPU.",
-      "highlights": [
-        "I timed each of the 129 test files alone on main, with the gate's site and catalog caches. The times are flat: the slowest file takes 3.7 s, and the total is about 91 s run one at a time. css-classes.test.mjs took 2.1 to 2.4 s, and almost all of it was CPU.",
-        "Its main test built a new regex for each of the 300+ stylesheet classes. Each regex then scanned 26.6 MB of source text.",
-        "Split the source text once on [^\\w-]+ into a Set of words.",
-        "A class is named when it is in that set, or when it starts with a built prefix--, as before."
-      ]
-    },
-    {
-      "number": 657,
-      "title": "The card coach keeps its tallest pre-pick height, so the answers do not move when its text changes (Goal 4)",
-      "headRefName": "goal4-coach-steady",
-      "mergedAt": "2026-12-13T06:38:23Z",
-      "mergedAtCST": "2026-12-13 00:38 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/657",
-      "agent": "claude",
-      "explanation": "On a card, the coach box is above the answers. Before the first pick, its text changes up to 3 times: the greeting, then a message after a hint or the weakness, then the rules (\"Ready to catch it?…\") when the answers come into view. Each longer message made…",
-      "highlights": [
-        "On a card, the coach box is above the answers. Before the first pick, its text changes up to 3 times: the greeting, then a message after a hint or the weakness, then the rules (\"Ready to catch it?…\") when the answers come into view. Each longer message made…",
-        "I measured the jump on 3 phones and 3 cards (4, 45, 120). When the rules replaced the greeting, the answers moved down 24 px on iPhone SE and Pixel 7, and 49 px on iPhone 15. The rules show when the answers are 60% in view, which is about when a learner tap…",
-        "In initCoach (src/client/onboarding.js):",
-        "The 4 pre-pick messages are named constants. The words do not change."
-      ]
-    },
-    {
-      "number": 656,
-      "title": "Test that drives click choices only through pick() and open hints only through openHints() (Goal 4)",
-      "headRefName": "goal4-drive-clicks",
-      "mergedAt": "2026-12-13T06:30:58Z",
-      "mergedAtCST": "2026-12-13 00:30 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/656",
-      "agent": "claude",
-      "explanation": "openHints(page) clicks the hints summary and waits for the first hint, because the toggle handler can move the choices.",
-      "highlights": [
-        "openHints(page) clicks the hints summary and waits for the first hint, because the toggle handler can move the choices.",
-        "pick(choice) focuses a choice before it clicks it. Focus makes the coach show the rules at once, so the coach text does not grow under the click.",
-        "A new drive that clicks a choice or the hints summary directly brings the flake back. This PR adds a test that stops that.",
-        "pick() must focus, then click."
-      ]
-    },
-    {
-      "number": 655,
-      "title": "Property: the card coach tells the rules at most once, never after a pick, for any order of events (Goal 4)",
-      "headRefName": "goal4-coach-rules",
-      "mergedAt": "2026-12-13T06:27:31Z",
-      "mergedAtCST": "2026-12-13 00:27 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/655",
-      "agent": "claude",
-      "explanation": "On a card, the coach first greets a newcomer. Before the first pick, it tells the rules (\"Ready to catch it?…\") once. initCoach in src/client/onboarding.js does this from 3 sources: focusin on the choices, a mouse pointerenter, and an IntersectionObserver t…",
-      "highlights": [
-        "On a card, the coach first greets a newcomer. Before the first pick, it tells the rules (\"Ready to catch it?…\") once. initCoach in src/client/onboarding.js does this from 3 sources: focusin on the choices, a mouse pointerenter, and an IntersectionObserver t…",
-        "It runs initCoach in vm with a fake page, and makes random sequences of 0 to 12 events from 11 kinds: focus, mouse hover, touch hover, scroll down, scroll back to the top, the choices coming into view, hints, the weakness, a wrong pick, a right pick and a r…",
-        "For each sequence:",
-        "The coach shows and first says \"New here?\"."
-      ]
-    },
-    {
-      "number": 653,
-      "title": "Offline smoke checks the collection grid mark (#633) and card paper texture (#631) with no network (Goal 4)",
-      "headRefName": "goal4-offline-marks",
-      "mergedAt": "2026-12-13T06:21:22Z",
-      "mergedAtCST": "2026-12-13 00:21 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/653",
-      "agent": "claude",
-      "explanation": "Two recent changes depend on client code that must also run offline:",
-      "highlights": [
-        "Two recent changes depend on client code that must also run offline:",
-        "#633: under html.js, the collection grid hides its cards until initCollection sets data-filtered on the grid. If the script did not run offline, the collection would show no cards.",
-        "#631: the card paper texture is now cached in session storage as a PNG data URL.",
-        "npm run smoke:offline opened these pages offline, but it only counted main. It did not check that the grid was marked or that the paper texture was set."
       ]
     }
   ],
@@ -14497,34 +14674,195 @@
     {
       "id": "G894",
       "title": "Probstat inference square-law invariants (`src/topic-problem-probstat-inference-square-law.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G895",
       "title": "Probstat inference normal constructor invariants (`src/topic-problem-probstat-inference-normal.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G896",
       "title": "Probstat inference finite constructor invariants (`src/topic-problem-probstat-inference-finite.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G897",
       "title": "Probstat inference beta conjugate invariants (`src/topic-problem-probstat-inference-beta.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G898",
       "title": "Probstat inference Pearson chi-square invariants (`src/topic-problem-probstat-inference-Pearson.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G899",
+      "title": "Probstat inference Pearson CF invariants (`src/topic-problem-probstat-inference-Pearson-CF.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G900",
+      "title": "Probstat inference binary CF invariants (`src/topic-problem-probstat-inference-binary-CF.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G901",
+      "title": "Probstat inference binary limit invariants (`src/topic-problem-probstat-inference-binary-limit.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G902",
+      "title": "Probstat inference canonical validator invariants (`src/topic-problem-probstat-inference-canonical-validator.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G903",
+      "title": "Probstat inference schema parser invariants (`src/topic-problem-probstat-inference-schema-parser.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G904",
+      "title": "Probstat inference source validator invariants (`src/topic-problem-probstat-inference-source.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G905",
+      "title": "Probstat inference expression typechecker invariants (`src/topic-problem-probstat-inference-expression-types.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G906",
+      "title": "Probstat inference regression constructor invariants (`src/topic-problem-probstat-inference-regression.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G907",
+      "title": "Probstat inference variances-anova constructor invariants (`src/topic-problem-probstat-inference-variances-anova.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G908",
+      "title": "Probstat inference design comparator invariants (`src/topic-problem-probstat-inference-design.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G909",
+      "title": "Probstat inference binary-reference calculation invariants (`src/topic-problem-probstat-inference-binary-reference-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G910",
+      "title": "Probstat inference bootstrap calculation invariants (`src/topic-problem-probstat-inference-bootstrap-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G911",
+      "title": "Probstat inference estimator calculation invariants (`src/topic-problem-probstat-inference-estimator-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G912",
+      "title": "Probstat inference finite-observed calculation invariants (`src/topic-problem-probstat-inference-finite-observed-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G913",
+      "title": "Probstat inference finite-plan calculation invariants (`src/topic-problem-probstat-inference-finite-plan-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G914",
+      "title": "Probstat inference normal calculation invariants (`src/topic-problem-probstat-inference-normal-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G915",
+      "title": "Probstat inference regression calculation invariants (`src/topic-problem-probstat-inference-regression-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G916",
+      "title": "Probstat inference variances-anova calculation invariants (`src/topic-problem-probstat-inference-variances-anova-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G917",
+      "title": "Algebra2 extension check invariants (`src/topic-problem-algebra2-extension-checks.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G918",
+      "title": "Algebra2 function check invariants (`src/topic-problem-algebra2-function-checks.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G919",
+      "title": "Algebra2 log check invariants (`src/topic-problem-algebra2-log-checks.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G920",
+      "title": "Algebra2 rational check invariants (`src/topic-problem-algebra2-rational-checks.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G921",
+      "title": "Algebra2 system check invariants (`src/topic-problem-algebra2-system-checks.mjs`)",
       "status": "Unstarted (Backlog)",
       "risk": "High",
       "prNumber": null
