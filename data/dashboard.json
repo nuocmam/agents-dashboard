@@ -1,12 +1,12 @@
 {
   "repo": "nuocmam/interesting-math-67",
   "repoUrl": "https://github.com/nuocmam/interesting-math-67",
-  "lastUpdatedISO": "2026-12-13T00:11:11.182Z",
-  "lastUpdatedCST": "2026-12-12 18:11 CST",
+  "lastUpdatedISO": "2026-12-13T01:11:21.308Z",
+  "lastUpdatedCST": "2026-12-12 19:11 CST",
   "mainHead": {
-    "sha": "f1c1d9987d",
-    "timeCST": "2026-12-12 13:56 CST",
-    "subject": "Decode each SAT source once and copy only the rational pairs (#612)"
+    "sha": "f2f2ec4a2d",
+    "timeCST": "2026-12-12 19:10 CST",
+    "subject": "Share SAT proof recovery while keeping family ordering rules (#627)"
   },
   "summary": {
     "totalOpenPRs": 100,
@@ -1153,91 +1153,91 @@
       ],
       "recentMerges": [
         {
-          "number": 612,
-          "title": "Decode each SAT source once and copy only the rational pairs",
-          "headRefName": "codex/certificate-isolation",
-          "mergedAt": "2026-12-12T19:56:55Z",
-          "mergedAtCST": "2026-12-12 13:56 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/612",
+          "number": 627,
+          "title": "Share SAT proof recovery while keeping family ordering rules",
+          "headRefName": "codex/sat-recovery",
+          "mergedAt": "2026-12-13T01:10:45Z",
+          "mergedAtCST": "2026-12-12 19:10 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/627",
           "agent": "codex",
-          "explanation": "Across 278 archived inputs, bind calls fell from 556 to 278. All four raw result digests matched. Replayed 460 SAT checks and checked 12,094 certificate objects for shared references. Added seeded mutation checks for fraction pairs and invalid identities.",
+          "explanation": "Consolidate node validation, fragment reading and shared storage recovery across four readers. The geometry and quantitative readers retain separate order checks. Compared 284 original proofs, 2,556 mutations and 70 geometry calls missing method rules. Iden…",
           "highlights": []
         },
         {
-          "number": 611,
-          "title": "Build four ML arithmetic proofs with one constructor",
-          "headRefName": "codex/ml-trace-proofs",
-          "mergedAt": "2026-12-12T19:48:15Z",
-          "mergedAtCST": "2026-12-12 13:48 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/611",
+          "number": 626,
+          "title": "Use one SAT subtree encoder and drop unused lookup tables",
+          "headRefName": "codex/sat-sharing",
+          "mergedAt": "2026-12-13T01:04:29Z",
+          "mergedAtCST": "2026-12-12 19:04 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/626",
           "agent": "codex",
-          "explanation": "Keep the four binders, calculations, graphs and methods separate. Compare 468 archived inputs across 11 datasets and inject failures in all 170 affected constructions to check identical partial graphs. Nested trace test also passes. Leave the two packed pro…",
+          "explanation": "Share the encoder for quadratic, quantitative and geometry proofs. Keep object order compression specific to geometry. Removing the factory unindents the file, so review with whitespace hidden. Live and archived proof digests matched. Seven SAT tests passed…",
           "highlights": []
         },
         {
-          "number": 610,
-          "title": "Group the topic catalog once for practice routes, pages and assets",
-          "headRefName": "codex/course-topics",
-          "mergedAt": "2026-12-12T19:40:13Z",
-          "mergedAtCST": "2026-12-12 13:40 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/610",
+          "number": 625,
+          "title": "Check SAT validation order for unknown task names",
+          "headRefName": "codex/sat-source-errors",
+          "mergedAt": "2026-12-13T01:01:43Z",
+          "mergedAtCST": "2026-12-12 19:01 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/625",
           "agent": "codex",
-          "explanation": "Read the same topic file once instead of twice and remove repeated full-graph filters. The digest for all 41 rendered pages and practice assets stayed 3b71ecbb286fd605318fe6c70a47e0a8cd0d5de6ae3bad6dc4ccb94f7952dfc1 across 2,744 topics. Build types and 21 t…",
+          "explanation": "Exercise inherited names and null across all six SAT families. A malformed nested operand or task accessor must fail before lookup or conversion and never invoke the getter. The test failed with preflight removed in memory and passed on production code. All…",
           "highlights": []
         },
         {
-          "number": 609,
-          "title": "Validate the fixed Gaussian proof once and isolate derived results",
-          "headRefName": "codex/gaussian-template",
-          "mergedAt": "2026-12-12T19:32:35Z",
-          "mergedAtCST": "2026-12-12 13:32 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/609",
+          "number": 624,
+          "title": "Skip fraction reduction for integer inputs",
+          "headRefName": "codex/sat-fractions",
+          "mergedAt": "2026-12-13T00:59:15Z",
+          "mergedAtCST": "2026-12-12 18:59 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/624",
           "agent": "codex",
-          "explanation": "In 118 reviewed statistics examples the fixed proof was checked 132 times before and once after. The complete result digest stayed ef7fe2e863b1550be32dc929e4f6af168fd325dfd5fc7587c4bd0e46e940d291. Keep the validated template private and copy each derived pr…",
+          "explanation": "Normalize the sign before checking for denominator one. Compared all 804,212 captured live fraction inputs plus 339,530 SAT replay inputs and signed limit probes. Median live constructor replay fell from 58.48 ms to 45.39 ms over 13 paired trials. This meas…",
           "highlights": []
         },
         {
-          "number": 608,
-          "title": "Calculate SAT results once and share original role recovery",
-          "headRefName": "codex/sat-raw-roles",
-          "mergedAt": "2026-12-12T19:30:00Z",
-          "mergedAtCST": "2026-12-12 13:30 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/608",
+          "number": 623,
+          "title": "Share SAT equation decoding and reuse validated operands",
+          "headRefName": "codex/sat-decoder",
+          "mergedAt": "2026-12-13T00:56:04Z",
+          "mergedAtCST": "2026-12-12 18:56 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/623",
           "agent": "codex",
-          "explanation": "Measured 759 calls to calculate before and 278 after across 278 raw sources in four families, with identical serialized outputs. Share original role recovery across five families. Keep foundation array handling separate and preserve independent certificate…",
+          "explanation": "Algebra and quadratic sources consume every bounded input once in order. Reuse those operands for the domain checks and keep relation literals exclusive to algebra. Matched 139 archived inputs and 2,565 mutated cases against the previous decoders. Five SAT…",
           "highlights": []
         },
         {
-          "number": 607,
-          "title": "Share tensor arithmetic while isolating network and spatial traces",
-          "headRefName": "codex/tensor-arithmetic",
-          "mergedAt": "2026-12-12T19:27:32Z",
-          "mergedAtCST": "2026-12-12 13:27 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/607",
+          "number": 622,
+          "title": "Share SAT graph packing and group proof links once",
+          "headRefName": "codex/sat-graph-links",
+          "mergedAt": "2026-12-13T00:42:50Z",
+          "mergedAtCST": "2026-12-12 18:42 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/622",
           "agent": "codex",
-          "explanation": "Use one evaluator with two independent trace instances. Preserve the family-specific log and power exports. Passed the seeded nested trace test and replayed 468 archived ML cases across 11 datasets.",
+          "explanation": "Four builders now share node validation, fragment packing and grouping. Filtering preserves descending size order, so the second sort is redundant. At most 63 distinct nodes yield at most seven groups of ten. Added seeded recovery and link coverage checks a…",
           "highlights": []
         },
         {
-          "number": 606,
-          "title": "Build regression proof nodes in one place and verify their dependencies",
-          "headRefName": "codex/regression-proofs",
-          "mergedAt": "2026-12-12T19:24:50Z",
-          "mergedAtCST": "2026-12-12 13:24 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/606",
+          "number": 621,
+          "title": "Validate each SAT calculation once and share six result wrappers",
+          "headRefName": "codex/sat-validation",
+          "mergedAt": "2026-12-13T00:38:11Z",
+          "mergedAtCST": "2026-12-12 18:38 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/621",
           "agent": "codex",
-          "explanation": "Replace ten copies of the node builder. All 18 reviewed proof objects match. Shift each set of observations four ways and traverse the 72 resulting graphs from their roots, checking that every node contributes and that edges go backward without duplicates.…",
+          "explanation": "For known task names, let the existing binder validate the entire source before use. Preserve validation before reporting unknown tasks and leave figure binders unchanged. Six internal calculator modules collapse into one shared entry. Validation walks fell…",
           "highlights": []
         },
         {
-          "number": 605,
-          "title": "Read the inference schemas once across eight calculation families",
-          "headRefName": "codex/probstat-rounding",
-          "mergedAt": "2026-12-12T19:22:24Z",
-          "mergedAtCST": "2026-12-12 13:22 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/605",
+          "number": 620,
+          "title": "Use one query graph for ML classifiers and validation",
+          "headRefName": "codex/query-leaves",
+          "mergedAt": "2026-12-13T00:35:28Z",
+          "mergedAtCST": "2026-12-12 18:35 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/620",
           "agent": "codex",
-          "explanation": "Measured the schema file reads on import falling from 9 to 1 (3,725,865 to 413,985 bytes). Share exact fraction formatting and family selection while keeping separate source validators. All 14 inference and regression tests passed before and after.",
+          "explanation": "The two graphs use the same bounds and grouping. Supply their original rule prefixes at construction. Compared outputs and exceptions across 1,146 archived source occurrences in four ML foundation files. Trace isolation and unused export checks passed.",
           "highlights": []
         }
       ]
@@ -1282,56 +1282,7 @@
           "superseded": false
         }
       ],
-      "recentMerges": [
-        {
-          "number": 583,
-          "title": "Test: every game piece a board click handler finds is a real button, so the keyboard can play (Goal 4)",
-          "headRefName": "goal4-game-keys",
-          "mergedAt": "2026-12-12T12:15:16Z",
-          "mergedAtCST": "2026-12-12 06:15 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/583",
-          "agent": "claude",
-          "explanation": "The games (make24, fifteen, magic square, gem board) and the shop each use one click handler per board. The handler finds the clicked piece with e.target.closest(\"[data-…]\"). A browser sends a click from the keyboard (Enter or Space) only to a real control.…",
-          "highlights": [
-            "The games (make24, fifteen, magic square, gem board) and the shop each use one click handler per board. The handler finds the clicked piece with e.target.closest(\"[data-…]\"). A browser sends a click from the keyboard (Enter or Space) only to a real control.…",
-            "Today every such piece is a <button>, so the game works with the keyboard. No test guarded this. test/keyboard-click-targets.test.mjs now does:",
-            "It finds each e.target.closest(\"[data-…]\") inside a click handler in src/client/.",
-            "It finds each tag that draws that attribute, in the client file or in src/render/."
-          ]
-        },
-        {
-          "number": 582,
-          "title": "Tests: shell pages load only shell files offline; arrow keys never turn a card from inside a widget (Goal 4)",
-          "headRefName": "goal4-offline",
-          "mergedAt": "2026-12-12T12:11:00Z",
-          "mergedAtCST": "2026-12-12 06:11 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/582",
-          "agent": "claude",
-          "explanation": "Two invariants held on main, but no test guarded them.",
-          "highlights": [
-            "Two invariants held on main, but no test guarded them.",
-            "After a first visit, the service worker holds only the shell: 27 files in CORE. decks.test.mjs proves that each built file is in the shell or the \"all\" pack. It does not prove that a shell page can open offline. The new test reads each shell page and styles…",
-            "manifest.webmanifest is the one exception. Every page links it, but the build leaves it out of both lists on purpose (#75). It is used only to install the site, and installing needs a connection.",
-            "On a card page, play.js turns ← and → into the previous and next card. It skips form fields, buttons, summaries and keys that a widget has already handled. The test proves two facts:"
-          ]
-        },
-        {
-          "number": 581,
-          "title": "lint:js shares a content cache between worktrees; client files keep a whole-bundle check (Goal 1)",
-          "headRefName": "goal1-decks",
-          "mergedAt": "2026-12-12T12:06:11Z",
-          "mergedAtCST": "2026-12-12 06:06 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/581",
-          "agent": "claude",
-          "explanation": "npm run lint:js took 8.7 s in each new worktree, because the ESLint cache lived in that worktree's node_modules and used file times. Each PR starts in a new worktree, so each first check linted all 1000 files.",
-          "highlights": [
-            "npm run lint:js took 8.7 s in each new worktree, because the ESLint cache lived in that worktree's node_modules and used file times. Each PR starts in a new worktree, so each first check linted all 1000 files.",
-            "lint:js now runs scripts/lint-js.mjs. It uses the ESLint API with the content cache strategy.",
-            "After a clean run, the script copies the cache to <git common dir>/puzzle-cards-eslint/<rule hash>.json with the worktree path replaced by a token. A worktree with no local cache starts from that copy. A failed run writes nothing shared. The copy is replace…",
-            "The rule hash covers eslint.config.mjs, package-lock.json, src/build/client-files.mjs and every file in scripts/lint/. A PR that changes a rule or the ESLint version lints every file again."
-          ]
-        }
-      ]
+      "recentMerges": []
     },
     {
       "id": "neon",
@@ -6698,6 +6649,171 @@
   ],
   "previousPRs": [
     {
+      "number": 627,
+      "title": "Share SAT proof recovery while keeping family ordering rules",
+      "headRefName": "codex/sat-recovery",
+      "mergedAt": "2026-12-13T01:10:45Z",
+      "mergedAtCST": "2026-12-12 19:10 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/627",
+      "agent": "codex",
+      "explanation": "Consolidate node validation, fragment reading and shared storage recovery across four readers. The geometry and quantitative readers retain separate order checks. Compared 284 original proofs, 2,556 mutations and 70 geometry calls missing method rules. Iden…",
+      "highlights": []
+    },
+    {
+      "number": 626,
+      "title": "Use one SAT subtree encoder and drop unused lookup tables",
+      "headRefName": "codex/sat-sharing",
+      "mergedAt": "2026-12-13T01:04:29Z",
+      "mergedAtCST": "2026-12-12 19:04 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/626",
+      "agent": "codex",
+      "explanation": "Share the encoder for quadratic, quantitative and geometry proofs. Keep object order compression specific to geometry. Removing the factory unindents the file, so review with whitespace hidden. Live and archived proof digests matched. Seven SAT tests passed…",
+      "highlights": []
+    },
+    {
+      "number": 625,
+      "title": "Check SAT validation order for unknown task names",
+      "headRefName": "codex/sat-source-errors",
+      "mergedAt": "2026-12-13T01:01:43Z",
+      "mergedAtCST": "2026-12-12 19:01 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/625",
+      "agent": "codex",
+      "explanation": "Exercise inherited names and null across all six SAT families. A malformed nested operand or task accessor must fail before lookup or conversion and never invoke the getter. The test failed with preflight removed in memory and passed on production code. All…",
+      "highlights": []
+    },
+    {
+      "number": 624,
+      "title": "Skip fraction reduction for integer inputs",
+      "headRefName": "codex/sat-fractions",
+      "mergedAt": "2026-12-13T00:59:15Z",
+      "mergedAtCST": "2026-12-12 18:59 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/624",
+      "agent": "codex",
+      "explanation": "Normalize the sign before checking for denominator one. Compared all 804,212 captured live fraction inputs plus 339,530 SAT replay inputs and signed limit probes. Median live constructor replay fell from 58.48 ms to 45.39 ms over 13 paired trials. This meas…",
+      "highlights": []
+    },
+    {
+      "number": 623,
+      "title": "Share SAT equation decoding and reuse validated operands",
+      "headRefName": "codex/sat-decoder",
+      "mergedAt": "2026-12-13T00:56:04Z",
+      "mergedAtCST": "2026-12-12 18:56 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/623",
+      "agent": "codex",
+      "explanation": "Algebra and quadratic sources consume every bounded input once in order. Reuse those operands for the domain checks and keep relation literals exclusive to algebra. Matched 139 archived inputs and 2,565 mutated cases against the previous decoders. Five SAT…",
+      "highlights": []
+    },
+    {
+      "number": 622,
+      "title": "Share SAT graph packing and group proof links once",
+      "headRefName": "codex/sat-graph-links",
+      "mergedAt": "2026-12-13T00:42:50Z",
+      "mergedAtCST": "2026-12-12 18:42 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/622",
+      "agent": "codex",
+      "explanation": "Four builders now share node validation, fragment packing and grouping. Filtering preserves descending size order, so the second sort is redundant. At most 63 distinct nodes yield at most seven groups of ten. Added seeded recovery and link coverage checks a…",
+      "highlights": []
+    },
+    {
+      "number": 621,
+      "title": "Validate each SAT calculation once and share six result wrappers",
+      "headRefName": "codex/sat-validation",
+      "mergedAt": "2026-12-13T00:38:11Z",
+      "mergedAtCST": "2026-12-12 18:38 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/621",
+      "agent": "codex",
+      "explanation": "For known task names, let the existing binder validate the entire source before use. Preserve validation before reporting unknown tasks and leave figure binders unchanged. Six internal calculator modules collapse into one shared entry. Validation walks fell…",
+      "highlights": []
+    },
+    {
+      "number": 620,
+      "title": "Use one query graph for ML classifiers and validation",
+      "headRefName": "codex/query-leaves",
+      "mergedAt": "2026-12-13T00:35:28Z",
+      "mergedAtCST": "2026-12-12 18:35 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/620",
+      "agent": "codex",
+      "explanation": "The two graphs use the same bounds and grouping. Supply their original rule prefixes at construction. Compared outputs and exceptions across 1,146 archived source occurrences in four ML foundation files. Trace isolation and unused export checks passed.",
+      "highlights": []
+    },
+    {
+      "number": 619,
+      "title": "Check SAT calibration inputs at both signed limits and reject sparse rows",
+      "headRefName": "codex/sat-density",
+      "mergedAt": "2026-12-13T00:30:39Z",
+      "mergedAtCST": "2026-12-12 18:30 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/619",
+      "agent": "codex",
+      "explanation": "Generate signed two-equation systems and check the exact decoded rows. Mutate one position at a time with an out-of-range integer, missing operand, repeated reference or missing role. Both SAT source boundary tests passed with 300 seeded cases each.",
+      "highlights": []
+    },
+    {
+      "number": 618,
+      "title": "Share the ML proof builder across margin and kernel problems",
+      "headRefName": "codex/graph-packing",
+      "mergedAt": "2026-12-13T00:28:08Z",
+      "mergedAtCST": "2026-12-12 18:28 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/618",
+      "agent": "codex",
+      "explanation": "Keep separate witness nodes and full paths for both b059 families. Reuse the existing compact builder for the recursive split, bounds checks and grouping. Compared 468 archived ML results and malformed inputs across 11 families. Targeted proof bounds and ML…",
+      "highlights": []
+    },
+    {
+      "number": 617,
+      "title": "Check proof size and depth in one bounded traversal",
+      "headRefName": "codex/measure-nodes",
+      "mergedAt": "2026-12-13T00:25:09Z",
+      "mergedAtCST": "2026-12-12 18:25 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/617",
+      "agent": "codex",
+      "explanation": "The old and new predicates agreed for 22,062 proof packing decisions. Median time for those checks fell from 35.31 to 25.25 ms in seven interleaved samples. Replayed 5,488 catalog results, 460 SAT inputs, 54 malformed inputs, 468 ML and 100 MathML sources.…",
+      "highlights": []
+    },
+    {
+      "number": 616,
+      "title": "Share SAT role decoding across three problem families",
+      "headRefName": "codex/sat-role-checks",
+      "mergedAt": "2026-12-13T00:22:28Z",
+      "mergedAtCST": "2026-12-12 18:22 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/616",
+      "agent": "codex",
+      "explanation": "Remove 80 net lines. Preserve per-family numeric constraints, fixed and variable array lengths and exact diagnostics. Compared all 219 archived sources and 4,559 mutations against the parent. Three targeted figure and certificate tests passed.",
+      "highlights": []
+    },
+    {
+      "number": 615,
+      "title": "Dispatch SAT checks by operation and reject accessor fields",
+      "headRefName": "codex/sat-source-boundary",
+      "mergedAt": "2026-12-13T00:20:00Z",
+      "mergedAtCST": "2026-12-12 18:20 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/615",
+      "agent": "codex",
+      "explanation": "Use the existing operation registry. Across 5,488 catalog records the SAT operation reads fell from 32,628 to 5,488. The digest of all catalog results, 460 archived SAT inputs and 54 malformed probes matched. Figure ownership checks remain exhaustive. Added…",
+      "highlights": []
+    },
+    {
+      "number": 614,
+      "title": "Track function names in one pass through the feature index",
+      "headRefName": "codex/hook-index",
+      "mergedAt": "2026-12-13T00:17:26Z",
+      "mergedAtCST": "2026-12-12 18:17 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/614",
+      "agent": "codex",
+      "explanation": "Avoid searching backward at every hook. Name checks dropped from 57,942 to 6,655. The full index matched across 5,983 input files and 445 hooks. Median 50 to 47 ms over seven interleaved runs per version without gates. Four feature map tests passed.",
+      "highlights": []
+    },
+    {
+      "number": 613,
+      "title": "Share proof bounds and dependency checks across statistics",
+      "headRefName": "codex/inference-proof-steps",
+      "mergedAt": "2026-12-13T00:14:08Z",
+      "mergedAtCST": "2026-12-12 18:14 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/613",
+      "agent": "codex",
+      "explanation": "Remove 139 net lines across 23 modules. Keep separate fraction parsing rules and permit repeated dependencies only where previously supported. All 17 targeted tests passed and 118 reviewed proofs matched their expected results.",
+      "highlights": []
+    },
+    {
       "number": 612,
       "title": "Decode each SAT source once and copy only the rational pairs",
       "headRefName": "codex/certificate-isolation",
@@ -6861,191 +6977,6 @@
       "agent": "codex",
       "explanation": "All four families already constrain indices to 1 through 6. Keep each family error and reject negative even roots and inexact results while reusing the shared bounded root search. Added a seeded signed-power and neighboring-input property. Compared 236 live…",
       "highlights": []
-    },
-    {
-      "number": 596,
-      "title": "Scan CSS line numbers incrementally and collect page hooks per file",
-      "headRefName": "codex/css-line-scan",
-      "mergedAt": "2026-12-12T14:50:50Z",
-      "mergedAtCST": "2026-12-12 08:50 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/596",
-      "agent": "codex",
-      "explanation": "Avoid repeatedly splitting each stylesheet prefix and building one combined string of all pages and scripts. Complete component index matched previous results in three alternating runs, including 433 hooks and all CSS references. Median for this step was 25…",
-      "highlights": []
-    },
-    {
-      "number": 594,
-      "title": "Type client runtime and storage contract (Phase 3)",
-      "headRefName": "feat/type-safety-phase-3",
-      "mergedAt": "2026-12-12T14:48:34Z",
-      "mergedAtCST": "2026-12-12 08:48 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/594",
-      "agent": "other",
-      "explanation": "This pull request completes Phase 3 of the zero-emit TypeScript rollout.",
-      "highlights": [
-        "This pull request completes Phase 3 of the zero-emit TypeScript rollout.",
-        "Add src/types/storage.d.ts declaring all frozen missing-pieces:* storage keys and stored record shapes.",
-        "Expand src/types/client-env.d.ts with injected page-data globals.",
-        "Add strict JSDoc types and null-safe DOM guards to all 25 classic client scripts in src/client/*.js and include them in tsconfig.client.json."
-      ]
-    },
-    {
-      "number": 595,
-      "title": "Share the ML arithmetic trace while keeping each family independent",
-      "headRefName": "codex/ml-isolated-trace",
-      "mergedAt": "2026-12-12T14:46:09Z",
-      "mergedAtCST": "2026-12-12 08:46 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/595",
-      "agent": "codex",
-      "explanation": "Four families share a trace implementation with a separate active calculation per family. Added seeded nested calculation and exception recovery checks before extracting the code. Replayed 468 archived sources and 99 malformed inputs against earlier results…",
-      "highlights": []
-    },
-    {
-      "number": 593,
-      "title": "Share ML traversal bounds and exact certificate packing",
-      "headRefName": "codex/ml-common-bounds",
-      "mergedAt": "2026-12-12T14:41:01Z",
-      "mergedAtCST": "2026-12-12 08:41 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/593",
-      "agent": "codex",
-      "explanation": "Use the same bounded source traversal in six ML families and share the exact certificate packer used in kernel clustering and latent spectral proofs. Preserve individual task dispatch and all numeric bounds. 468 historical sources across 11 families and 99…",
-      "highlights": []
-    },
-    {
-      "number": 592,
-      "title": "Check merge time rounding with overlapping gate stages",
-      "headRefName": "codex/gate-elapsed-property",
-      "mergedAt": "2026-12-12T14:38:41Z",
-      "mergedAtCST": "2026-12-12 08:38 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/592",
-      "agent": "codex",
-      "explanation": "Seeded property for #574. On the parent of 38f2194ba7, case 0 with seed 24301 reports 14 minutes for a 13m29s run with 43s of parallel verification. Current main passes all 300 cases covering half-minute boundaries, zero and partial overlap. All eight merge…",
-      "highlights": []
-    },
-    {
-      "number": 591,
-      "title": "Avoid moving collection cards when only filters change",
-      "headRefName": "codex/collection-sort",
-      "mergedAt": "2026-12-12T14:36:07Z",
-      "mergedAtCST": "2026-12-12 08:36 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/591",
-      "agent": "codex",
-      "explanation": "Skip redundant sorting and reattachment on initial Number order and filter changes. A seeded test failed on the previous implementation and now exercises all four sort modes. In Chromium, 20 grade selections on 200 cards produced 4000 card moves before and…",
-      "highlights": []
-    },
-    {
-      "number": 590,
-      "title": "Index feature map references once per source file",
-      "headRefName": "codex/render-hook-index",
-      "mergedAt": "2026-12-12T14:33:42Z",
-      "mergedAtCST": "2026-12-12 08:33 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/590",
-      "agent": "codex",
-      "explanation": "Scan each render, client, style, harness, documentation and test source once to collect matching data hooks. Compared all 433 hook entries and CSS locations with the previous implementation in three alternating runs. Median for this step was 2267 to 692 ms…",
-      "highlights": []
-    },
-    {
-      "number": 589,
-      "title": "Share SAT geometry proof handling and reuse algebra bounds in foundation",
-      "headRefName": "codex/shared-sat-graph",
-      "mergedAt": "2026-12-12T14:31:06Z",
-      "mergedAtCST": "2026-12-12 08:31 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/589",
-      "agent": "codex",
-      "explanation": "Retain the distinct source regeneration text and allowed method sets in each geometry family. Share identical graph packing, recovery and bundle handling. Reuse algebra graph and bounds for foundation. All 460 archived SAT sources and 54 malformed probes ma…",
-      "highlights": []
-    },
-    {
-      "number": 588,
-      "title": "Use one ML numeric certificate reader and one ordered sequence implementation",
-      "headRefName": "codex/ml-proof-readers",
-      "mergedAt": "2026-12-12T14:21:47Z",
-      "mergedAtCST": "2026-12-12 08:21 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/588",
-      "agent": "codex",
-      "explanation": "The six identical certificate implementations use the same parser and validation bindings through family reexports. Share those bindings directly. Also share the two identical ordered sequence implementations. Removes six modules and 438 lines net. All 253…",
-      "highlights": []
-    },
-    {
-      "number": 587,
-      "title": "Share bounded SAT proof packing and recovery across six families",
-      "headRefName": "codex/sat-fragments",
-      "mergedAt": "2026-12-12T14:19:19Z",
-      "mergedAtCST": "2026-12-12 08:19 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/587",
-      "agent": "codex",
-      "explanation": "Consolidate the identical typed fragment writer and reader. Keep each family’s size checks, allowed payloads and decoding local. Rechecked 460 archived inputs and 54 malformed probes against pre-refactor outputs. Added a seeded round-trip and duplicate-assi…",
-      "highlights": []
-    },
-    {
-      "number": 586,
-      "title": "Skip identical output files in the site build",
-      "headRefName": "codex/practice-build-speed",
-      "mergedAt": "2026-12-12T14:16:47Z",
-      "mergedAtCST": "2026-12-12 08:16 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/586",
-      "agent": "codex",
-      "explanation": "Compare generated bytes before writing, including binary assets. In a temporary output directory all 6001 files matched main after a fresh build, two warm rebuilds and a repair of three missing or corrupt outputs. Warm builds touched zero files vs 6001 and…",
-      "highlights": []
-    },
-    {
-      "number": 585,
-      "title": "Share SAT arithmetic, algebra and input checks across six families",
-      "headRefName": "codex/topic-kernel-prune",
-      "mergedAt": "2026-12-12T14:12:47Z",
-      "mergedAtCST": "2026-12-12 08:12 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/585",
-      "agent": "codex",
-      "explanation": "Removes 860 net lines by sharing the existing Trace and polynomial implementations and extracting common preflight checks. Family-specific validation stays local. Compared serialized checker results against main for 460 archived inputs from 15c65ce927 plus…",
-      "highlights": []
-    },
-    {
-      "number": 583,
-      "title": "Test: every game piece a board click handler finds is a real button, so the keyboard can play (Goal 4)",
-      "headRefName": "goal4-game-keys",
-      "mergedAt": "2026-12-12T12:15:16Z",
-      "mergedAtCST": "2026-12-12 06:15 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/583",
-      "agent": "claude",
-      "explanation": "The games (make24, fifteen, magic square, gem board) and the shop each use one click handler per board. The handler finds the clicked piece with e.target.closest(\"[data-…]\"). A browser sends a click from the keyboard (Enter or Space) only to a real control.…",
-      "highlights": [
-        "The games (make24, fifteen, magic square, gem board) and the shop each use one click handler per board. The handler finds the clicked piece with e.target.closest(\"[data-…]\"). A browser sends a click from the keyboard (Enter or Space) only to a real control.…",
-        "Today every such piece is a <button>, so the game works with the keyboard. No test guarded this. test/keyboard-click-targets.test.mjs now does:",
-        "It finds each e.target.closest(\"[data-…]\") inside a click handler in src/client/.",
-        "It finds each tag that draws that attribute, in the client file or in src/render/."
-      ]
-    },
-    {
-      "number": 582,
-      "title": "Tests: shell pages load only shell files offline; arrow keys never turn a card from inside a widget (Goal 4)",
-      "headRefName": "goal4-offline",
-      "mergedAt": "2026-12-12T12:11:00Z",
-      "mergedAtCST": "2026-12-12 06:11 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/582",
-      "agent": "claude",
-      "explanation": "Two invariants held on main, but no test guarded them.",
-      "highlights": [
-        "Two invariants held on main, but no test guarded them.",
-        "After a first visit, the service worker holds only the shell: 27 files in CORE. decks.test.mjs proves that each built file is in the shell or the \"all\" pack. It does not prove that a shell page can open offline. The new test reads each shell page and styles…",
-        "manifest.webmanifest is the one exception. Every page links it, but the build leaves it out of both lists on purpose (#75). It is used only to install the site, and installing needs a connection.",
-        "On a card page, play.js turns ← and → into the previous and next card. It skips form fields, buttons, summaries and keys that a widget has already handled. The test proves two facts:"
-      ]
-    },
-    {
-      "number": 581,
-      "title": "lint:js shares a content cache between worktrees; client files keep a whole-bundle check (Goal 1)",
-      "headRefName": "goal1-decks",
-      "mergedAt": "2026-12-12T12:06:11Z",
-      "mergedAtCST": "2026-12-12 06:06 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/581",
-      "agent": "claude",
-      "explanation": "npm run lint:js took 8.7 s in each new worktree, because the ESLint cache lived in that worktree's node_modules and used file times. Each PR starts in a new worktree, so each first check linted all 1000 files.",
-      "highlights": [
-        "npm run lint:js took 8.7 s in each new worktree, because the ESLint cache lived in that worktree's node_modules and used file times. Each PR starts in a new worktree, so each first check linted all 1000 files.",
-        "lint:js now runs scripts/lint-js.mjs. It uses the ESLint API with the content cache strategy.",
-        "After a clean run, the script copies the cache to <git common dir>/puzzle-cards-eslint/<rule hash>.json with the worktree path replaced by a token. A worktree with no local cache starts from that copy. A failed run writes nothing shared. The copy is replace…",
-        "The rule hash covers eslint.config.mjs, package-lock.json, src/build/client-files.mjs and every file in scripts/lint/. A PR that changes a rule or the ESLint version lints every file again."
-      ]
     }
   ],
   "invariantsG": [
@@ -10960,23 +10891,6 @@
         "superseded": false
       }
     ],
-    "recentMerges": [
-      {
-        "number": 594,
-        "title": "Type client runtime and storage contract (Phase 3)",
-        "headRefName": "feat/type-safety-phase-3",
-        "mergedAt": "2026-12-12T14:48:34Z",
-        "mergedAtCST": "2026-12-12 08:48 CST",
-        "url": "https://github.com/nuocmam/interesting-math-67/pull/594",
-        "agent": "other",
-        "explanation": "This pull request completes Phase 3 of the zero-emit TypeScript rollout.",
-        "highlights": [
-          "This pull request completes Phase 3 of the zero-emit TypeScript rollout.",
-          "Add src/types/storage.d.ts declaring all frozen missing-pieces:* storage keys and stored record shapes.",
-          "Expand src/types/client-env.d.ts with injected page-data globals.",
-          "Add strict JSDoc types and null-safe DOM guards to all 25 classic client scripts in src/client/*.js and include them in tsconfig.client.json."
-        ]
-      }
-    ]
+    "recentMerges": []
   }
 }
