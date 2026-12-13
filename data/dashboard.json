@@ -1,12 +1,12 @@
 {
   "repo": "nuocmam/interesting-math-67",
   "repoUrl": "https://github.com/nuocmam/interesting-math-67",
-  "lastUpdatedISO": "2026-12-13T16:12:01.126Z",
-  "lastUpdatedCST": "2026-12-13 10:12 CST",
+  "lastUpdatedISO": "2026-12-13T17:11:26.620Z",
+  "lastUpdatedCST": "2026-12-13 11:11 CST",
   "mainHead": {
-    "sha": "79829b5ca8",
-    "timeCST": "2026-12-13 09:50 CST",
-    "subject": "Load the latest version property; Find a card and guide statement sweep (Goal 3, Goal 4) (#736)"
+    "sha": "795a0b805b",
+    "timeCST": "2026-12-13 10:58 CST",
+    "subject": "Magic Square guards: missing parts, taps off the buttons; 8 unseen deletions down to 3 type-only guards (Goal 3) (#741)"
   },
   "summary": {
     "totalOpenPRs": 100,
@@ -1162,6 +1162,70 @@
       "openPRs": [],
       "recentMerges": [
         {
+          "number": 741,
+          "title": "Magic Square guards: missing parts and taps off the buttons (Goal 3)",
+          "headRefName": "goal3-magic-square-guards",
+          "mergedAt": "2026-12-13T16:58:50Z",
+          "mergedAtCST": "2026-12-13 10:58 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/741",
+          "agent": "claude",
+          "explanation": "A statement sweep deletes each statement in initMagicSquare and runs test/magic-square-page.test.mjs. Before this PR, 8 deletions passed the tests. Now 3 pass.",
+          "highlights": [
+            "A statement sweep deletes each statement in initMagicSquare and runs test/magic-square-page.test.mjs. Before this PR, 8 deletions passed the tests. Now 3 pass.",
+            "A page without the game, or without the grid, the pad, the status line or the note box, stays empty, and taps do not throw.",
+            "Without the other diagonal, the total or the New button, the game still deals and plays. A pick with no square to focus does not throw.",
+            "A tap that is not on an element, or that is between the buttons, changes nothing."
+          ]
+        },
+        {
+          "number": 740,
+          "title": "Math graph draws a frame only when something changed (Explore idle CPU 75x lower with reduced motion) (Goal 1)",
+          "headRefName": "goal1-graph-render-on-change",
+          "mergedAt": "2026-12-13T16:53:07Z",
+          "mergedAtCST": "2026-12-13 10:53 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/740",
+          "agent": "claude",
+          "explanation": "A runtime profile of 8 pages found one outlier: Explore. Its three.js loop (setAnimationLoop) draws about 60 frames a second for as long as the page is open, even when nothing moves. In 3 s of idle time it uses 3.1 s of main-thread work: one full CPU core.…",
+          "highlights": [
+            "A runtime profile of 8 pages found one outlier: Explore. Its three.js loop (setAnimationLoop) draws about 60 frames a second for as long as the page is open, even when nothing moves. In 3 s of idle time it uses 3.1 s of main-thread work: one full CPU core.…",
+            "scripts/vendor-math-graph.mjs applies 6 more anchored patches to the upstream viewer before it bundles it:",
+            "a frame is drawn when controls.update() reports camera movement (auto-rotation, damping);",
+            "a frame is drawn for 1.5 s after any input, a selection, a shape change, a resize, or each frame of a flight."
+          ]
+        },
+        {
+          "number": 739,
+          "title": "One fake storage for client tests: 15 copies in 12 files become memoryStorage (Goal 2)",
+          "headRefName": "goal2-test-storage-fake",
+          "mergedAt": "2026-12-13T16:35:19Z",
+          "mergedAtCST": "2026-12-13 10:35 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/739",
+          "agent": "claude",
+          "explanation": "12 client test files carried 15 copies of the same fake localStorage. 7 of the copies hid their keys (key: () => null, length: 0), so code that lists storage keys saw an empty store.",
+          "highlights": [
+            "12 client test files carried 15 copies of the same fake localStorage. 7 of the copies hid their keys (key: () => null, length: 0), so code that lists storage keys saw an empty store.",
+            "New test/support/storage.mjs with memoryStorage(map). It keeps strings in a Map and lists its keys, like a browser.",
+            "The 12 files use it. 96 lines are removed and 27 are added, plus the 11-line helper.",
+            "merge-write.test.mjs keeps its own fake, because its setItem throws a quota error on purpose."
+          ]
+        },
+        {
+          "number": 738,
+          "title": "Test speed: prune the magic square search, read the gem board once, fewer recatch picks (Goal 1)",
+          "headRefName": "goal1-test-speed",
+          "mergedAt": "2026-12-13T16:30:01Z",
+          "mergedAtCST": "2026-12-13 10:30 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/738",
+          "agent": "claude",
+          "explanation": "I timed each of the 150 test files. Five of the six slowest are page tests. Three of them did more work than their checks need.",
+          "highlights": [
+            "I timed each of the 150 test files. Five of the six slowest are page tests. Three of them did more work than their checks need.",
+            "test/magic-square-page.test.mjs: the search for a full square with a repeated number stops a branch when a complete line has the wrong sum. 4.0 s to 0.1 s.",
+            "test/gem-page.test.mjs: the selection check reads the board HTML once per step, not twice for each of the 64 cells. 3.6 s to 1.5 s.",
+            "test/encounters-page.test.mjs: the recatch rate uses 1000 seeded picks, not 3000. 2.1 s to 0.85 s."
+          ]
+        },
+        {
           "number": 736,
           "title": "Load the latest version property; Find a card and guide statement sweep (Goal 3, Goal 4)",
           "headRefName": "goal4-encounter-guide-reload-sweep",
@@ -1224,70 +1288,6 @@
             "the hint ladder shows its next-hint row;",
             "a peek at the worked solution is logged;"
           ]
-        },
-        {
-          "number": 728,
-          "title": "Collection and shop statement sweeps: all 58 deletions now fail a test (Goal 3, Goal 4)",
-          "headRefName": "goal4-collection-shop-sweep",
-          "mergedAt": "2026-12-13T14:59:41Z",
-          "mergedAtCST": "2026-12-13 08:59 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/728",
-          "agent": "claude",
-          "explanation": "I deleted each standalone statement in collection.js (40) and shop.js (18) one at a time and ran their tests. 5 deletions in each file passed every test.",
-          "highlights": [
-            "I deleted each standalone statement in collection.js (40) and shop.js (18) one at a time and ran their tests. 5 deletions in each file passed every test.",
-            "test/collection-rules.test.mjs:",
-            "each mini card gets its status mark;",
-            "an unmet card face is turned off, and a click on it does not open the card;"
-          ]
-        },
-        {
-          "number": 727,
-          "title": "Card play statement sweep: 46 unseen deletions down to 7 equivalent ones (Goal 3, Goal 4)",
-          "headRefName": "goal4-play-sweep",
-          "mergedAt": "2026-12-13T14:49:38Z",
-          "mergedAtCST": "2026-12-13 08:49 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/727",
-          "agent": "claude",
-          "explanation": "initPlay runs every card page. card-play.test.mjs covers its rules, but a deletion sweep showed gaps. I deleted each of the 102 standalone statements in initPlay one at a time. For 46 deletions, all tests still passed.",
-          "highlights": [
-            "initPlay runs every card page. card-play.test.mjs covers its rules, but a deletion sweep showed gaps. I deleted each of the 102 standalone statements in initPlay one at a time. For 46 deletions, all tests still passed.",
-            "The play property in test/card-play.test.mjs now also checks:",
-            "the hearts text, when the answer shows, the grade slab and the catch again button;",
-            "the right and wrong marks, the why note and the event log;"
-          ]
-        },
-        {
-          "number": 725,
-          "title": "Scratch pad page property: pages, undo and redo per page, pen and touch, saves and reloads (Goal 3, Goal 4)",
-          "headRefName": "goal4-scratch-page",
-          "mergedAt": "2026-12-13T14:17:13Z",
-          "mergedAtCST": "2026-12-13 08:17 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/725",
-          "agent": "claude",
-          "explanation": "scratch.test.mjs (#686) tests the scratch pad helpers. initScratch, the page code, had no Node test. It keeps pages, undo, redo, Clear and the saved pad.",
-          "highlights": [
-            "scratch.test.mjs (#686) tests the scratch pad helpers. initScratch, the page code, had no Node test. It keeps pages, undo, redo, Clear and the saved pad.",
-            "New test/scratch-page.test.mjs. It runs the built bundle with a fake canvas and real storage:",
-            "Property (300 runs): for any strokes (mouse, pen or touch, sparse or dense, with a second pointer in the middle), undo, redo, Clear, Prev, Next, New, eraser, inks, keys and reloads, the page matches a model. The model checks the saved pad, the page label, e…",
-            "Example: a card holds at most ten pages."
-          ]
-        },
-        {
-          "number": 724,
-          "title": "Learner settings and how to play properties: own-data export, admin-only exports, dialog focus (Goal 3, Goal 4)",
-          "headRefName": "goal4-howto-settings",
-          "mergedAt": "2026-12-13T14:08:12Z",
-          "mergedAtCST": "2026-12-13 08:08 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/724",
-          "agent": "claude",
-          "explanation": "initLearnerSettings and initHowTo had no Node test. The settings row exports a learner's history, so it must never export another learner's data, except for the admin.",
-          "highlights": [
-            "initLearnerSettings and initHowTo had no Node test. The settings row exports a learner's history, so it must never export another learner's data, except for the admin.",
-            "New test/learner-settings-page.test.mjs. It runs the built bundle. The profiles come from the bundle at run time, so the test holds no names, PINs or hashes.",
-            "Property (300 runs): for any signed-in learner, or none, or an unknown id, and any saved keys:",
-            "the settings row shows only for a known learner;"
-          ]
         }
       ]
     },
@@ -1299,7 +1299,7 @@
       "status": "Standing By",
       "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "Completed Goal 4 invariants G1–G1139 (100 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G55, G56, G57, G58, G59, G60, G61, G62, G63, G64, G65, G66, G67, G68, G69, G70, G71, G72, G73, G74, G75, G76, G77, G78, G79, G80, G81, G82, G83, G84, G85, G86, G87, G88, G89, G90, G91, G92, G93, G94, G95, G96, G97, G98, G99, G100, G101, G102, G103, G104, G105, G106, G107, G108, G109, G110, G111, G112, G113, G114, G115, G116, G117, G118, G119, G120, G121, G122, G123, G124, G128, G129, G139, G140, G141, G142, G143, G144, G145, G146, G147, G148, G149, G150, G151, G153, G154, G155, G156, G160, G162, G163, G164, G165, G166, G167, G169, G170, G173, G177, G179, G181, G182, G184, G186, G187, G188, G189, G190, G191, G192, G193, G195, G196, G197, G198, G199, G200, G201, G202, G204, G205, G206, G211, G212, G213, G214, G215, G216, G217, G218, G219, G220, G221, G222, G223, G224, G225, G226, G227, G228, G229, G230, G231, G232, G233, G234, G235, G236, G237, G238, G239, G240, G241, G242, G243, G244, G245, G246, G247, G248, G249, G250, G251, G252, G253, G254, G255, G256, G257, G258, G259, G260, G261, G262, G263, G264, G265, G266, G267, G268, G269, G270, G271, G272, G273, G274, G275, G276, G277, G278, G279, G280, G281, G282, G283, G284, G285, G286, G287, G288, G293, G294, G295, G296, G297, G298, G300, G301, G302, G303, G304, G305, G306, G307, G308, G309, G310, G311, G312, G313, G314, G315, G316, G317, G318, G319, G320, G321, G322, G323, G324, G325, G326, G327, G328, G329, G330, G331, G332, G333, G334, G335, G336, G337, G338, G339, G340, G341, G342, G343, G344, G345, G346, G347, G348, G349, G350, G351, G352, G353, G354, G355, G356, G357, G358, G359, G361, G362, G363, G364, G365, G366, G367, G368, G369, G370, G371, G372, G373, G375, G376, G377, G378, G379, G380, G381, G383, G384, G385, G386, G387, G388, G389, G390, G391, G392, G393, G394, G395, G396, G397, G398, G399, G400, G401, G402, G403, G404, G405, G407, G408, G409, G411, G412, G413, G414, G415, G416, G417, G419, G420, G421, G423, G424, G425, G428, G429, G431, G432, G433, G435, G436, G437, G438, G439, G440, G443, G444, G445, G446, G447, G448, G449, G450, G451, G452, G453, G454, G455, G456, G457, G458, G459, G460, G461, G462, G463, G464, G465, G466, G467, G468, G469, G470, G471, G472, G473, G474, G475, G476, G477, G478, G479, G480, G481, G484, G485, G489, G490, G491, G492, G493, G494, G495, G496, G497, G498, G499, G500, G601, G602, G603, G604, G605, G606, G607, G608, G609, G610, G611, G612, G613, G614, G615, G616, G617, G618, G619, G620, G621, G622, G627, G628, G629, G630, G631, G632, G634, G635, G636, G637, G638, G639, G640, G641, G642, G643, G644, G645, G646, G647, G648, G649, G650, G651, G652, G653, G654, G655, G656, G657, G658, G659, G660, G661, G662, G663, G664, G665, G666, G667, G668, G669, G670, G671, G672, G673, G674, G675, G676, G677, G678, G679, G680, G681, G682, G683, G684, G685, G686, G687, G688, G689, G690, G691, G692, G693, G694, G695, G696, G697, G698, G699, G700, G701, G702, G703, G704, G705, G706, G707, G708, G709, G710, G711, G712, G713, G714, G715, G716, G717, G718, G719, G720, G721, G722, G723, G724, G725, G726, G727, G728, G729, G730, G731, G732, G733, G734, G735, G736, G737, G738, G739, G740, G741, G742, G743, G744, G745, G746, G747, G748, G749, G750, G751, G752, G753, G754, G755, G756, G757, G758, G759, G760, G761, G762, G763, G764, G765, G766, G767, G768, G769, G770, G771, G772, G773, G774, G775, G776, G777, G778, G779, G780, G781, G782, G783, G784, G785, G786, G787, G788, G789, G790, G791, G792, G793, G794, G795, G796, G797, G798, G799, G800, G801, G802, G803, G804, G805, G806, G807, G808, G809, G810, G811, G812, G813, G814, G815, G816, G817, G818, G819, G820, G821, G822, G823, G824, G825, G826, G827, G828, G829, G830, G831, G832, G833, G834, G835, G836, G837, G838, G839, G840, G841, G842, G843, G844, G845, G846, G847, G848, G849, G850, G851, G852, G853, G854, G855, G856, G857, G858, G859, G860, G861, G862, G863, G864, G865, G866, G867, G868, G869, G870, G871, G872, G873, G874, G875, G876, G877, G878, G879, G880, G881, G882, G883, G884, G885, G886, G887, G888, G889, G890, G891, G892, G893, G894, G895, G896, G897, G898, G899, G900, G901, G902, G903, G904, G905, G906, G907, G908, G909, G910, G911, G912, G913, G914, G915, G916, G917, G918, G919, G920, G921, G923, G925, G927, G928, G930, G931, G932, G933, G934, G935, G936, G937, G938, G939, G940, G941, G942, G943, G944, G945, G946, G947, G949, G950, G953, G954, G955, G956, G958, G959, G960, G961, G962, G963, G964, G965, G966, G967, G968, G969, G970, G971, G972, G973, G974, G975, G976, G977, G978, G979, G980, G981, G982, G983, G984, G985, G986, G987, G988, G989, G990, G991, G992, G993, G994, G995, G996, G997, G998, G999, G1000, G1001, G1002, G1003, G1004, G1005, G1006, G1007, G1008, G1009, G1010, G1011, G1012, G1013, G1014, G1015, G1016, G1017, G1018, G1019, G1020, G1021, G1022, G1023, G1024, G1025, G1026, G1027, G1028, G1029, G1030, G1031, G1033, G1034, G1035, G1036, G1037, G1038, G1039, G1040, G1041, G1042, G1043, G1044, G1045, G1046, G1047, G1048, G1049, G1050, G1051, G1052, G1053, G1054, G1055, G1056, G1057, G1058, G1059, G1060, G1061, G1062, G1063, G1064, G1065, G1066, G1067, G1068, G1069, G1070, G1071, G1072, G1073, G1074, G1075, G1076, G1077, G1078, G1079, G1080, G1081, G1082, G1083, G1084, G1085, G1086, G1088, G1089, G1090, G1091, G1092, G1093, G1094, G1095, G1096, G1097, G1098, G1099, G1100, G1101, G1102, G1103, G1104, G1105, G1106, G1107, G1108, G1109, G1110, G1111, G1112, G1113, G1114, G1115, G1116, G1117, G1118, G1119, G1120, G1121, G1122, G1123, G1124, G1125, G1126, G1128, G1129, G1130, G1131, G1132, G1133, G1134, G1135, G1136, G1137, G1138, G1140, G1141, G1142, G1143, G1144, G1145, G1146, G1147, G1148, G1149, G1150, G1151, G1152, G1153, G1154, G1155, G1156, G1157, G1158, G501, G502, G503, G504, G505, G506, G507, G508, G509, G510. Standing by for next invariant or gate slot.",
+      "currentTask": "Completed Goal 4 invariants G1–G1139 (100 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G55, G56, G57, G58, G59, G60, G61, G62, G63, G64, G65, G66, G67, G68, G69, G70, G71, G72, G73, G74, G75, G76, G77, G78, G79, G80, G81, G82, G83, G84, G85, G86, G87, G88, G89, G90, G91, G92, G93, G94, G95, G96, G97, G98, G99, G100, G101, G102, G103, G104, G105, G106, G107, G108, G109, G110, G111, G112, G113, G114, G115, G116, G117, G118, G119, G120, G121, G122, G123, G124, G128, G129, G139, G140, G141, G142, G143, G144, G145, G146, G147, G148, G149, G150, G151, G153, G154, G155, G156, G160, G162, G163, G164, G165, G166, G167, G169, G170, G173, G177, G179, G181, G182, G184, G186, G187, G188, G189, G190, G191, G192, G193, G195, G196, G197, G198, G199, G200, G201, G202, G204, G205, G206, G211, G212, G213, G214, G215, G216, G217, G218, G219, G220, G221, G222, G223, G224, G225, G226, G227, G228, G229, G230, G231, G232, G233, G234, G235, G236, G237, G238, G239, G240, G241, G242, G243, G244, G245, G246, G247, G248, G249, G250, G251, G252, G253, G254, G255, G256, G257, G258, G259, G260, G261, G262, G263, G264, G265, G266, G267, G268, G269, G270, G271, G272, G273, G274, G275, G276, G277, G278, G279, G280, G281, G282, G283, G284, G285, G286, G287, G288, G293, G294, G295, G296, G297, G298, G300, G301, G302, G303, G304, G305, G306, G307, G308, G309, G310, G311, G312, G313, G314, G315, G316, G317, G318, G319, G320, G321, G322, G323, G324, G325, G326, G327, G328, G329, G330, G331, G332, G333, G334, G335, G336, G337, G338, G339, G340, G341, G342, G343, G344, G345, G346, G347, G348, G349, G350, G351, G352, G353, G354, G355, G356, G357, G358, G359, G361, G362, G363, G364, G365, G366, G367, G368, G369, G370, G371, G372, G373, G375, G376, G377, G378, G379, G380, G381, G383, G384, G385, G386, G387, G388, G389, G390, G391, G392, G393, G394, G395, G396, G397, G398, G399, G400, G401, G402, G403, G404, G405, G407, G408, G409, G411, G412, G413, G414, G415, G416, G417, G419, G420, G421, G423, G424, G425, G428, G429, G431, G432, G433, G435, G436, G437, G438, G439, G440, G443, G444, G445, G446, G447, G448, G449, G450, G451, G452, G453, G454, G455, G456, G457, G458, G459, G460, G461, G462, G463, G464, G465, G466, G467, G468, G469, G470, G471, G472, G473, G474, G475, G476, G477, G478, G479, G480, G481, G484, G485, G489, G490, G491, G492, G493, G494, G495, G496, G497, G498, G499, G500, G601, G602, G603, G604, G605, G606, G607, G608, G609, G610, G611, G612, G613, G614, G615, G616, G617, G618, G619, G620, G621, G622, G627, G628, G629, G630, G631, G632, G634, G635, G636, G637, G638, G639, G640, G641, G642, G643, G644, G645, G646, G647, G648, G649, G650, G651, G652, G653, G654, G655, G656, G657, G658, G659, G660, G661, G662, G663, G664, G665, G666, G667, G668, G669, G670, G671, G672, G673, G674, G675, G676, G677, G678, G679, G680, G681, G682, G683, G684, G685, G686, G687, G688, G689, G690, G691, G692, G693, G694, G695, G696, G697, G698, G699, G700, G701, G702, G703, G704, G705, G706, G707, G708, G709, G710, G711, G712, G713, G714, G715, G716, G717, G718, G719, G720, G721, G722, G723, G724, G725, G726, G727, G728, G729, G730, G731, G732, G733, G734, G735, G736, G737, G738, G739, G740, G741, G742, G743, G744, G745, G746, G747, G748, G749, G750, G751, G752, G753, G754, G755, G756, G757, G758, G759, G760, G761, G762, G763, G764, G765, G766, G767, G768, G769, G770, G771, G772, G773, G774, G775, G776, G777, G778, G779, G780, G781, G782, G783, G784, G785, G786, G787, G788, G789, G790, G791, G792, G793, G794, G795, G796, G797, G798, G799, G800, G801, G802, G803, G804, G805, G806, G807, G808, G809, G810, G811, G812, G813, G814, G815, G816, G817, G818, G819, G820, G821, G822, G823, G824, G825, G826, G827, G828, G829, G830, G831, G832, G833, G834, G835, G836, G837, G838, G839, G840, G841, G842, G843, G844, G845, G846, G847, G848, G849, G850, G851, G852, G853, G854, G855, G856, G857, G858, G859, G860, G861, G862, G863, G864, G865, G866, G867, G868, G869, G870, G871, G872, G873, G874, G875, G876, G877, G878, G879, G880, G881, G882, G883, G884, G885, G886, G887, G888, G889, G890, G891, G892, G893, G894, G895, G896, G897, G898, G899, G900, G901, G902, G903, G904, G905, G906, G907, G908, G909, G910, G911, G912, G913, G914, G915, G916, G917, G918, G919, G920, G921, G923, G925, G927, G928, G930, G931, G932, G933, G934, G935, G936, G937, G938, G939, G940, G941, G942, G943, G944, G945, G946, G947, G949, G950, G953, G954, G955, G956, G958, G959, G960, G961, G962, G963, G964, G965, G966, G967, G968, G969, G970, G971, G972, G973, G974, G975, G976, G977, G978, G979, G980, G981, G982, G983, G984, G985, G986, G987, G988, G989, G990, G991, G992, G993, G994, G995, G996, G997, G998, G999, G1000, G1001, G1002, G1003, G1004, G1005, G1006, G1007, G1008, G1009, G1010, G1011, G1012, G1013, G1014, G1015, G1016, G1017, G1018, G1019, G1020, G1021, G1022, G1023, G1024, G1025, G1026, G1027, G1028, G1029, G1030, G1031, G1033, G1034, G1035, G1036, G1037, G1038, G1039, G1040, G1041, G1042, G1043, G1044, G1045, G1046, G1047, G1048, G1049, G1050, G1051, G1052, G1053, G1054, G1055, G1056, G1057, G1058, G1059, G1060, G1061, G1062, G1063, G1064, G1065, G1066, G1067, G1068, G1069, G1070, G1071, G1072, G1073, G1074, G1075, G1076, G1077, G1078, G1079, G1080, G1081, G1082, G1083, G1084, G1085, G1086, G1088, G1089, G1090, G1091, G1092, G1093, G1094, G1095, G1096, G1097, G1098, G1099, G1100, G1101, G1102, G1103, G1104, G1105, G1106, G1107, G1108, G1109, G1110, G1111, G1112, G1113, G1114, G1115, G1116, G1117, G1118, G1119, G1120, G1121, G1122, G1123, G1124, G1125, G1126, G1128, G1129, G1130, G1131, G1132, G1133, G1134, G1135, G1136, G1137, G1138, G1140, G1141, G1142, G1143, G1144, G1145, G1146, G1147, G1148, G1149, G1150, G1151, G1152, G1153, G1154, G1155, G1156, G1157, G1158, G1159, G1160, G1161, G1162, G1163, G1164, G1165, G1166, G1167, G1168, G1169, G1170, G1171, G1172, G1173, G1174, G1175, G1176, G1177, G1178, G1179, G1180, G1181, G1182, G1183, G1184, G1185, G1186, G1187, G1188, G1189, G1190, G1191, G1192, G1193, G1194, G1195, G1196, G1197, G1198, G1199, G1200, G1201, G1202, G1203, G1204, G1205, G1206, G1207, G1208, G1209, G1210, G1211, G1212, G1213, G1214, G1215, G1216, G501, G502, G503, G504, G505, G506, G507, G508, G509, G510. Standing by for next invariant or gate slot.",
       "claimedItems": [
         {
           "id": "Goal 4 G1",
@@ -8641,68 +8641,474 @@
           "id": "Goal 4 G1149",
           "summary": "Probstat inference binary reference calculations invariants (`src/topic-problem-probstat-inference-binary-reference-calculations.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G1150",
           "summary": "Probstat inference bootstrap calculations invariants (`src/topic-problem-probstat-inference-bootstrap-calculations.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G1151",
           "summary": "Probstat inference calculate invariants (`src/topic-problem-probstat-inference-calculate.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G1152",
           "summary": "Probstat inference canonical validator invariants (`src/topic-problem-probstat-inference-canonical-validator.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G1153",
           "summary": "Probstat inference checks invariants (`src/topic-problem-probstat-inference-checks.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G1154",
           "summary": "Probstat inference design invariants (`src/topic-problem-probstat-inference-design.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G1155",
           "summary": "Probstat inference elementary invariants (`src/topic-problem-probstat-inference-elementary.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G1156",
           "summary": "Probstat inference enumeration invariants (`src/topic-problem-probstat-inference-enumeration.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G1157",
           "summary": "Probstat inference estimation invariants (`src/topic-problem-probstat-inference-estimation.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G1158",
           "summary": "Probstat inference estimator calculations invariants (`src/topic-problem-probstat-inference-estimator-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1159",
+          "summary": "Probstat inference exact arithmetic invariants (`src/topic-problem-probstat-inference-exact.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1160",
+          "summary": "Probstat inference expression types invariants (`src/topic-problem-probstat-inference-expression-types.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1161",
+          "summary": "Probstat inference finite observed calculations invariants (`src/topic-problem-probstat-inference-finite-observed-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1162",
+          "summary": "Probstat inference finite plan calculations invariants (`src/topic-problem-probstat-inference-finite-plan-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1163",
+          "summary": "Probstat inference finite proofs invariants (`src/topic-problem-probstat-inference-finite.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1164",
+          "summary": "Probstat inference normal calculations invariants (`src/topic-problem-probstat-inference-normal-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1165",
+          "summary": "Probstat inference normal proofs invariants (`src/topic-problem-probstat-inference-normal.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1166",
+          "summary": "Probstat inference Pearson CF invariants (`src/topic-problem-probstat-inference-Pearson-CF.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1167",
+          "summary": "Probstat inference Pearson proofs invariants (`src/topic-problem-probstat-inference-Pearson.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1168",
+          "summary": "Probstat inference positive law invariants (`src/topic-problem-probstat-inference-positive-law.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1169",
+          "summary": "Probstat inference regression calculations invariants (`src/topic-problem-probstat-inference-regression-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1170",
+          "summary": "Probstat inference regression proofs invariants (`src/topic-problem-probstat-inference-regression.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1171",
+          "summary": "Probstat inference schema parser invariants (`src/topic-problem-probstat-inference-schema-parser.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1172",
+          "summary": "Probstat inference source validator invariants (`src/topic-problem-probstat-inference-source.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1173",
+          "summary": "Probstat inference square law invariants (`src/topic-problem-probstat-inference-square-law.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1174",
+          "summary": "Probstat inference variances & ANOVA calculations invariants (`src/topic-problem-probstat-inference-variances-anova-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1175",
+          "summary": "Probstat inference variances & ANOVA proofs invariants (`src/topic-problem-probstat-inference-variances-anova.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1176",
+          "summary": "Probstat joint calculations invariants (`src/topic-problem-probstat-joint-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1177",
+          "summary": "Probstat joint checks invariants (`src/topic-problem-probstat-joint-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1178",
+          "summary": "Probstat joint constructors invariants (`src/topic-problem-probstat-joint-constructors.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1179",
+          "summary": "Probstat joint exact arithmetic invariants (`src/topic-problem-probstat-joint-exact.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1180",
+          "summary": "Probstat joint merged invariants (`src/topic-problem-probstat-joint-merged.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1181",
+          "summary": "Probstat joint ordinary invariants (`src/topic-problem-probstat-joint-ordinary.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1182",
+          "summary": "Probstat joint schemas invariants (`src/topic-problem-probstat-joint-schemas.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1183",
+          "summary": "Probstat joint semantic invariants (`src/topic-problem-probstat-joint-semantic.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1184",
+          "summary": "Probstat joint special invariants (`src/topic-problem-probstat-joint-special.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1185",
+          "summary": "Probstat model checks invariants (`src/topic-problem-probstat-model-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1186",
+          "summary": "Probstat proof utilities invariants (`src/topic-problem-probstat-proof.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1187",
+          "summary": "Probstat random checks invariants (`src/topic-problem-probstat-random-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1188",
+          "summary": "Probstat random utils invariants (`src/topic-problem-probstat-random-utils.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1189",
+          "summary": "Probstat rational arithmetic invariants (`src/topic-problem-probstat-rational.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1190",
+          "summary": "Probstat regression calculate invariants (`src/topic-problem-probstat-regression-calculate.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1191",
+          "summary": "Probstat regression checks invariants (`src/topic-problem-probstat-regression-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1192",
+          "summary": "Probstat regression correlation inference invariants (`src/topic-problem-probstat-regression-correlation-inference.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1193",
+          "summary": "Probstat regression error variance invariants (`src/topic-problem-probstat-regression-error-variance.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1194",
+          "summary": "Probstat regression estimator properties invariants (`src/topic-problem-probstat-regression-estimator-properties.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1195",
+          "summary": "Probstat regression mean response invariants (`src/topic-problem-probstat-regression-mean-response.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1196",
+          "summary": "Probstat regression multiple regression invariants (`src/topic-problem-probstat-regression-multiple-regression.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1197",
+          "summary": "Probstat regression prediction interval invariants (`src/topic-problem-probstat-regression-prediction-interval.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1198",
+          "summary": "Probstat regression ANOVA invariants (`src/topic-problem-probstat-regression-regression-anova.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1199",
+          "summary": "Probstat regression MLE invariants (`src/topic-problem-probstat-regression-regression-mle.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1200",
+          "summary": "Probstat regression slope inference invariants (`src/topic-problem-probstat-regression-slope-inference.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1201",
+          "summary": "Probstat regression Student-two invariants (`src/topic-problem-probstat-regression-student-two.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1202",
+          "summary": "Probstat summary checks invariants (`src/topic-problem-probstat-summary-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1203",
+          "summary": "Probstat universal formats invariants (`src/topic-problem-probstat-universal-formats.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1204",
+          "summary": "Probstat utils invariants (`src/topic-problem-probstat-utils.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1205",
+          "summary": "MathML foundation backprop laws invariants (`src/topic-problem-mathml-foundation-backprop-laws.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1206",
+          "summary": "MathML foundation backprop invariants (`src/topic-problem-mathml-foundation-backprop.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1207",
+          "summary": "MathML foundation calculate invariants (`src/topic-problem-mathml-foundation-calculate.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1208",
+          "summary": "MathML foundation checks invariants (`src/topic-problem-mathml-foundation-checks.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1209",
+          "summary": "MathML foundation core invariants (`src/topic-problem-mathml-foundation-core.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1210",
+          "summary": "MathML foundation features & dot invariants (`src/topic-problem-mathml-foundation-features-dot.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1211",
+          "summary": "MathML foundation gradients invariants (`src/topic-problem-mathml-foundation-gradients.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1212",
+          "summary": "MathML foundation Jacobians & autodiff laws invariants (`src/topic-problem-mathml-foundation-jacobians-autodiff-laws.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1213",
+          "summary": "MathML foundation Jacobians & autodiff invariants (`src/topic-problem-mathml-foundation-jacobians-autodiff.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1214",
+          "summary": "MathML foundation matrix derivatives invariants (`src/topic-problem-mathml-foundation-matrix-derivatives.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1215",
+          "summary": "MathML foundation matrix norms invariants (`src/topic-problem-mathml-foundation-matrix-norms.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1216",
+          "summary": "MathML foundation norm laws invariants (`src/topic-problem-mathml-foundation-norm-laws.mjs`)",
           "prNumber": null,
           "status": "Unstarted (Backlog)",
           "risk": "High"
@@ -10285,6 +10691,70 @@
   ],
   "previousPRs": [
     {
+      "number": 741,
+      "title": "Magic Square guards: missing parts and taps off the buttons (Goal 3)",
+      "headRefName": "goal3-magic-square-guards",
+      "mergedAt": "2026-12-13T16:58:50Z",
+      "mergedAtCST": "2026-12-13 10:58 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/741",
+      "agent": "claude",
+      "explanation": "A statement sweep deletes each statement in initMagicSquare and runs test/magic-square-page.test.mjs. Before this PR, 8 deletions passed the tests. Now 3 pass.",
+      "highlights": [
+        "A statement sweep deletes each statement in initMagicSquare and runs test/magic-square-page.test.mjs. Before this PR, 8 deletions passed the tests. Now 3 pass.",
+        "A page without the game, or without the grid, the pad, the status line or the note box, stays empty, and taps do not throw.",
+        "Without the other diagonal, the total or the New button, the game still deals and plays. A pick with no square to focus does not throw.",
+        "A tap that is not on an element, or that is between the buttons, changes nothing."
+      ]
+    },
+    {
+      "number": 740,
+      "title": "Math graph draws a frame only when something changed (Explore idle CPU 75x lower with reduced motion) (Goal 1)",
+      "headRefName": "goal1-graph-render-on-change",
+      "mergedAt": "2026-12-13T16:53:07Z",
+      "mergedAtCST": "2026-12-13 10:53 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/740",
+      "agent": "claude",
+      "explanation": "A runtime profile of 8 pages found one outlier: Explore. Its three.js loop (setAnimationLoop) draws about 60 frames a second for as long as the page is open, even when nothing moves. In 3 s of idle time it uses 3.1 s of main-thread work: one full CPU core.…",
+      "highlights": [
+        "A runtime profile of 8 pages found one outlier: Explore. Its three.js loop (setAnimationLoop) draws about 60 frames a second for as long as the page is open, even when nothing moves. In 3 s of idle time it uses 3.1 s of main-thread work: one full CPU core.…",
+        "scripts/vendor-math-graph.mjs applies 6 more anchored patches to the upstream viewer before it bundles it:",
+        "a frame is drawn when controls.update() reports camera movement (auto-rotation, damping);",
+        "a frame is drawn for 1.5 s after any input, a selection, a shape change, a resize, or each frame of a flight."
+      ]
+    },
+    {
+      "number": 739,
+      "title": "One fake storage for client tests: 15 copies in 12 files become memoryStorage (Goal 2)",
+      "headRefName": "goal2-test-storage-fake",
+      "mergedAt": "2026-12-13T16:35:19Z",
+      "mergedAtCST": "2026-12-13 10:35 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/739",
+      "agent": "claude",
+      "explanation": "12 client test files carried 15 copies of the same fake localStorage. 7 of the copies hid their keys (key: () => null, length: 0), so code that lists storage keys saw an empty store.",
+      "highlights": [
+        "12 client test files carried 15 copies of the same fake localStorage. 7 of the copies hid their keys (key: () => null, length: 0), so code that lists storage keys saw an empty store.",
+        "New test/support/storage.mjs with memoryStorage(map). It keeps strings in a Map and lists its keys, like a browser.",
+        "The 12 files use it. 96 lines are removed and 27 are added, plus the 11-line helper.",
+        "merge-write.test.mjs keeps its own fake, because its setItem throws a quota error on purpose."
+      ]
+    },
+    {
+      "number": 738,
+      "title": "Test speed: prune the magic square search, read the gem board once, fewer recatch picks (Goal 1)",
+      "headRefName": "goal1-test-speed",
+      "mergedAt": "2026-12-13T16:30:01Z",
+      "mergedAtCST": "2026-12-13 10:30 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/738",
+      "agent": "claude",
+      "explanation": "I timed each of the 150 test files. Five of the six slowest are page tests. Three of them did more work than their checks need.",
+      "highlights": [
+        "I timed each of the 150 test files. Five of the six slowest are page tests. Three of them did more work than their checks need.",
+        "test/magic-square-page.test.mjs: the search for a full square with a repeated number stops a branch when a complete line has the wrong sum. 4.0 s to 0.1 s.",
+        "test/gem-page.test.mjs: the selection check reads the board HTML once per step, not twice for each of the 64 cells. 3.6 s to 1.5 s.",
+        "test/encounters-page.test.mjs: the recatch rate uses 1000 seeded picks, not 3000. 2.1 s to 0.85 s."
+      ]
+    },
+    {
       "number": 736,
       "title": "Load the latest version property; Find a card and guide statement sweep (Goal 3, Goal 4)",
       "headRefName": "goal4-encounter-guide-reload-sweep",
@@ -10698,70 +11168,6 @@
         "test/card-play.test.mjs: the many-days property also models the guess button:",
         "It toggles, it shows only before a catch, and a reload clears it.",
         "A catch made with it pressed is saved as a guess. The card shows the pending text after a reload."
-      ]
-    },
-    {
-      "number": 703,
-      "title": "Hint ladder model and hints in card play (Goal 3, Goal 4)",
-      "headRefName": "goal4-hint-ladder",
-      "mergedAt": "2026-12-13T11:58:57Z",
-      "mergedAtCST": "2026-12-13 05:58 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/703",
-      "agent": "claude",
-      "explanation": "initHintLadder in src/client/play.js had no Node test. This PR adds a model of it, and a property for hints in card play.",
-      "highlights": [
-        "initHintLadder in src/client/play.js had no Node test. This PR adds a model of it, and a property for hints in card play.",
-        "test/card-play.test.mjs:",
-        "Property (400 runs): the hint ladder shows hints one at a time and never past the last. It reports each reveal, counts what was used, turns off Next hint only at the last hint, and starts again on reset.",
-        "Property (200 runs): hints read before a catch record help and the most hints used in one visit, also across a reload at a random point. A hint after the catch changes nothing. A catch again without help clears the hints."
-      ]
-    },
-    {
-      "number": 701,
-      "title": "Card play over many days: refill, away, recatch days and gold with a fake clock (Goal 3, Goal 4)",
-      "headRefName": "goal4-play-days",
-      "mergedAt": "2026-12-13T11:52:09Z",
-      "mergedAtCST": "2026-12-13 05:52 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/701",
-      "agent": "claude",
-      "explanation": "test/card-play.test.mjs:",
-      "highlights": [
-        "test/card-play.test.mjs:",
-        "Property (500 random walks of up to 30 steps): hearts refill on a new day, and a card that ran away comes back the next day. Recatches follow their days (2, then 7, then 21). A recatch miss brings the card back tomorrow and costs no heart. A recatch pays 3…",
-        "An otherMiss step spends a heart as if on another card, so a recatch with no hearts left is reached.",
-        "Example: a due recatch opens with no hearts left, and also when the card was marked away today."
-      ]
-    },
-    {
-      "number": 700,
-      "title": "Class mode play and worked solution properties (Goal 3, Goal 4)",
-      "headRefName": "goal4-class-play",
-      "mergedAt": "2026-12-13T11:45:36Z",
-      "mergedAtCST": "2026-12-13 05:45 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/700",
-      "agent": "claude",
-      "explanation": "test/card-play.test.mjs:",
-      "highlights": [
-        "test/card-play.test.mjs:",
-        "Property: in class mode, for any order of play, no heart is lost, nothing goes away, and a wrong pick is crossed out while the other choices stay open. Help is recorded on the first catch, and no gold is paid (400 random sequences).",
-        "Turning class mode on opens a card that ran away today and hides a second-try offer.",
-        "Reading the worked solution holds an uncaught card until tomorrow without a heart. It does nothing in class mode or for a caught card."
-      ]
-    },
-    {
-      "number": 698,
-      "title": "Card play model property; a miss on a caught card no longer offers a second try that opens nothing (Goal 3, Goal 4)",
-      "headRefName": "goal4-card-play",
-      "mergedAt": "2026-12-13T11:39:48Z",
-      "mergedAtCST": "2026-12-13 05:39 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/698",
-      "agent": "claude",
-      "explanation": "initPlay in src/client/play.js runs card play, and no Node test ran it. I added a property that drives it with random play and compares it with a model of the rules. The property found a bug.",
-      "highlights": [
-        "initPlay in src/client/play.js runs card play, and no Node test ran it. I added a property that drives it with random play and compares it with a model of the rules. The property found a bug.",
-        "A learner catches a card with help and then replays it to raise the grade.",
-        "The learner picks a wrong answer. The game takes one heart and offers a second try (\"risk two hearts\").",
-        "The learner clicks the second try. No choice opens, because a caught card opens its choices only during a replay or a recatch."
       ]
     }
   ],
@@ -18105,69 +18511,475 @@
     {
       "id": "G1149",
       "title": "Probstat inference binary reference calculations invariants (`src/topic-problem-probstat-inference-binary-reference-calculations.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G1150",
       "title": "Probstat inference bootstrap calculations invariants (`src/topic-problem-probstat-inference-bootstrap-calculations.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G1151",
       "title": "Probstat inference calculate invariants (`src/topic-problem-probstat-inference-calculate.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G1152",
       "title": "Probstat inference canonical validator invariants (`src/topic-problem-probstat-inference-canonical-validator.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G1153",
       "title": "Probstat inference checks invariants (`src/topic-problem-probstat-inference-checks.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G1154",
       "title": "Probstat inference design invariants (`src/topic-problem-probstat-inference-design.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G1155",
       "title": "Probstat inference elementary invariants (`src/topic-problem-probstat-inference-elementary.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G1156",
       "title": "Probstat inference enumeration invariants (`src/topic-problem-probstat-inference-enumeration.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G1157",
       "title": "Probstat inference estimation invariants (`src/topic-problem-probstat-inference-estimation.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G1158",
       "title": "Probstat inference estimator calculations invariants (`src/topic-problem-probstat-inference-estimator-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1159",
+      "title": "Probstat inference exact arithmetic invariants (`src/topic-problem-probstat-inference-exact.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1160",
+      "title": "Probstat inference expression types invariants (`src/topic-problem-probstat-inference-expression-types.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1161",
+      "title": "Probstat inference finite observed calculations invariants (`src/topic-problem-probstat-inference-finite-observed-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1162",
+      "title": "Probstat inference finite plan calculations invariants (`src/topic-problem-probstat-inference-finite-plan-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1163",
+      "title": "Probstat inference finite proofs invariants (`src/topic-problem-probstat-inference-finite.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1164",
+      "title": "Probstat inference normal calculations invariants (`src/topic-problem-probstat-inference-normal-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1165",
+      "title": "Probstat inference normal proofs invariants (`src/topic-problem-probstat-inference-normal.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1166",
+      "title": "Probstat inference Pearson CF invariants (`src/topic-problem-probstat-inference-Pearson-CF.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1167",
+      "title": "Probstat inference Pearson proofs invariants (`src/topic-problem-probstat-inference-Pearson.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1168",
+      "title": "Probstat inference positive law invariants (`src/topic-problem-probstat-inference-positive-law.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1169",
+      "title": "Probstat inference regression calculations invariants (`src/topic-problem-probstat-inference-regression-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1170",
+      "title": "Probstat inference regression proofs invariants (`src/topic-problem-probstat-inference-regression.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1171",
+      "title": "Probstat inference schema parser invariants (`src/topic-problem-probstat-inference-schema-parser.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1172",
+      "title": "Probstat inference source validator invariants (`src/topic-problem-probstat-inference-source.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1173",
+      "title": "Probstat inference square law invariants (`src/topic-problem-probstat-inference-square-law.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1174",
+      "title": "Probstat inference variances & ANOVA calculations invariants (`src/topic-problem-probstat-inference-variances-anova-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1175",
+      "title": "Probstat inference variances & ANOVA proofs invariants (`src/topic-problem-probstat-inference-variances-anova.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1176",
+      "title": "Probstat joint calculations invariants (`src/topic-problem-probstat-joint-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1177",
+      "title": "Probstat joint checks invariants (`src/topic-problem-probstat-joint-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1178",
+      "title": "Probstat joint constructors invariants (`src/topic-problem-probstat-joint-constructors.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1179",
+      "title": "Probstat joint exact arithmetic invariants (`src/topic-problem-probstat-joint-exact.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1180",
+      "title": "Probstat joint merged invariants (`src/topic-problem-probstat-joint-merged.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1181",
+      "title": "Probstat joint ordinary invariants (`src/topic-problem-probstat-joint-ordinary.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1182",
+      "title": "Probstat joint schemas invariants (`src/topic-problem-probstat-joint-schemas.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1183",
+      "title": "Probstat joint semantic invariants (`src/topic-problem-probstat-joint-semantic.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1184",
+      "title": "Probstat joint special invariants (`src/topic-problem-probstat-joint-special.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1185",
+      "title": "Probstat model checks invariants (`src/topic-problem-probstat-model-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1186",
+      "title": "Probstat proof utilities invariants (`src/topic-problem-probstat-proof.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1187",
+      "title": "Probstat random checks invariants (`src/topic-problem-probstat-random-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1188",
+      "title": "Probstat random utils invariants (`src/topic-problem-probstat-random-utils.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1189",
+      "title": "Probstat rational arithmetic invariants (`src/topic-problem-probstat-rational.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1190",
+      "title": "Probstat regression calculate invariants (`src/topic-problem-probstat-regression-calculate.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1191",
+      "title": "Probstat regression checks invariants (`src/topic-problem-probstat-regression-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1192",
+      "title": "Probstat regression correlation inference invariants (`src/topic-problem-probstat-regression-correlation-inference.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1193",
+      "title": "Probstat regression error variance invariants (`src/topic-problem-probstat-regression-error-variance.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1194",
+      "title": "Probstat regression estimator properties invariants (`src/topic-problem-probstat-regression-estimator-properties.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1195",
+      "title": "Probstat regression mean response invariants (`src/topic-problem-probstat-regression-mean-response.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1196",
+      "title": "Probstat regression multiple regression invariants (`src/topic-problem-probstat-regression-multiple-regression.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1197",
+      "title": "Probstat regression prediction interval invariants (`src/topic-problem-probstat-regression-prediction-interval.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1198",
+      "title": "Probstat regression ANOVA invariants (`src/topic-problem-probstat-regression-regression-anova.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1199",
+      "title": "Probstat regression MLE invariants (`src/topic-problem-probstat-regression-regression-mle.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1200",
+      "title": "Probstat regression slope inference invariants (`src/topic-problem-probstat-regression-slope-inference.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1201",
+      "title": "Probstat regression Student-two invariants (`src/topic-problem-probstat-regression-student-two.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1202",
+      "title": "Probstat summary checks invariants (`src/topic-problem-probstat-summary-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1203",
+      "title": "Probstat universal formats invariants (`src/topic-problem-probstat-universal-formats.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1204",
+      "title": "Probstat utils invariants (`src/topic-problem-probstat-utils.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1205",
+      "title": "MathML foundation backprop laws invariants (`src/topic-problem-mathml-foundation-backprop-laws.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1206",
+      "title": "MathML foundation backprop invariants (`src/topic-problem-mathml-foundation-backprop.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1207",
+      "title": "MathML foundation calculate invariants (`src/topic-problem-mathml-foundation-calculate.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1208",
+      "title": "MathML foundation checks invariants (`src/topic-problem-mathml-foundation-checks.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1209",
+      "title": "MathML foundation core invariants (`src/topic-problem-mathml-foundation-core.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1210",
+      "title": "MathML foundation features & dot invariants (`src/topic-problem-mathml-foundation-features-dot.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1211",
+      "title": "MathML foundation gradients invariants (`src/topic-problem-mathml-foundation-gradients.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1212",
+      "title": "MathML foundation Jacobians & autodiff laws invariants (`src/topic-problem-mathml-foundation-jacobians-autodiff-laws.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1213",
+      "title": "MathML foundation Jacobians & autodiff invariants (`src/topic-problem-mathml-foundation-jacobians-autodiff.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1214",
+      "title": "MathML foundation matrix derivatives invariants (`src/topic-problem-mathml-foundation-matrix-derivatives.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1215",
+      "title": "MathML foundation matrix norms invariants (`src/topic-problem-mathml-foundation-matrix-norms.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1216",
+      "title": "MathML foundation norm laws invariants (`src/topic-problem-mathml-foundation-norm-laws.mjs`)",
       "status": "Unstarted (Backlog)",
       "risk": "High",
       "prNumber": null
