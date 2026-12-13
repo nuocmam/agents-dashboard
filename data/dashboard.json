@@ -1,34 +1,43 @@
 {
   "repo": "nuocmam/interesting-math-67",
   "repoUrl": "https://github.com/nuocmam/interesting-math-67",
-  "lastUpdatedISO": "2026-12-13T12:12:01.686Z",
-  "lastUpdatedCST": "2026-12-13 06:12 CST",
+  "lastUpdatedISO": "2026-12-13T13:11:31.962Z",
+  "lastUpdatedCST": "2026-12-13 07:11 CST",
   "mainHead": {
-    "sha": "0f1e4a133e",
-    "timeCST": "2026-12-13 06:09 CST",
-    "subject": "Easier-card offer property in card play (Goal 3, Goal 4) (#707)"
+    "sha": "a894872ee5",
+    "timeCST": "2026-12-13 07:06 CST",
+    "subject": "Make 24 page property: model of picks, operations, undo and solves (Goal 3, Goal 4) (#714)"
   },
   "summary": {
     "totalOpenPRs": 100,
     "workerOpenPRs": 99,
     "queuedForGates": 99,
     "recentMergesTracked": 30,
-    "activeGateHolder": "free"
+    "activeGateHolder": "claude"
   },
   "gateSlot": {
-    "held": false,
-    "active": null,
+    "held": true,
+    "active": {
+      "agent": "claude",
+      "prNumber": 715,
+      "prTitle": "Fifteen page property: slides, count line, solve and the 14-15 board (Goal 3, Goal 4)",
+      "prUrl": "https://github.com/nuocmam/interesting-math-67/pull/715",
+      "branch": "goal4-fifteen-page",
+      "commit": "c060a1401",
+      "sinceCST": "2026-12-13 07:09 CST",
+      "stage": "Holding the exclusive gate slot for PR #715 (Fifteen page property: slides, count line, solve and the 14-15 board (Goal 3, Goal 4)) since 2026-12-13 07:09 CST. 1 open PRs through #715. Backlog 18 (diff-aware explainer skip, 7 tests passing) is ready to open once this gate run finishes."
+    },
     "queue": [
       {
         "position": 1,
-        "prNumber": 451,
-        "title": "Prove hint-ladder progression and reset invariants (Goal 4 G28)",
-        "branch": "neon/g28-hint-ladder-invariants",
-        "agent": "neon",
-        "isDraft": true,
-        "url": "https://github.com/nuocmam/interesting-math-67/pull/451",
-        "role": "queued",
-        "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
+        "prNumber": 715,
+        "title": "Fifteen page property: slides, count line, solve and the 14-15 board (Goal 3, Goal 4)",
+        "branch": "goal4-fifteen-page",
+        "agent": "claude",
+        "isDraft": false,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/715",
+        "role": "active",
+        "statusText": "Holding slot since 2026-12-13 07:09 CST"
       },
       {
         "position": 2,
@@ -1119,7 +1128,7 @@
       "status": "Queued Next (#405 Retry)",
       "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "PR #405 hit two explainers-gate timeouts overnight (all other gates passed; left open as draft). Waiting to retry #405 in the gate slot.",
+      "currentTask": "PR #405 hit two explainers-gate timeouts overnight (all other gates passed; left open as draft). Queued next after #715 releases the gate slot.",
       "claimedItems": [
         {
           "id": "Goal 2 Pruning Backlog",
@@ -1181,11 +1190,17 @@
       "name": "Claude",
       "focus": "Phase 2 Feedback Loops, Phase 3 Card Checks & Gate Tooling",
       "accent": "indigo",
-      "status": "Watching Gate Slot",
-      "statusTone": "waiting",
+      "status": "Running Full Gates",
+      "statusTone": "active",
       "sessionActive": true,
-      "currentTask": "Managing 0 open Phase 2 & Phase 3 PRs (up to #?) queued for full gates.",
+      "currentTask": "Holding the exclusive gate slot for PR #715 (Fifteen page property: slides, count line, solve and the 14-15 board (Goal 3, Goal 4)) since 2026-12-13 07:09 CST. 1 open PRs through #715. Backlog 18 (diff-aware explainer skip, 7 tests passing) is ready to open once this gate run finishes.",
       "claimedItems": [
+        {
+          "id": "goal4-fifteen-page",
+          "summary": "Fifteen page property: slides, count line, solve and the 14-15 board (Goal 3, Goal 4)",
+          "prNumber": 715,
+          "status": "Holding gate slot"
+        },
         {
           "id": "phase2-explainer-skip",
           "summary": "Backlog 18 (Goal 1 speed): skip explainers gate when built explainers, verifier, src/ and vendor/ are byte-identical to main (7 tests pass)",
@@ -1193,8 +1208,120 @@
           "status": "Ready locally — opens after #403"
         }
       ],
-      "openPRs": [],
+      "openPRs": [
+        {
+          "number": 715,
+          "title": "Fifteen page property: slides, count line, solve and the 14-15 board (Goal 3, Goal 4)",
+          "headRefName": "goal4-fifteen-page",
+          "isDraft": false,
+          "createdAtCST": "2026-12-13 07:09 CST",
+          "updatedAtCST": "2026-12-13 07:09 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/715",
+          "agent": "claude",
+          "superseded": false
+        }
+      ],
       "recentMerges": [
+        {
+          "number": 714,
+          "title": "Make 24 page property: model of picks, operations, undo and solves (Goal 3, Goal 4)",
+          "headRefName": "goal4-make24-page",
+          "mergedAt": "2026-12-13T13:06:01Z",
+          "mergedAtCST": "2026-12-13 07:06 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/714",
+          "agent": "claude",
+          "explanation": "initMake24 in src/client/make24.js had no Node test. Only its pure helpers had tests.",
+          "highlights": [
+            "initMake24 in src/client/make24.js had no Node test. Only its pure helpers had tests.",
+            "New test/make24-page.test.mjs. It runs the built bundle on a fake page with a seeded game:",
+            "Property (300 runs): for any taps on tiles and operations, undo, reset, new numbers and show a way, the page matches a model. The model checks the tiles, the picked tile, the pressed operation, the undo button, the way box and the status text.",
+            "Example: a search plays two real solves. The count says \"one solved\", then \"2 solved\"."
+          ]
+        },
+        {
+          "number": 713,
+          "title": "Balance page property: level pans, model state, solve and level cap (Goal 3, Goal 4)",
+          "headRefName": "goal4-balance-page",
+          "mergedAt": "2026-12-13T12:41:36Z",
+          "mergedAtCST": "2026-12-13 06:41 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/713",
+          "agent": "claude",
+          "explanation": "initBalance in src/client/balance.js had no Node test. Only its pure helpers had tests.",
+          "highlights": [
+            "initBalance in src/client/balance.js had no Node test. Only its pure helpers had tests.",
+            "New test/balance-page.test.mjs. It runs the built bundle on a fake page with a seeded game, so the test can replay the same deals with balDeal:",
+            "Property (300 runs): for any moves (take ones, take x boxes, split, reset, next) with any count, the pans stay level at the dealt x. The equation, the log, the pans and their labels match a model. A solve reports the dealt x and shows Next. A move after a s…",
+            "Example: solving deal after deal raises the level by one each time and stops at 3."
+          ]
+        },
+        {
+          "number": 712,
+          "title": "Progress page property: type rows, score, place counts, grades and hearts (Goal 3, Goal 4)",
+          "headRefName": "goal4-progress-page",
+          "mergedAt": "2026-12-13T12:34:43Z",
+          "mergedAtCST": "2026-12-13 06:34 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/712",
+          "agent": "claude",
+          "explanation": "initProgressPage and fillPlace in src/client/progress.js had no Node test.",
+          "highlights": [
+            "initProgressPage and fillPlace in src/client/progress.js had no Node test.",
+            "test/card-play.test.mjs: property (300 runs). Random progress over three type rows, with 10 kinds of saved card (new, seen, caught, caught with help, away today, away on an earlier day, due, shining, pending guess, and a guess on an uncaught card). The page…",
+            "each type's done count and bar width;",
+            "the score (caught, seen, helped);"
+          ]
+        },
+        {
+          "number": 711,
+          "title": "Swipe, arrow keys and progress reset properties (Goal 3, Goal 4)",
+          "headRefName": "goal4-swipe-reset",
+          "mergedAt": "2026-12-13T12:28:01Z",
+          "mergedAtCST": "2026-12-13 06:28 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/711",
+          "agent": "claude",
+          "explanation": "initSwipe and initReset in src/client/play.js had no Node test.",
+          "highlights": [
+            "initSwipe and initReset in src/client/play.js had no Node test.",
+            "test/card-play.test.mjs:",
+            "Property (400 runs): a swipe goes to the next or previous card only when it is at least 60 px long and mostly sideways (at least 1.5 times its height), and only when that card exists.",
+            "Property (400 runs): the arrow keys go to the next or previous card. They do nothing with a modifier key, after another handler, while typing, or on a button or summary."
+          ]
+        },
+        {
+          "number": 710,
+          "title": "Card page across tabs: a storage event redraws to match a fresh load (Goal 3, Goal 4)",
+          "headRefName": "goal4-card-tabs",
+          "mergedAt": "2026-12-13T12:21:27Z",
+          "mergedAtCST": "2026-12-13 06:21 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/710",
+          "agent": "claude",
+          "explanation": "A card page listens for storage events from other tabs. No Node test ran that listener.",
+          "highlights": [
+            "A card page listens for storage events from other tabs. No Node test ran that listener.",
+            "test/card-play.test.mjs:",
+            "Property (300 runs): two tabs share one store. Tab A plays at random, and tab B gets a storage event for each key that changed. After a progress or hearts change, tab B shows what a fresh load shows: open choices, hearts, the status line, the answer, the gu…",
+            "Example: when another tab clears storage, a tab showing a caught card opens it again."
+          ]
+        },
+        {
+          "number": 709,
+          "title": "First idea box model in card play (Goal 3, Goal 4)",
+          "headRefName": "goal4-first-idea",
+          "mergedAt": "2026-12-13T12:16:16Z",
+          "mergedAtCST": "2026-12-13 06:16 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/709",
+          "agent": "claude",
+          "explanation": "The first idea box on a card had no Node test.",
+          "highlights": [
+            "The first idea box on a card had no Node test.",
+            "test/card-play.test.mjs:",
+            "Property (300 runs): the box keeps what was typed, up to 500 characters, and deletes a blank idea. After a reload it shows the saved idea and opens. It hides after a catch, except in a replay, and the caught card shows the idea back.",
+            "Example: a stored idea longer than 500 characters shows only its first 500."
+          ]
+        },
         {
           "number": 707,
           "title": "Easier-card offer property in card play (Goal 3, Goal 4)",
@@ -1226,102 +1353,6 @@
             "It toggles, it shows only before a catch, and a reload clears it.",
             "A catch made with it pressed is saved as a guess. The card shows the pending text after a reload."
           ]
-        },
-        {
-          "number": 703,
-          "title": "Hint ladder model and hints in card play (Goal 3, Goal 4)",
-          "headRefName": "goal4-hint-ladder",
-          "mergedAt": "2026-12-13T11:58:57Z",
-          "mergedAtCST": "2026-12-13 05:58 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/703",
-          "agent": "claude",
-          "explanation": "initHintLadder in src/client/play.js had no Node test. This PR adds a model of it, and a property for hints in card play.",
-          "highlights": [
-            "initHintLadder in src/client/play.js had no Node test. This PR adds a model of it, and a property for hints in card play.",
-            "test/card-play.test.mjs:",
-            "Property (400 runs): the hint ladder shows hints one at a time and never past the last. It reports each reveal, counts what was used, turns off Next hint only at the last hint, and starts again on reset.",
-            "Property (200 runs): hints read before a catch record help and the most hints used in one visit, also across a reload at a random point. A hint after the catch changes nothing. A catch again without help clears the hints."
-          ]
-        },
-        {
-          "number": 701,
-          "title": "Card play over many days: refill, away, recatch days and gold with a fake clock (Goal 3, Goal 4)",
-          "headRefName": "goal4-play-days",
-          "mergedAt": "2026-12-13T11:52:09Z",
-          "mergedAtCST": "2026-12-13 05:52 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/701",
-          "agent": "claude",
-          "explanation": "test/card-play.test.mjs:",
-          "highlights": [
-            "test/card-play.test.mjs:",
-            "Property (500 random walks of up to 30 steps): hearts refill on a new day, and a card that ran away comes back the next day. Recatches follow their days (2, then 7, then 21). A recatch miss brings the card back tomorrow and costs no heart. A recatch pays 3…",
-            "An otherMiss step spends a heart as if on another card, so a recatch with no hearts left is reached.",
-            "Example: a due recatch opens with no hearts left, and also when the card was marked away today."
-          ]
-        },
-        {
-          "number": 700,
-          "title": "Class mode play and worked solution properties (Goal 3, Goal 4)",
-          "headRefName": "goal4-class-play",
-          "mergedAt": "2026-12-13T11:45:36Z",
-          "mergedAtCST": "2026-12-13 05:45 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/700",
-          "agent": "claude",
-          "explanation": "test/card-play.test.mjs:",
-          "highlights": [
-            "test/card-play.test.mjs:",
-            "Property: in class mode, for any order of play, no heart is lost, nothing goes away, and a wrong pick is crossed out while the other choices stay open. Help is recorded on the first catch, and no gold is paid (400 random sequences).",
-            "Turning class mode on opens a card that ran away today and hides a second-try offer.",
-            "Reading the worked solution holds an uncaught card until tomorrow without a heart. It does nothing in class mode or for a caught card."
-          ]
-        },
-        {
-          "number": 698,
-          "title": "Card play model property; a miss on a caught card no longer offers a second try that opens nothing (Goal 3, Goal 4)",
-          "headRefName": "goal4-card-play",
-          "mergedAt": "2026-12-13T11:39:48Z",
-          "mergedAtCST": "2026-12-13 05:39 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/698",
-          "agent": "claude",
-          "explanation": "initPlay in src/client/play.js runs card play, and no Node test ran it. I added a property that drives it with random play and compares it with a model of the rules. The property found a bug.",
-          "highlights": [
-            "initPlay in src/client/play.js runs card play, and no Node test ran it. I added a property that drives it with random play and compares it with a model of the rules. The property found a bug.",
-            "A learner catches a card with help and then replays it to raise the grade.",
-            "The learner picks a wrong answer. The game takes one heart and offers a second try (\"risk two hearts\").",
-            "The learner clicks the second try. No choice opens, because a caught card opens its choices only during a replay or a recatch."
-          ]
-        },
-        {
-          "number": 694,
-          "title": "Shop page tests: play, buy and gold-needed states, buy messages and focus, other-tab redraws and game seed (Goal 3)",
-          "headRefName": "goal3-shop-page",
-          "mergedAt": "2026-12-13T11:18:15Z",
-          "mergedAtCST": "2026-12-13 05:18 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/694",
-          "agent": "claude",
-          "explanation": "initShop in src/client/shop.js had no Node test. Only the browser drive used it. I changed 14 of its rules one at a time. All 14 passed every Node test.",
-          "highlights": [
-            "initShop in src/client/shop.js had no Node test. Only the browser drive used it. I changed 14 of its rules one at a time. All 14 passed every Node test.",
-            "New test/shop-page.test.mjs. It runs the real progress.js and shop.js over a fake shop page:",
-            "Property: each game shows exactly one of play, buy or the gold still needed, from the balance and what is owned (300 random shops).",
-            "A buy says the game is yours and moves focus to play. A refused buy says why and keeps focus."
-          ]
-        },
-        {
-          "number": 693,
-          "title": "Collection rules tests: Show all, empty text, type sort, saved view, recatch marks and unmet faces (Goal 3)",
-          "headRefName": "goal3-collection-rules",
-          "mergedAt": "2026-12-13T11:11:43Z",
-          "mergedAtCST": "2026-12-13 05:11 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/693",
-          "agent": "claude",
-          "explanation": "I changed 18 rules in src/client/collection.js one at a time and ran the 3 collection test files. 12 changes passed every test:",
-          "highlights": [
-            "I changed 18 rules in src/client/collection.js one at a time and ran the 3 collection test files. 12 changes passed every test:",
-            "The filter flag without the grade check, or without the status check.",
-            "The empty text without the first-card message.",
-            "The Show all button shown with no met cards, or shown with no filter on."
-          ]
         }
       ]
     },
@@ -1333,7 +1364,7 @@
       "status": "Standing By",
       "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "Completed Goal 4 invariants G1–G957 (99 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G55, G56, G57, G58, G59, G60, G61, G62, G63, G64, G65, G66, G67, G68, G69, G70, G71, G72, G73, G74, G75, G76, G77, G78, G79, G80, G81, G82, G83, G84, G85, G86, G87, G88, G89, G90, G91, G92, G93, G94, G95, G96, G97, G98, G99, G100, G101, G102, G103, G104, G105, G106, G107, G108, G109, G110, G111, G112, G113, G114, G115, G116, G117, G118, G119, G120, G121, G122, G123, G124, G128, G129, G139, G140, G141, G142, G143, G144, G145, G146, G147, G148, G149, G150, G151, G153, G154, G155, G156, G160, G162, G163, G164, G165, G166, G167, G169, G170, G173, G177, G179, G181, G182, G184, G186, G187, G188, G189, G190, G191, G192, G193, G195, G196, G197, G198, G199, G200, G201, G202, G204, G205, G206, G211, G212, G213, G214, G215, G216, G217, G218, G219, G220, G221, G222, G223, G224, G225, G226, G227, G228, G229, G230, G231, G232, G233, G234, G235, G236, G237, G238, G239, G240, G241, G242, G243, G244, G245, G246, G247, G248, G249, G250, G251, G252, G253, G254, G255, G256, G257, G258, G259, G260, G261, G262, G263, G264, G265, G266, G267, G268, G269, G270, G271, G272, G273, G274, G275, G276, G277, G278, G279, G280, G281, G282, G283, G284, G285, G286, G287, G288, G293, G294, G295, G296, G297, G298, G300, G301, G302, G303, G304, G305, G306, G307, G308, G309, G310, G311, G312, G313, G314, G315, G316, G317, G318, G319, G320, G321, G322, G323, G324, G325, G326, G327, G328, G329, G330, G331, G332, G333, G334, G335, G336, G337, G338, G339, G340, G341, G342, G343, G344, G345, G346, G347, G348, G349, G350, G351, G352, G353, G354, G355, G356, G357, G358, G359, G361, G362, G363, G364, G365, G366, G367, G368, G369, G370, G371, G372, G373, G375, G376, G377, G378, G379, G380, G381, G383, G384, G385, G386, G387, G388, G389, G390, G391, G392, G393, G394, G395, G396, G397, G398, G399, G400, G401, G402, G403, G404, G405, G407, G408, G409, G411, G412, G413, G414, G415, G416, G417, G419, G420, G421, G423, G424, G425, G428, G429, G431, G432, G433, G435, G436, G437, G438, G439, G440, G443, G444, G445, G446, G447, G448, G449, G450, G451, G452, G453, G454, G455, G456, G457, G458, G459, G460, G461, G462, G463, G464, G465, G466, G467, G468, G469, G470, G471, G472, G473, G474, G475, G476, G477, G478, G479, G480, G481, G484, G485, G489, G490, G491, G492, G493, G494, G495, G496, G497, G498, G499, G500, G601, G602, G603, G604, G605, G606, G607, G608, G609, G610, G611, G612, G613, G614, G615, G616, G617, G618, G619, G620, G621, G622, G627, G628, G629, G630, G631, G632, G634, G635, G636, G637, G638, G639, G640, G641, G642, G643, G644, G645, G646, G647, G648, G649, G650, G651, G652, G653, G654, G655, G656, G657, G658, G659, G660, G661, G662, G663, G664, G665, G666, G667, G668, G669, G670, G671, G672, G673, G674, G675, G676, G677, G678, G679, G680, G681, G682, G683, G684, G685, G686, G687, G688, G689, G690, G691, G692, G693, G694, G695, G696, G697, G698, G699, G700, G701, G702, G703, G704, G705, G706, G707, G708, G709, G710, G711, G712, G713, G714, G715, G716, G717, G718, G719, G720, G721, G722, G723, G724, G725, G726, G727, G728, G729, G730, G731, G732, G733, G734, G735, G736, G737, G738, G739, G740, G741, G742, G743, G744, G745, G746, G747, G748, G749, G750, G751, G752, G753, G754, G755, G756, G757, G758, G759, G760, G761, G762, G763, G764, G765, G766, G767, G768, G769, G770, G771, G772, G773, G774, G775, G776, G777, G778, G779, G780, G781, G782, G783, G784, G785, G786, G787, G788, G789, G790, G791, G792, G793, G794, G795, G796, G797, G798, G799, G800, G801, G802, G803, G804, G805, G806, G807, G808, G809, G810, G811, G812, G813, G814, G815, G816, G817, G818, G819, G820, G821, G822, G823, G824, G825, G826, G827, G828, G829, G830, G831, G832, G833, G834, G835, G836, G837, G838, G839, G840, G841, G842, G843, G844, G845, G846, G847, G848, G849, G850, G851, G852, G853, G854, G855, G856, G857, G858, G859, G860, G861, G862, G863, G864, G865, G866, G867, G868, G869, G870, G871, G872, G873, G874, G875, G876, G877, G878, G879, G880, G881, G882, G883, G884, G885, G886, G887, G888, G889, G890, G891, G892, G893, G894, G895, G896, G897, G898, G899, G900, G901, G902, G903, G904, G905, G906, G907, G908, G909, G910, G911, G912, G913, G914, G915, G916, G917, G918, G919, G920, G921, G923, G925, G927, G928, G930, G931, G932, G933, G934, G935, G936, G937, G938, G939, G940, G941, G942, G943, G944, G945, G946, G947, G949, G950, G953, G954, G955, G956, G958, G959, G960, G961, G962, G501, G502, G503, G504, G505, G506, G507, G508, G509, G510. Standing by for next invariant or gate slot.",
+      "currentTask": "Completed Goal 4 invariants G1–G957 (98 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G55, G56, G57, G58, G59, G60, G61, G62, G63, G64, G65, G66, G67, G68, G69, G70, G71, G72, G73, G74, G75, G76, G77, G78, G79, G80, G81, G82, G83, G84, G85, G86, G87, G88, G89, G90, G91, G92, G93, G94, G95, G96, G97, G98, G99, G100, G101, G102, G103, G104, G105, G106, G107, G108, G109, G110, G111, G112, G113, G114, G115, G116, G117, G118, G119, G120, G121, G122, G123, G124, G128, G129, G139, G140, G141, G142, G143, G144, G145, G146, G147, G148, G149, G150, G151, G153, G154, G155, G156, G160, G162, G163, G164, G165, G166, G167, G169, G170, G173, G177, G179, G181, G182, G184, G186, G187, G188, G189, G190, G191, G192, G193, G195, G196, G197, G198, G199, G200, G201, G202, G204, G205, G206, G211, G212, G213, G214, G215, G216, G217, G218, G219, G220, G221, G222, G223, G224, G225, G226, G227, G228, G229, G230, G231, G232, G233, G234, G235, G236, G237, G238, G239, G240, G241, G242, G243, G244, G245, G246, G247, G248, G249, G250, G251, G252, G253, G254, G255, G256, G257, G258, G259, G260, G261, G262, G263, G264, G265, G266, G267, G268, G269, G270, G271, G272, G273, G274, G275, G276, G277, G278, G279, G280, G281, G282, G283, G284, G285, G286, G287, G288, G293, G294, G295, G296, G297, G298, G300, G301, G302, G303, G304, G305, G306, G307, G308, G309, G310, G311, G312, G313, G314, G315, G316, G317, G318, G319, G320, G321, G322, G323, G324, G325, G326, G327, G328, G329, G330, G331, G332, G333, G334, G335, G336, G337, G338, G339, G340, G341, G342, G343, G344, G345, G346, G347, G348, G349, G350, G351, G352, G353, G354, G355, G356, G357, G358, G359, G361, G362, G363, G364, G365, G366, G367, G368, G369, G370, G371, G372, G373, G375, G376, G377, G378, G379, G380, G381, G383, G384, G385, G386, G387, G388, G389, G390, G391, G392, G393, G394, G395, G396, G397, G398, G399, G400, G401, G402, G403, G404, G405, G407, G408, G409, G411, G412, G413, G414, G415, G416, G417, G419, G420, G421, G423, G424, G425, G428, G429, G431, G432, G433, G435, G436, G437, G438, G439, G440, G443, G444, G445, G446, G447, G448, G449, G450, G451, G452, G453, G454, G455, G456, G457, G458, G459, G460, G461, G462, G463, G464, G465, G466, G467, G468, G469, G470, G471, G472, G473, G474, G475, G476, G477, G478, G479, G480, G481, G484, G485, G489, G490, G491, G492, G493, G494, G495, G496, G497, G498, G499, G500, G601, G602, G603, G604, G605, G606, G607, G608, G609, G610, G611, G612, G613, G614, G615, G616, G617, G618, G619, G620, G621, G622, G627, G628, G629, G630, G631, G632, G634, G635, G636, G637, G638, G639, G640, G641, G642, G643, G644, G645, G646, G647, G648, G649, G650, G651, G652, G653, G654, G655, G656, G657, G658, G659, G660, G661, G662, G663, G664, G665, G666, G667, G668, G669, G670, G671, G672, G673, G674, G675, G676, G677, G678, G679, G680, G681, G682, G683, G684, G685, G686, G687, G688, G689, G690, G691, G692, G693, G694, G695, G696, G697, G698, G699, G700, G701, G702, G703, G704, G705, G706, G707, G708, G709, G710, G711, G712, G713, G714, G715, G716, G717, G718, G719, G720, G721, G722, G723, G724, G725, G726, G727, G728, G729, G730, G731, G732, G733, G734, G735, G736, G737, G738, G739, G740, G741, G742, G743, G744, G745, G746, G747, G748, G749, G750, G751, G752, G753, G754, G755, G756, G757, G758, G759, G760, G761, G762, G763, G764, G765, G766, G767, G768, G769, G770, G771, G772, G773, G774, G775, G776, G777, G778, G779, G780, G781, G782, G783, G784, G785, G786, G787, G788, G789, G790, G791, G792, G793, G794, G795, G796, G797, G798, G799, G800, G801, G802, G803, G804, G805, G806, G807, G808, G809, G810, G811, G812, G813, G814, G815, G816, G817, G818, G819, G820, G821, G822, G823, G824, G825, G826, G827, G828, G829, G830, G831, G832, G833, G834, G835, G836, G837, G838, G839, G840, G841, G842, G843, G844, G845, G846, G847, G848, G849, G850, G851, G852, G853, G854, G855, G856, G857, G858, G859, G860, G861, G862, G863, G864, G865, G866, G867, G868, G869, G870, G871, G872, G873, G874, G875, G876, G877, G878, G879, G880, G881, G882, G883, G884, G885, G886, G887, G888, G889, G890, G891, G892, G893, G894, G895, G896, G897, G898, G899, G900, G901, G902, G903, G904, G905, G906, G907, G908, G909, G910, G911, G912, G913, G914, G915, G916, G917, G918, G919, G920, G921, G923, G925, G927, G928, G930, G931, G932, G933, G934, G935, G936, G937, G938, G939, G940, G941, G942, G943, G944, G945, G946, G947, G949, G950, G953, G954, G955, G956, G958, G959, G960, G961, G962, G963, G964, G965, G966, G967, G968, G969, G970, G971, G972, G973, G974, G975, G976, G977, G978, G979, G980, G981, G982, G983, G984, G985, G986, G987, G988, G989, G990, G991, G992, G993, G994, G995, G996, G997, G998, G999, G1000, G1001, G1002, G1003, G1004, G1005, G1006, G1007, G1008, G1009, G1010, G1011, G1012, G1013, G1014, G1015, G1016, G1017, G1018, G501, G502, G503, G504, G505, G506, G507, G508, G509, G510. Standing by for next invariant or gate slot.",
       "claimedItems": [
         {
           "id": "Goal 4 G1",
@@ -7338,33 +7369,425 @@
           "id": "Goal 4 G958",
           "summary": "Calculus2 series convergence check invariants (`src/topic-problem-calculus2-series-convergence-checks.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G959",
           "summary": "Calculus2 series test check invariants (`src/topic-problem-calculus2-series-test-checks.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G960",
           "summary": "Calculus2 strategy check invariants (`src/topic-problem-calculus2-strategy-checks.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G961",
           "summary": "Calculus2 Taylor check invariants (`src/topic-problem-calculus2-taylor-checks.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G962",
           "summary": "Calculus2 trig integral check invariants (`src/topic-problem-calculus2-trig-integral-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G963",
+          "summary": "Discrete complexity calculate invariants (`src/topic-problem-discrete-complexity-calculate.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G964",
+          "summary": "Discrete complexity checks invariants (`src/topic-problem-discrete-complexity-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G965",
+          "summary": "Discrete complexity core invariants (`src/topic-problem-discrete-complexity-core.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G966",
+          "summary": "Discrete complexity decision languages invariants (`src/topic-problem-discrete-complexity-decision-languages.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G967",
+          "summary": "Discrete complexity decision verification invariants (`src/topic-problem-discrete-complexity-decision-verification.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G968",
+          "summary": "Discrete complexity graph costs invariants (`src/topic-problem-discrete-complexity-graph-costs.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G969",
+          "summary": "Discrete complexity graph model invariants (`src/topic-problem-discrete-complexity-graph-model.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G970",
+          "summary": "Discrete counting basic invariants (`src/topic-problem-discrete-counting-basic.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G971",
+          "summary": "Discrete counting calculate invariants (`src/topic-problem-discrete-counting-calculate.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G972",
+          "summary": "Discrete counting checks invariants (`src/topic-problem-discrete-counting-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G973",
+          "summary": "Discrete counting complement/membership invariants (`src/topic-problem-discrete-counting-complement-membership.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G974",
+          "summary": "Discrete counting fields invariants (`src/topic-problem-discrete-counting-fields.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G975",
+          "summary": "Discrete counting finite families invariants (`src/topic-problem-discrete-counting-finite-families.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G976",
+          "summary": "Discrete counting identities/polynomials invariants (`src/topic-problem-discrete-counting-identities-polynomials.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G977",
+          "summary": "Discrete counting occupancy/IE invariants (`src/topic-problem-discrete-counting-occupancy-ie.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G978",
+          "summary": "Discrete counting permutation fibers invariants (`src/topic-problem-discrete-counting-permutation-fibers.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G979",
+          "summary": "Discrete counting recurrence source invariants (`src/topic-problem-discrete-counting-recurrence-source.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G980",
+          "summary": "Discrete counting recurrences invariants (`src/topic-problem-discrete-counting-recurrences.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G981",
+          "summary": "Discrete counting slots/branches invariants (`src/topic-problem-discrete-counting-slots-branches.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G982",
+          "summary": "Discrete counting subset/path/distribution invariants (`src/topic-problem-discrete-counting-subset-path-distribution.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G983",
+          "summary": "Discrete generating calculate invariants (`src/topic-problem-discrete-generating-calculate.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G984",
+          "summary": "Discrete generating checks invariants (`src/topic-problem-discrete-generating-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G985",
+          "summary": "Discrete generating coloring/embeddings invariants (`src/topic-problem-discrete-generating-coloring-embeddings.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G986",
+          "summary": "Discrete generating component kernel invariants (`src/topic-problem-discrete-generating-component-kernel.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G987",
+          "summary": "Discrete generating divide/Catalan invariants (`src/topic-problem-discrete-generating-divide-catalan.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G988",
+          "summary": "Discrete generating exact plane drawing invariants (`src/topic-problem-discrete-generating-exact-plane-drawing.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G989",
+          "summary": "Discrete generating formal GF invariants (`src/topic-problem-discrete-generating-formal-gf.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G990",
+          "summary": "Discrete generating graph plane kernel invariants (`src/topic-problem-discrete-generating-graph-plane-kernel.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G991",
+          "summary": "Discrete generating graph relations invariants (`src/topic-problem-discrete-generating-graph-relations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G992",
+          "summary": "Discrete generating graph route kernel invariants (`src/topic-problem-discrete-generating-graph-route-kernel.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G993",
+          "summary": "Discrete generating graph routes invariants (`src/topic-problem-discrete-generating-graph-routes.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G994",
+          "summary": "Discrete generating graph structure invariants (`src/topic-problem-discrete-generating-graph-structure.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G995",
+          "summary": "Discrete generating matching/Ramsey invariants (`src/topic-problem-discrete-generating-matching-ramsey.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G996",
+          "summary": "Discrete generating ordered trees invariants (`src/topic-problem-discrete-generating-ordered-trees.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G997",
+          "summary": "Discrete generating plane obstructions invariants (`src/topic-problem-discrete-generating-plane-obstructions.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G998",
+          "summary": "Discrete generating recurrence/EGF invariants (`src/topic-problem-discrete-generating-recurrence-egf.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G999",
+          "summary": "Discrete generating tours/traversals invariants (`src/topic-problem-discrete-generating-tours-traversals.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1000",
+          "summary": "Discrete generating tree properties invariants (`src/topic-problem-discrete-generating-tree-properties.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1001",
+          "summary": "Discrete generating unit expression invariants (`src/topic-problem-discrete-generating-unit-expression.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1002",
+          "summary": "Discrete number-logic calculate invariants (`src/topic-problem-discrete-number-logic-calculate.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1003",
+          "summary": "Discrete number-logic checks invariants (`src/topic-problem-discrete-number-logic-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1004",
+          "summary": "Discrete number-logic core invariants (`src/topic-problem-discrete-number-logic-core.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1005",
+          "summary": "Discrete number-logic Euclid/Bezout invariants (`src/topic-problem-discrete-number-logic-euclid-bezout.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1006",
+          "summary": "Discrete number-logic inverse/CRT invariants (`src/topic-problem-discrete-number-logic-inverse-congruence-crt.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1007",
+          "summary": "Discrete number-logic integer division invariants (`src/topic-problem-discrete-number-logic-integer-division.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1008",
+          "summary": "Discrete number-logic base words invariants (`src/topic-problem-discrete-number-logic-base-words.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1009",
+          "summary": "Discrete number-logic prime factorization invariants (`src/topic-problem-discrete-number-logic-prime-factorization.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1010",
+          "summary": "Discrete number-logic GCD/divisors invariants (`src/topic-problem-discrete-number-logic-gcd-divisors.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1011",
+          "summary": "Discrete number-logic Diophantine/multiples invariants (`src/topic-problem-discrete-number-logic-diophantine-multiples.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "Medium"
+        },
+        {
+          "id": "Goal 4 G1012",
+          "summary": "Discrete number-logic congruence ring invariants (`src/topic-problem-discrete-number-logic-congruence-ring.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1013",
+          "summary": "Discrete number-logic power/digit tests invariants (`src/topic-problem-discrete-number-logic-power-digit-tests.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1014",
+          "summary": "Discrete number-logic Fermat/totient/Euler invariants (`src/topic-problem-discrete-number-logic-fermat-totient-euler.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1015",
+          "summary": "Discrete number-logic checkdigit/hash/affine invariants (`src/topic-problem-discrete-number-logic-checkdigit-hash-affine.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1016",
+          "summary": "Discrete number-logic RSA educational invariants (`src/topic-problem-discrete-number-logic-rsa-educational.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1017",
+          "summary": "Discrete number-logic Huffman invariants (`src/topic-problem-discrete-number-logic-huffman.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G1018",
+          "summary": "Discrete number-logic spanning/MST invariants (`src/topic-problem-discrete-number-logic-spanning-mst.mjs`)",
           "prNumber": null,
           "status": "Unstarted (Backlog)",
           "risk": "High"
@@ -7447,7 +7870,7 @@
           "headRefName": "neon/g957-calculus2-series-applications-checks",
           "isDraft": true,
           "createdAtCST": "2026-12-13 06:11 CST",
-          "updatedAtCST": "2026-12-13 06:11 CST",
+          "updatedAtCST": "2026-12-13 06:12 CST",
           "checks": {
             "label": "Local gates only",
             "state": "none"
@@ -8910,27 +9333,108 @@
           "url": "https://github.com/nuocmam/interesting-math-67/pull/452",
           "agent": "neon",
           "superseded": false
-        },
-        {
-          "number": 451,
-          "title": "Prove hint-ladder progression and reset invariants (Goal 4 G28)",
-          "headRefName": "neon/g28-hint-ladder-invariants",
-          "isDraft": true,
-          "createdAtCST": "2026-12-11 04:29 CST",
-          "updatedAtCST": "2026-12-11 04:29 CST",
-          "checks": {
-            "label": "Local gates only",
-            "state": "none"
-          },
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/451",
-          "agent": "neon",
-          "superseded": false
         }
       ],
       "recentMerges": []
     }
   ],
   "previousPRs": [
+    {
+      "number": 714,
+      "title": "Make 24 page property: model of picks, operations, undo and solves (Goal 3, Goal 4)",
+      "headRefName": "goal4-make24-page",
+      "mergedAt": "2026-12-13T13:06:01Z",
+      "mergedAtCST": "2026-12-13 07:06 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/714",
+      "agent": "claude",
+      "explanation": "initMake24 in src/client/make24.js had no Node test. Only its pure helpers had tests.",
+      "highlights": [
+        "initMake24 in src/client/make24.js had no Node test. Only its pure helpers had tests.",
+        "New test/make24-page.test.mjs. It runs the built bundle on a fake page with a seeded game:",
+        "Property (300 runs): for any taps on tiles and operations, undo, reset, new numbers and show a way, the page matches a model. The model checks the tiles, the picked tile, the pressed operation, the undo button, the way box and the status text.",
+        "Example: a search plays two real solves. The count says \"one solved\", then \"2 solved\"."
+      ]
+    },
+    {
+      "number": 713,
+      "title": "Balance page property: level pans, model state, solve and level cap (Goal 3, Goal 4)",
+      "headRefName": "goal4-balance-page",
+      "mergedAt": "2026-12-13T12:41:36Z",
+      "mergedAtCST": "2026-12-13 06:41 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/713",
+      "agent": "claude",
+      "explanation": "initBalance in src/client/balance.js had no Node test. Only its pure helpers had tests.",
+      "highlights": [
+        "initBalance in src/client/balance.js had no Node test. Only its pure helpers had tests.",
+        "New test/balance-page.test.mjs. It runs the built bundle on a fake page with a seeded game, so the test can replay the same deals with balDeal:",
+        "Property (300 runs): for any moves (take ones, take x boxes, split, reset, next) with any count, the pans stay level at the dealt x. The equation, the log, the pans and their labels match a model. A solve reports the dealt x and shows Next. A move after a s…",
+        "Example: solving deal after deal raises the level by one each time and stops at 3."
+      ]
+    },
+    {
+      "number": 712,
+      "title": "Progress page property: type rows, score, place counts, grades and hearts (Goal 3, Goal 4)",
+      "headRefName": "goal4-progress-page",
+      "mergedAt": "2026-12-13T12:34:43Z",
+      "mergedAtCST": "2026-12-13 06:34 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/712",
+      "agent": "claude",
+      "explanation": "initProgressPage and fillPlace in src/client/progress.js had no Node test.",
+      "highlights": [
+        "initProgressPage and fillPlace in src/client/progress.js had no Node test.",
+        "test/card-play.test.mjs: property (300 runs). Random progress over three type rows, with 10 kinds of saved card (new, seen, caught, caught with help, away today, away on an earlier day, due, shining, pending guess, and a guess on an uncaught card). The page…",
+        "each type's done count and bar width;",
+        "the score (caught, seen, helped);"
+      ]
+    },
+    {
+      "number": 711,
+      "title": "Swipe, arrow keys and progress reset properties (Goal 3, Goal 4)",
+      "headRefName": "goal4-swipe-reset",
+      "mergedAt": "2026-12-13T12:28:01Z",
+      "mergedAtCST": "2026-12-13 06:28 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/711",
+      "agent": "claude",
+      "explanation": "initSwipe and initReset in src/client/play.js had no Node test.",
+      "highlights": [
+        "initSwipe and initReset in src/client/play.js had no Node test.",
+        "test/card-play.test.mjs:",
+        "Property (400 runs): a swipe goes to the next or previous card only when it is at least 60 px long and mostly sideways (at least 1.5 times its height), and only when that card exists.",
+        "Property (400 runs): the arrow keys go to the next or previous card. They do nothing with a modifier key, after another handler, while typing, or on a button or summary."
+      ]
+    },
+    {
+      "number": 710,
+      "title": "Card page across tabs: a storage event redraws to match a fresh load (Goal 3, Goal 4)",
+      "headRefName": "goal4-card-tabs",
+      "mergedAt": "2026-12-13T12:21:27Z",
+      "mergedAtCST": "2026-12-13 06:21 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/710",
+      "agent": "claude",
+      "explanation": "A card page listens for storage events from other tabs. No Node test ran that listener.",
+      "highlights": [
+        "A card page listens for storage events from other tabs. No Node test ran that listener.",
+        "test/card-play.test.mjs:",
+        "Property (300 runs): two tabs share one store. Tab A plays at random, and tab B gets a storage event for each key that changed. After a progress or hearts change, tab B shows what a fresh load shows: open choices, hearts, the status line, the answer, the gu…",
+        "Example: when another tab clears storage, a tab showing a caught card opens it again."
+      ]
+    },
+    {
+      "number": 709,
+      "title": "First idea box model in card play (Goal 3, Goal 4)",
+      "headRefName": "goal4-first-idea",
+      "mergedAt": "2026-12-13T12:16:16Z",
+      "mergedAtCST": "2026-12-13 06:16 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/709",
+      "agent": "claude",
+      "explanation": "The first idea box on a card had no Node test.",
+      "highlights": [
+        "The first idea box on a card had no Node test.",
+        "test/card-play.test.mjs:",
+        "Property (300 runs): the box keeps what was typed, up to 500 characters, and deletes a blank idea. After a reload it shows the saved idea and opens. It hides after a catch, except in a replay, and the caught card shows the idea back.",
+        "Example: a stored idea longer than 500 characters shows only its first 500."
+      ]
+    },
     {
       "number": 707,
       "title": "Easier-card offer property in card play (Goal 3, Goal 4)",
@@ -9293,102 +9797,6 @@
         "New property in test/profiles.test.mjs:",
         "A device holds the admin learner and 1 to 4 other learners. Their ids share first letters (a, ab, abc, b, ba), so one scope could look like the start of another.",
         "Random data keys go to random learners. Random device keys and one key from another site are also there."
-      ]
-    },
-    {
-      "number": 676,
-      "title": "Class mode drive: a wrong pick costs no heart (Goal 4)",
-      "headRefName": "goal4-class-no-heart",
-      "mergedAt": "2026-12-13T09:26:15Z",
-      "mergedAtCST": "2026-12-13 03:26 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/676",
-      "agent": "claude",
-      "explanation": "Class mode turns off gold and hearts. I checked how the tests cover it:",
-      "highlights": [
-        "Class mode turns off gold and hearts. I checked how the tests cover it:",
-        "Gold: test/gold.test.mjs (\"class mode earns no gold\") and the gold drive. Covered.",
-        "Hearts: the classmode drive checked only that the hearts line is hidden. A wrong pick that still took a heart from storage passed. Then the learner has a heart fewer when they leave class mode.",
-        "verify.mjs, classmode drive: after the wrong pick, a new step \"a wrong pick in class mode costs no heart\" reads missing-pieces:hearts:v1 and needs no lost heart."
-      ]
-    },
-    {
-      "number": 675,
-      "title": "Reconcile property: brings back this tab's catches, gold and games after an older write, and a second run changes nothing (Goal 3)",
-      "headRefName": "goal3-reconcile-replay",
-      "mergedAt": "2026-12-13T09:21:56Z",
-      "mergedAtCST": "2026-12-13 03:21 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/675",
-      "agent": "claude",
-      "explanation": "reconcile() keeps a tab's gains (gains.cards, gains.earned, gains.owned) and writes them again when the storage event shows that another tab changed progress, gold or the shop. No test covered the case where another tab writes an older state back.",
-      "highlights": [
-        "reconcile() keeps a tab's gains (gains.cards, gains.earned, gains.owned) and writes them again when the storage event shows that another tab changed progress, gold or the shop. No test covered the case where another tab writes an older state back.",
-        "New property in test/merge-write.test.mjs:",
-        "One tab does 1 to 8 random actions: catch a card (updateCard and awardGold) or buy a game.",
-        "The store goes back to a random earlier point (or to empty) for progress, gold and the shop."
-      ]
-    },
-    {
-      "number": 674,
-      "title": "Two-tab shop property: after the storage event, gold spent equals games owned and never exceeds gold earned (Goal 3)",
-      "headRefName": "goal3-two-tab-shop",
-      "mergedAt": "2026-12-13T09:18:14Z",
-      "mergedAtCST": "2026-12-13 03:18 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/674",
-      "agent": "claude",
-      "explanation": "buyItem checks the balance with values it read before its write. If the other tab buys a game in that time, both purchases can go through, and together they can cost more than the gold earned. reconcile() repairs this: the storage event runs it, and overspe…",
-      "highlights": [
-        "buyItem checks the balance with values it read before its write. If the other tab buys a game in that time, both purchases can go through, and together they can cost more than the gold earned. reconcile() repairs this: the storage event runs it, and overspe…",
-        "New property in test/merge-write.test.mjs:",
-        "Earned gold is random (0 to 80).",
-        "Two tabs buy random games (3 ids, prices 10, 20 or 30). At random, the other tab buys during this tab's first, second or third read of the shop or gold key."
-      ]
-    },
-    {
-      "number": 673,
-      "title": "Two-tab property also covers cards and lost hearts (Goal 3)",
-      "headRefName": "goal3-two-tab-progress",
-      "mergedAt": "2026-12-13T09:14:25Z",
-      "mergedAtCST": "2026-12-13 03:14 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/673",
-      "agent": "claude",
-      "explanation": "The two-tab property from #671 covered gold, log events and ideas. This PR adds the two writers that matter most to a learner: card progress (updateCard) and lost hearts (loseHeart).",
-      "highlights": [
-        "The two-tab property from #671 covered gold, log events and ideas. This PR adds the two writers that matter most to a learner: card progress (updateCard) and lost hearts (loseHeart).",
-        "In test/merge-write.test.mjs, the property now picks from 5 kinds of write. The new checks are:",
-        "Every card that either tab opened is in progress, and no other card is.",
-        "Every card that either tab beat stays beaten."
-      ]
-    },
-    {
-      "number": 672,
-      "title": "Imported decks: a save merges into stored progress, so two tabs no longer erase each other's marks (Goal 3)",
-      "headRefName": "goal3-imported-two-tabs",
-      "mergedAt": "2026-12-13T09:10:19Z",
-      "mergedAtCST": "2026-12-13 03:10 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/672",
-      "agent": "claude",
-      "explanation": "After #671 I looked for other code in src/client that reads a stored value and later writes it whole, without mergeWrite:",
-      "highlights": [
-        "After #671 I looked for other code in src/client that reads a stored value and later writes it whole, without mergeWrite:",
-        "scratch.js and gemboard.js read again at save time. Safe.",
-        "preserveInvalidProgress only copies broken progress to a backup key. Safe.",
-        "imports.js was not safe. The imported-deck viewer read the deck's progress once at page load (all). Each save() set one card in all and wrote the whole object."
-      ]
-    },
-    {
-      "number": 671,
-      "title": "Gold: the first ledger no longer erases another tab's gold; two-tab property over gold, log and ideas (Goal 3)",
-      "headRefName": "goal3-two-tab-property",
-      "mergedAt": "2026-12-13T09:05:31Z",
-      "mergedAtCST": "2026-12-13 03:05 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/671",
-      "agent": "claude",
-      "explanation": "test/merge-write.test.mjs tested each writer with one fixed write from another tab. I added a property with random orders of writes from two tabs. It found a bug.",
-      "highlights": [
-        "test/merge-write.test.mjs tested each writer with one fixed write from another tab. I added a property with random orders of writes from two tabs. It found a bug.",
-        "A learner has no gold ledger yet (no gold earned so far).",
-        "Tab A catches card 1. awardGold calls mergeWrite, which calls goldLedger(). goldLedger() reads the gold key and finds nothing.",
-        "Tab B catches card 5 and writes { earned: { 5: 10 } }."
       ]
     }
   ],
@@ -15395,34 +15803,426 @@
     {
       "id": "G958",
       "title": "Calculus2 series convergence check invariants (`src/topic-problem-calculus2-series-convergence-checks.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G959",
       "title": "Calculus2 series test check invariants (`src/topic-problem-calculus2-series-test-checks.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G960",
       "title": "Calculus2 strategy check invariants (`src/topic-problem-calculus2-strategy-checks.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G961",
       "title": "Calculus2 Taylor check invariants (`src/topic-problem-calculus2-taylor-checks.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G962",
       "title": "Calculus2 trig integral check invariants (`src/topic-problem-calculus2-trig-integral-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G963",
+      "title": "Discrete complexity calculate invariants (`src/topic-problem-discrete-complexity-calculate.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G964",
+      "title": "Discrete complexity checks invariants (`src/topic-problem-discrete-complexity-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G965",
+      "title": "Discrete complexity core invariants (`src/topic-problem-discrete-complexity-core.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G966",
+      "title": "Discrete complexity decision languages invariants (`src/topic-problem-discrete-complexity-decision-languages.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G967",
+      "title": "Discrete complexity decision verification invariants (`src/topic-problem-discrete-complexity-decision-verification.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G968",
+      "title": "Discrete complexity graph costs invariants (`src/topic-problem-discrete-complexity-graph-costs.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G969",
+      "title": "Discrete complexity graph model invariants (`src/topic-problem-discrete-complexity-graph-model.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G970",
+      "title": "Discrete counting basic invariants (`src/topic-problem-discrete-counting-basic.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G971",
+      "title": "Discrete counting calculate invariants (`src/topic-problem-discrete-counting-calculate.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G972",
+      "title": "Discrete counting checks invariants (`src/topic-problem-discrete-counting-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G973",
+      "title": "Discrete counting complement/membership invariants (`src/topic-problem-discrete-counting-complement-membership.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G974",
+      "title": "Discrete counting fields invariants (`src/topic-problem-discrete-counting-fields.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G975",
+      "title": "Discrete counting finite families invariants (`src/topic-problem-discrete-counting-finite-families.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G976",
+      "title": "Discrete counting identities/polynomials invariants (`src/topic-problem-discrete-counting-identities-polynomials.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G977",
+      "title": "Discrete counting occupancy/IE invariants (`src/topic-problem-discrete-counting-occupancy-ie.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G978",
+      "title": "Discrete counting permutation fibers invariants (`src/topic-problem-discrete-counting-permutation-fibers.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G979",
+      "title": "Discrete counting recurrence source invariants (`src/topic-problem-discrete-counting-recurrence-source.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G980",
+      "title": "Discrete counting recurrences invariants (`src/topic-problem-discrete-counting-recurrences.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G981",
+      "title": "Discrete counting slots/branches invariants (`src/topic-problem-discrete-counting-slots-branches.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G982",
+      "title": "Discrete counting subset/path/distribution invariants (`src/topic-problem-discrete-counting-subset-path-distribution.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G983",
+      "title": "Discrete generating calculate invariants (`src/topic-problem-discrete-generating-calculate.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G984",
+      "title": "Discrete generating checks invariants (`src/topic-problem-discrete-generating-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G985",
+      "title": "Discrete generating coloring/embeddings invariants (`src/topic-problem-discrete-generating-coloring-embeddings.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G986",
+      "title": "Discrete generating component kernel invariants (`src/topic-problem-discrete-generating-component-kernel.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G987",
+      "title": "Discrete generating divide/Catalan invariants (`src/topic-problem-discrete-generating-divide-catalan.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G988",
+      "title": "Discrete generating exact plane drawing invariants (`src/topic-problem-discrete-generating-exact-plane-drawing.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G989",
+      "title": "Discrete generating formal GF invariants (`src/topic-problem-discrete-generating-formal-gf.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G990",
+      "title": "Discrete generating graph plane kernel invariants (`src/topic-problem-discrete-generating-graph-plane-kernel.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G991",
+      "title": "Discrete generating graph relations invariants (`src/topic-problem-discrete-generating-graph-relations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G992",
+      "title": "Discrete generating graph route kernel invariants (`src/topic-problem-discrete-generating-graph-route-kernel.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G993",
+      "title": "Discrete generating graph routes invariants (`src/topic-problem-discrete-generating-graph-routes.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G994",
+      "title": "Discrete generating graph structure invariants (`src/topic-problem-discrete-generating-graph-structure.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G995",
+      "title": "Discrete generating matching/Ramsey invariants (`src/topic-problem-discrete-generating-matching-ramsey.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G996",
+      "title": "Discrete generating ordered trees invariants (`src/topic-problem-discrete-generating-ordered-trees.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G997",
+      "title": "Discrete generating plane obstructions invariants (`src/topic-problem-discrete-generating-plane-obstructions.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G998",
+      "title": "Discrete generating recurrence/EGF invariants (`src/topic-problem-discrete-generating-recurrence-egf.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G999",
+      "title": "Discrete generating tours/traversals invariants (`src/topic-problem-discrete-generating-tours-traversals.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1000",
+      "title": "Discrete generating tree properties invariants (`src/topic-problem-discrete-generating-tree-properties.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1001",
+      "title": "Discrete generating unit expression invariants (`src/topic-problem-discrete-generating-unit-expression.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1002",
+      "title": "Discrete number-logic calculate invariants (`src/topic-problem-discrete-number-logic-calculate.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1003",
+      "title": "Discrete number-logic checks invariants (`src/topic-problem-discrete-number-logic-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1004",
+      "title": "Discrete number-logic core invariants (`src/topic-problem-discrete-number-logic-core.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1005",
+      "title": "Discrete number-logic Euclid/Bezout invariants (`src/topic-problem-discrete-number-logic-euclid-bezout.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1006",
+      "title": "Discrete number-logic inverse/CRT invariants (`src/topic-problem-discrete-number-logic-inverse-congruence-crt.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1007",
+      "title": "Discrete number-logic integer division invariants (`src/topic-problem-discrete-number-logic-integer-division.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1008",
+      "title": "Discrete number-logic base words invariants (`src/topic-problem-discrete-number-logic-base-words.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1009",
+      "title": "Discrete number-logic prime factorization invariants (`src/topic-problem-discrete-number-logic-prime-factorization.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1010",
+      "title": "Discrete number-logic GCD/divisors invariants (`src/topic-problem-discrete-number-logic-gcd-divisors.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1011",
+      "title": "Discrete number-logic Diophantine/multiples invariants (`src/topic-problem-discrete-number-logic-diophantine-multiples.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "Medium",
+      "prNumber": null
+    },
+    {
+      "id": "G1012",
+      "title": "Discrete number-logic congruence ring invariants (`src/topic-problem-discrete-number-logic-congruence-ring.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1013",
+      "title": "Discrete number-logic power/digit tests invariants (`src/topic-problem-discrete-number-logic-power-digit-tests.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1014",
+      "title": "Discrete number-logic Fermat/totient/Euler invariants (`src/topic-problem-discrete-number-logic-fermat-totient-euler.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1015",
+      "title": "Discrete number-logic checkdigit/hash/affine invariants (`src/topic-problem-discrete-number-logic-checkdigit-hash-affine.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1016",
+      "title": "Discrete number-logic RSA educational invariants (`src/topic-problem-discrete-number-logic-rsa-educational.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1017",
+      "title": "Discrete number-logic Huffman invariants (`src/topic-problem-discrete-number-logic-huffman.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G1018",
+      "title": "Discrete number-logic spanning/MST invariants (`src/topic-problem-discrete-number-logic-spanning-mst.mjs`)",
       "status": "Unstarted (Backlog)",
       "risk": "High",
       "prNumber": null
