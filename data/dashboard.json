@@ -1,43 +1,43 @@
 {
   "repo": "nuocmam/interesting-math-67",
   "repoUrl": "https://github.com/nuocmam/interesting-math-67",
-  "lastUpdatedISO": "2026-12-13T05:11:41.607Z",
-  "lastUpdatedCST": "2026-12-12 23:11 CST",
+  "lastUpdatedISO": "2026-12-13T06:11:44.327Z",
+  "lastUpdatedCST": "2026-12-13 00:11 CST",
   "mainHead": {
-    "sha": "675f5b4022",
-    "timeCST": "2026-12-12 23:08 CST",
-    "subject": "Drive flakes: a step after each wrong pick in miss, and a URL wait in mathpractice (Goal 4 U3) (#640)"
+    "sha": "12a9ba241e",
+    "timeCST": "2026-12-13 00:01 CST",
+    "subject": "docs/tests.md: drop 9 sections for suites retired in #533 and test the headings (Goal 2); drives wait for the first hint (#648)"
   },
   "summary": {
     "totalOpenPRs": 100,
     "workerOpenPRs": 99,
     "queuedForGates": 99,
     "recentMergesTracked": 30,
-    "activeGateHolder": "claude"
+    "activeGateHolder": "codex"
   },
   "gateSlot": {
     "held": true,
     "active": {
-      "agent": "claude",
-      "prNumber": 641,
-      "prTitle": "Drives: wait for the new URL after the versions and concepts link clicks (Goal 4 U4)",
-      "prUrl": "https://github.com/nuocmam/interesting-math-67/pull/641",
-      "branch": "goal4-url-waits",
-      "commit": "885e2da0b",
-      "sinceCST": "2026-12-12 23:09 CST",
-      "stage": "Holding the exclusive gate slot for PR #641 (Drives: wait for the new URL after the versions and concepts link clicks (Goal 4 U4)) since 2026-12-12 23:09 CST. 1 open PRs through #641. Backlog 18 (diff-aware explainer skip, 7 tests passing) is ready to open once this gate run finishes."
+      "agent": "codex",
+      "prNumber": 651,
+      "prTitle": "Check isolated arithmetic traces and compact proof paths",
+      "prUrl": "https://github.com/nuocmam/interesting-math-67/pull/651",
+      "branch": "codex/kernel-invariants",
+      "commit": "80610f172",
+      "sinceCST": "2026-12-13 00:04 CST",
+      "stage": "Holding the exclusive gate slot for PR #651 (Check isolated arithmetic traces and compact proof paths). Full gate suite running."
     },
     "queue": [
       {
         "position": 1,
-        "prNumber": 641,
-        "title": "Drives: wait for the new URL after the versions and concepts link clicks (Goal 4 U4)",
-        "branch": "goal4-url-waits",
-        "agent": "claude",
-        "isDraft": false,
-        "url": "https://github.com/nuocmam/interesting-math-67/pull/641",
+        "prNumber": 651,
+        "title": "Check isolated arithmetic traces and compact proof paths",
+        "branch": "codex/kernel-invariants",
+        "agent": "codex",
+        "isDraft": true,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/651",
         "role": "active",
-        "statusText": "Holding slot since 2026-12-12 23:09 CST"
+        "statusText": "Holding slot since 2026-12-13 00:04 CST"
       },
       {
         "position": 2,
@@ -1125,10 +1125,10 @@
       "name": "Codex",
       "focus": "Goal 3 Fixed-Bug Properties, Phase 1/2 Reliability & Reachability",
       "accent": "amber",
-      "status": "Queued Next (#405 Retry)",
-      "statusTone": "waiting",
+      "status": "Running Full Gates",
+      "statusTone": "active",
       "sessionActive": true,
-      "currentTask": "PR #405 hit two explainers-gate timeouts overnight (all other gates passed; left open as draft). Queued next after #641 releases the gate slot. Draft PR #450 (Goal 3 audit through #408) is queued behind #405, with local Goal 2 pruning refactors (SAT graph helper, SAT bounds, shared gcd) staged across worktrees.",
+      "currentTask": "Holding the exclusive gate slot for PR #651 (Check isolated arithmetic traces and compact proof paths). Full gate suite running.",
       "claimedItems": [
         {
           "id": "Goal 3 Audit (#402–#408)",
@@ -1144,6 +1144,21 @@
         }
       ],
       "openPRs": [
+        {
+          "number": 651,
+          "title": "Check isolated arithmetic traces and compact proof paths",
+          "headRefName": "codex/kernel-invariants",
+          "isDraft": true,
+          "createdAtCST": "2026-12-13 00:03 CST",
+          "updatedAtCST": "2026-12-13 00:03 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/651",
+          "agent": "codex",
+          "superseded": false
+        },
         {
           "number": 450,
           "title": "test: audit fixed bugs through #408",
@@ -1162,6 +1177,83 @@
       ],
       "recentMerges": [
         {
+          "number": 650,
+          "title": "Share exact probability arithmetic with explicit intermediate limits",
+          "headRefName": "codex/integer-root",
+          "mergedAt": "2026-12-13T05:54:50Z",
+          "mergedAtCST": "2026-12-12 23:54 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/650",
+          "agent": "codex",
+          "explanation": "Joint probability and inference now use the same rational arithmetic, factorial and integer root code with distinct fraction classes. Only inference bounds intermediate reduced values. Matched all 11,964 before and after comparisons across both families. Ad…",
+          "highlights": []
+        },
+        {
+          "number": 649,
+          "title": "Share exact arithmetic across margin and kernel calculations",
+          "headRefName": "codex/ml-row-audit",
+          "mergedAt": "2026-12-13T05:48:24Z",
+          "mergedAtCST": "2026-12-12 23:48 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/649",
+          "agent": "codex",
+          "explanation": "Keep each family’s active calculation local and pass its structural integer limit explicitly. Reuse the same rational, symbolic and operation tracing code. All 872 direct comparisons matched, including both limit boundaries. Replayed 468 archived ML inputs…",
+          "highlights": []
+        },
+        {
+          "number": 647,
+          "title": "Reuse the validated fraction table within each SAT proof",
+          "headRefName": "codex/normal-form-ids",
+          "mergedAt": "2026-12-13T05:41:48Z",
+          "mergedAtCST": "2026-12-12 23:41 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/647",
+          "agent": "codex",
+          "explanation": "Normal forms, radical rows and arithmetic operations now share a single validated table during recovery. Keep the original validation order and messages. Across 278 archived proofs, fraction conversions fell from 22,553 to 11,885 and median replay from 67.2…",
+          "highlights": []
+        },
+        {
+          "number": 646,
+          "title": "Test SAT recovery at the node, nesting and sequence limits",
+          "headRefName": "codex/recovery-bounds",
+          "mergedAt": "2026-12-13T05:38:36Z",
+          "mergedAtCST": "2026-12-12 23:38 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/646",
+          "agent": "codex",
+          "explanation": "Prove exact recovery at 63 nodes and depth 32 and ordered expansion at 4,096 entries. Check overflows, self references, unused pairs, incorrect lengths and accessor fields. All six fragment tests passed. The new test failed with the node bound changed to 62…",
+          "highlights": []
+        },
+        {
+          "number": 645,
+          "title": "Share SAT storage recovery while retaining raw quadratic operation IDs",
+          "headRefName": "codex/sat-operations",
+          "mergedAt": "2026-12-13T05:31:34Z",
+          "mergedAtCST": "2026-12-12 23:31 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/645",
+          "agent": "codex",
+          "explanation": "Replace the duplicate quadratic reader and writer with the common implementation. Keep packed IDs, radical records and normal form tables specific to the families that support them. Compared all 59 historical quadratic encodings and 1,298 decoding results a…",
+          "highlights": []
+        },
+        {
+          "number": 643,
+          "title": "Reuse the ML graph builder for ensemble proofs",
+          "headRefName": "codex/ensemble-fragments",
+          "mergedAt": "2026-12-13T05:22:32Z",
+          "mergedAtCST": "2026-12-12 23:22 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/643",
+          "agent": "codex",
+          "explanation": "Emit direct fragments immediately so the ensemble builder still stops at the node limit. Preserve groups of ten and the original rule prefix. Matched 1,088 generated graphs including partial graphs and errors, plus 468 archived examples across 11 families.…",
+          "highlights": []
+        },
+        {
+          "number": 642,
+          "title": "Index only SAT subtrees large enough to share",
+          "headRefName": "codex/witness-keys",
+          "mergedAt": "2026-12-13T05:18:18Z",
+          "mergedAtCST": "2026-12-12 23:18 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/642",
+          "agent": "codex",
+          "explanation": "Count subtree size during the existing scan. Reuse the match at encoding time and assign IDs in the same order as before. The 278 archived encodings were byte-identical. String key calls fell from 154,979 to 20,350. Median instrumented replay across 11 pair…",
+          "highlights": []
+        },
+        {
           "number": 628,
           "title": "Pack SAT and ML proof fragments in one place",
           "headRefName": "codex/packing-counts",
@@ -1171,83 +1263,6 @@
           "agent": "codex",
           "explanation": "Share splitting, path compression and first-fit grouping. When an empty group cannot hold a single item, split it without repeating the identical probe. All 1,000 generated inputs matched with 59,556 fit checks versus 66,635 before. Replayed 468 historical…",
           "highlights": []
-        },
-        {
-          "number": 627,
-          "title": "Share SAT proof recovery while keeping family ordering rules",
-          "headRefName": "codex/sat-recovery",
-          "mergedAt": "2026-12-13T01:10:45Z",
-          "mergedAtCST": "2026-12-12 19:10 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/627",
-          "agent": "codex",
-          "explanation": "Consolidate node validation, fragment reading and shared storage recovery across four readers. The geometry and quantitative readers retain separate order checks. Compared 284 original proofs, 2,556 mutations and 70 geometry calls missing method rules. Iden…",
-          "highlights": []
-        },
-        {
-          "number": 626,
-          "title": "Use one SAT subtree encoder and drop unused lookup tables",
-          "headRefName": "codex/sat-sharing",
-          "mergedAt": "2026-12-13T01:04:29Z",
-          "mergedAtCST": "2026-12-12 19:04 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/626",
-          "agent": "codex",
-          "explanation": "Share the encoder for quadratic, quantitative and geometry proofs. Keep object order compression specific to geometry. Removing the factory unindents the file, so review with whitespace hidden. Live and archived proof digests matched. Seven SAT tests passed…",
-          "highlights": []
-        },
-        {
-          "number": 625,
-          "title": "Check SAT validation order for unknown task names",
-          "headRefName": "codex/sat-source-errors",
-          "mergedAt": "2026-12-13T01:01:43Z",
-          "mergedAtCST": "2026-12-12 19:01 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/625",
-          "agent": "codex",
-          "explanation": "Exercise inherited names and null across all six SAT families. A malformed nested operand or task accessor must fail before lookup or conversion and never invoke the getter. The test failed with preflight removed in memory and passed on production code. All…",
-          "highlights": []
-        },
-        {
-          "number": 624,
-          "title": "Skip fraction reduction for integer inputs",
-          "headRefName": "codex/sat-fractions",
-          "mergedAt": "2026-12-13T00:59:15Z",
-          "mergedAtCST": "2026-12-12 18:59 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/624",
-          "agent": "codex",
-          "explanation": "Normalize the sign before checking for denominator one. Compared all 804,212 captured live fraction inputs plus 339,530 SAT replay inputs and signed limit probes. Median live constructor replay fell from 58.48 ms to 45.39 ms over 13 paired trials. This meas…",
-          "highlights": []
-        },
-        {
-          "number": 623,
-          "title": "Share SAT equation decoding and reuse validated operands",
-          "headRefName": "codex/sat-decoder",
-          "mergedAt": "2026-12-13T00:56:04Z",
-          "mergedAtCST": "2026-12-12 18:56 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/623",
-          "agent": "codex",
-          "explanation": "Algebra and quadratic sources consume every bounded input once in order. Reuse those operands for the domain checks and keep relation literals exclusive to algebra. Matched 139 archived inputs and 2,565 mutated cases against the previous decoders. Five SAT…",
-          "highlights": []
-        },
-        {
-          "number": 622,
-          "title": "Share SAT graph packing and group proof links once",
-          "headRefName": "codex/sat-graph-links",
-          "mergedAt": "2026-12-13T00:42:50Z",
-          "mergedAtCST": "2026-12-12 18:42 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/622",
-          "agent": "codex",
-          "explanation": "Four builders now share node validation, fragment packing and grouping. Filtering preserves descending size order, so the second sort is redundant. At most 63 distinct nodes yield at most seven groups of ten. Added seeded recovery and link coverage checks a…",
-          "highlights": []
-        },
-        {
-          "number": 621,
-          "title": "Validate each SAT calculation once and share six result wrappers",
-          "headRefName": "codex/sat-validation",
-          "mergedAt": "2026-12-13T00:38:11Z",
-          "mergedAtCST": "2026-12-12 18:38 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/621",
-          "agent": "codex",
-          "explanation": "For known task names, let the existing binder validate the entire source before use. Preserve validation before reporting unknown tasks and leave figure binders unchanged. Six internal calculator modules collapse into one shared entry. Validation walks fell…",
-          "highlights": []
         }
       ]
     },
@@ -1256,17 +1271,11 @@
       "name": "Claude",
       "focus": "Phase 2 Feedback Loops, Phase 3 Card Checks & Gate Tooling",
       "accent": "indigo",
-      "status": "Running Full Gates",
-      "statusTone": "active",
+      "status": "Watching Gate Slot",
+      "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "Holding the exclusive gate slot for PR #641 (Drives: wait for the new URL after the versions and concepts link clicks (Goal 4 U4)) since 2026-12-12 23:09 CST. 1 open PRs through #641. Backlog 18 (diff-aware explainer skip, 7 tests passing) is ready to open once this gate run finishes.",
+      "currentTask": "Managing 0 open Phase 2 & Phase 3 PRs (up to #?) queued for full gates.",
       "claimedItems": [
-        {
-          "id": "goal4-url-waits",
-          "summary": "Drives: wait for the new URL after the versions and concepts link clicks (Goal 4 U4)",
-          "prNumber": 641,
-          "status": "Holding gate slot"
-        },
         {
           "id": "phase2-explainer-skip",
           "summary": "Backlog 18 (Goal 1 speed): skip explainers gate when built explainers, verifier, src/ and vendor/ are byte-identical to main (7 tests pass)",
@@ -1274,24 +1283,56 @@
           "status": "Ready locally — opens after #403"
         }
       ],
-      "openPRs": [
+      "openPRs": [],
+      "recentMerges": [
+        {
+          "number": 648,
+          "title": "docs/tests.md: drop 9 sections for suites retired in #533 and test the headings (Goal 2); drives wait for the first hint",
+          "headRefName": "goal2-stale-test-docs",
+          "mergedAt": "2026-12-13T06:01:22Z",
+          "mergedAtCST": "2026-12-13 00:01 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/648",
+          "agent": "claude",
+          "explanation": "ml-latent-spectral.test.mjs, ml-sequence-attention.test.mjs",
+          "highlights": [
+            "ml-latent-spectral.test.mjs, ml-sequence-attention.test.mjs",
+            "sat-algebra, sat-triangles-circles, sat-foundation, sat-quadratic-functions, sat-quantitative-data, sat-statistics-geometry (each .test.mjs)",
+            "support/sat-mutations.mjs",
+            "doc-tokens.test.mjs did not catch them, because it checks only test/... paths, and these headings name the file without the folder."
+          ]
+        },
+        {
+          "number": 644,
+          "title": "Property for #632: no link target sits below content the browser may skip without JavaScript (Goal 3)",
+          "headRefName": "goal3-cv-anchors",
+          "mergedAt": "2026-12-13T05:35:05Z",
+          "mergedAtCST": "2026-12-12 23:35 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/644",
+          "agent": "claude",
+          "explanation": "It finds each content-visibility: auto rule in src/styles and src/math-practice that is not scoped under html.js.",
+          "highlights": [
+            "It finds each content-visibility: auto rule in src/styles and src/math-practice that is not scoped under html.js.",
+            "Each such rule must be a single class, so that the test can find its elements. A different selector fails, with a message to scope it under html.js.",
+            "It collects every fragment-link target from the links on all built pages.",
+            "On each page that has an element with that class, every target on that page must come before the first such element."
+          ]
+        },
         {
           "number": 641,
           "title": "Drives: wait for the new URL after the versions and concepts link clicks (Goal 4 U4)",
           "headRefName": "goal4-url-waits",
-          "isDraft": false,
-          "createdAtCST": "2026-12-12 23:09 CST",
-          "updatedAtCST": "2026-12-12 23:09 CST",
-          "checks": {
-            "label": "Local gates only",
-            "state": "none"
-          },
+          "mergedAt": "2026-12-13T05:12:21Z",
+          "mergedAtCST": "2026-12-12 23:12 CST",
           "url": "https://github.com/nuocmam/interesting-math-67/pull/641",
           "agent": "claude",
-          "superseded": false
-        }
-      ],
-      "recentMerges": [
+          "explanation": "versions: after the click on the card/46/v1.html link, the drive called waitForLoadState('load'). The old page is already loaded, so that call can return before the navigation starts.",
+          "highlights": [
+            "versions: after the click on the card/46/v1.html link, the drive called waitForLoadState('load'). The old page is already loaded, so that call can return before the navigation starts.",
+            "concepts: after the click on a family link, the drive had no wait.",
+            "Two other matches ([data-math-back] and [data-math-pick]) change the URL inside the page with pushState in the click handler, so they have no race.",
+            "versions: waitForURL('**/card/46/v1.html'), up to 10 s, in place of waitForLoadState('load')."
+          ]
+        },
         {
           "number": 640,
           "title": "Drive flakes: a step after each wrong pick in miss, and a URL wait in mathpractice (Goal 4 U3)",
@@ -1371,54 +1412,6 @@
             "gemMove first checks whether the board already has a line. When it has none, a new line after a swap must pass through one of the two swapped gems. So gemMove checks only those two gems with gemLineThrough.",
             "When the board already has a line, gemMove scans the whole board after each swap, as before. So the result is the same for every board."
           ]
-        },
-        {
-          "number": 635,
-          "title": "Collection view property: any stored view gives one valid chip and real filter options (Goal 4 H1)",
-          "headRefName": "goal4-collection-view",
-          "mergedAt": "2026-12-13T04:37:46Z",
-          "mergedAtCST": "2026-12-12 22:37 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/635",
-          "agent": "claude",
-          "explanation": "The collection page keeps its view (type chip, sort, grade, show) in sessionStorage under missing-pieces:view:v1. D6 tests many stored keys, but not this one on the collection page. This PR adds a third property to test/collection-counts.test.mjs (from #634).",
-          "highlights": [
-            "The collection page keeps its view (type chip, sort, grade, show) in sessionStorage under missing-pieces:view:v1. D6 tests many stored keys, but not this one on the collection page. This PR adds a third property to test/collection-counts.test.mjs (from #634).",
-            "For any stored view, the page must have:",
-            "Exactly one pressed chip. It is the stored type when that type is a real chip, and All when it is not.",
-            "Each select (sort, grade, show) on one of its options. A valid stored choice is kept."
-          ]
-        },
-        {
-          "number": 634,
-          "title": "Collection counts property test: chip counts, note and shown cards agree under every filter (Goal 4 H1)",
-          "headRefName": "goal4-collection-counts",
-          "mergedAt": "2026-12-13T04:31:40Z",
-          "mergedAtCST": "2026-12-12 22:31 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/634",
-          "agent": "claude",
-          "explanation": "The collection page has type chips with counts, a Grade filter and a Show filter (Caught or Seen). Before this PR, only a few example steps in the collection drive checked the counts. This PR adds a property test, H1.",
-          "highlights": [
-            "The collection page has type chips with counts, a Grade filter and a Show filter (Caught or Seen). Before this PR, only a few example steps in the collection drive checked the counts. This PR adds a property test, H1.",
-            "The test runs initCollection on 0 to 12 random cards (type, status, grade band) and a random Grade and Show choice. Then it picks each chip in turn. It checks that:",
-            "The All count is the sum of the type counts.",
-            "Each chip's count is the number of cards that show when the learner picks that chip."
-          ]
-        },
-        {
-          "number": 633,
-          "title": "Collection cards stay hidden until the first filter pass, so the page skips laying out 200 cards (Goal 1)",
-          "headRefName": "goal1-collection-hide",
-          "mergedAt": "2026-12-13T04:24:04Z",
-          "mergedAtCST": "2026-12-12 22:24 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/633",
-          "agent": "claude",
-          "explanation": "collection.html ships all 200 cards visible, so that the page works without JavaScript. With JavaScript, initCollection then hides each card that the learner has not seen. Before it runs, the browser does style and layout for all 200 cards (a grid about 116…",
-          "highlights": [
-            "collection.html ships all 200 cards visible, so that the page works without JavaScript. With JavaScript, initCollection then hides each card that the learner has not seen. Before it runs, the browser does style and layout for all 200 cards (a grid about 116…",
-            "New CSS rule: html.js .coll-grid:not([data-filtered]) > .mini { display: none; }. The inline theme script sets html.js before the first paint.",
-            "initCollection sets data-filtered on the grid after its first apply(). It also sets it when a control is missing and the function stops early, so the cards cannot stay hidden on that path.",
-            "Without JavaScript, nothing changes: the noscript drive still checks that every card shows."
-          ]
         }
       ]
     },
@@ -1430,7 +1423,7 @@
       "status": "Standing By",
       "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "Completed Goal 4 invariants G1–G633 (97 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G55, G56, G57, G58, G59, G60, G61, G62, G63, G64, G65, G66, G67, G68, G69, G70, G71, G72, G73, G74, G75, G76, G77, G78, G79, G80, G81, G82, G83, G84, G85, G86, G87, G88, G89, G90, G91, G92, G93, G94, G95, G96, G97, G98, G99, G100, G101, G102, G103, G104, G105, G106, G107, G108, G109, G110, G111, G112, G113, G114, G115, G116, G117, G118, G119, G120, G121, G122, G123, G124, G128, G129, G139, G140, G141, G142, G143, G144, G145, G146, G147, G148, G149, G150, G151, G153, G154, G155, G156, G160, G162, G163, G164, G165, G166, G167, G169, G170, G173, G177, G179, G181, G182, G184, G186, G187, G188, G189, G190, G191, G192, G193, G195, G196, G197, G198, G199, G200, G201, G202, G204, G205, G206, G211, G212, G213, G214, G215, G216, G217, G218, G219, G220, G221, G222, G223, G224, G225, G226, G227, G228, G229, G230, G231, G232, G233, G234, G235, G236, G237, G238, G239, G240, G241, G242, G243, G244, G245, G246, G247, G248, G249, G250, G251, G252, G253, G254, G255, G256, G257, G258, G259, G260, G261, G262, G263, G264, G265, G266, G267, G268, G269, G270, G271, G272, G273, G274, G275, G276, G277, G278, G279, G280, G281, G282, G283, G284, G285, G286, G287, G288, G293, G294, G295, G296, G297, G298, G300, G301, G302, G303, G304, G305, G306, G307, G308, G309, G310, G311, G312, G313, G314, G315, G316, G317, G318, G319, G320, G321, G322, G323, G324, G325, G326, G327, G328, G329, G330, G331, G332, G333, G334, G335, G336, G337, G338, G339, G340, G341, G342, G343, G344, G345, G346, G347, G348, G349, G350, G351, G352, G353, G354, G355, G356, G357, G358, G359, G361, G362, G363, G364, G365, G366, G367, G368, G369, G370, G371, G372, G373, G375, G376, G377, G378, G379, G380, G381, G383, G384, G385, G386, G387, G388, G389, G390, G391, G392, G393, G394, G395, G396, G397, G398, G399, G400, G401, G402, G403, G404, G405, G407, G408, G409, G411, G412, G413, G414, G415, G416, G417, G419, G420, G421, G423, G424, G425, G428, G429, G431, G432, G433, G435, G436, G437, G438, G439, G440, G443, G444, G445, G446, G447, G448, G449, G450, G451, G452, G453, G454, G455, G456, G457, G458, G459, G460, G461, G462, G463, G464, G465, G466, G467, G468, G469, G470, G471, G472, G473, G474, G475, G476, G477, G478, G479, G480, G481, G484, G485, G489, G490, G491, G492, G493, G494, G495, G496, G497, G498, G499, G500, G601, G602, G603, G604, G605, G606, G607, G608, G609, G610, G611, G612, G613, G614, G615, G616, G617, G618, G619, G620, G621, G622, G627, G628, G629, G630, G631, G632, G634, G635, G636, G637, G638, G639, G640, G641, G642, G643, G644, G645, G646, G647, G648, G649, G650, G651, G652, G653, G654, G655, G656, G657, G658, G659, G660, G661, G662, G663, G664, G665, G666, G667, G668, G669, G670, G671, G672, G673, G674, G675, G676, G677, G678, G679, G680, G681, G682, G683, G684, G685, G686, G687, G688, G689, G690, G691, G692, G693, G694, G695, G501, G502, G503, G504, G505, G506, G507, G508, G509, G510. Standing by for next invariant or gate slot.",
+      "currentTask": "Completed Goal 4 invariants G1–G633 (97 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G55, G56, G57, G58, G59, G60, G61, G62, G63, G64, G65, G66, G67, G68, G69, G70, G71, G72, G73, G74, G75, G76, G77, G78, G79, G80, G81, G82, G83, G84, G85, G86, G87, G88, G89, G90, G91, G92, G93, G94, G95, G96, G97, G98, G99, G100, G101, G102, G103, G104, G105, G106, G107, G108, G109, G110, G111, G112, G113, G114, G115, G116, G117, G118, G119, G120, G121, G122, G123, G124, G128, G129, G139, G140, G141, G142, G143, G144, G145, G146, G147, G148, G149, G150, G151, G153, G154, G155, G156, G160, G162, G163, G164, G165, G166, G167, G169, G170, G173, G177, G179, G181, G182, G184, G186, G187, G188, G189, G190, G191, G192, G193, G195, G196, G197, G198, G199, G200, G201, G202, G204, G205, G206, G211, G212, G213, G214, G215, G216, G217, G218, G219, G220, G221, G222, G223, G224, G225, G226, G227, G228, G229, G230, G231, G232, G233, G234, G235, G236, G237, G238, G239, G240, G241, G242, G243, G244, G245, G246, G247, G248, G249, G250, G251, G252, G253, G254, G255, G256, G257, G258, G259, G260, G261, G262, G263, G264, G265, G266, G267, G268, G269, G270, G271, G272, G273, G274, G275, G276, G277, G278, G279, G280, G281, G282, G283, G284, G285, G286, G287, G288, G293, G294, G295, G296, G297, G298, G300, G301, G302, G303, G304, G305, G306, G307, G308, G309, G310, G311, G312, G313, G314, G315, G316, G317, G318, G319, G320, G321, G322, G323, G324, G325, G326, G327, G328, G329, G330, G331, G332, G333, G334, G335, G336, G337, G338, G339, G340, G341, G342, G343, G344, G345, G346, G347, G348, G349, G350, G351, G352, G353, G354, G355, G356, G357, G358, G359, G361, G362, G363, G364, G365, G366, G367, G368, G369, G370, G371, G372, G373, G375, G376, G377, G378, G379, G380, G381, G383, G384, G385, G386, G387, G388, G389, G390, G391, G392, G393, G394, G395, G396, G397, G398, G399, G400, G401, G402, G403, G404, G405, G407, G408, G409, G411, G412, G413, G414, G415, G416, G417, G419, G420, G421, G423, G424, G425, G428, G429, G431, G432, G433, G435, G436, G437, G438, G439, G440, G443, G444, G445, G446, G447, G448, G449, G450, G451, G452, G453, G454, G455, G456, G457, G458, G459, G460, G461, G462, G463, G464, G465, G466, G467, G468, G469, G470, G471, G472, G473, G474, G475, G476, G477, G478, G479, G480, G481, G484, G485, G489, G490, G491, G492, G493, G494, G495, G496, G497, G498, G499, G500, G601, G602, G603, G604, G605, G606, G607, G608, G609, G610, G611, G612, G613, G614, G615, G616, G617, G618, G619, G620, G621, G622, G627, G628, G629, G630, G631, G632, G634, G635, G636, G637, G638, G639, G640, G641, G642, G643, G644, G645, G646, G647, G648, G649, G650, G651, G652, G653, G654, G655, G656, G657, G658, G659, G660, G661, G662, G663, G664, G665, G666, G667, G668, G669, G670, G671, G672, G673, G674, G675, G676, G677, G678, G679, G680, G681, G682, G683, G684, G685, G686, G687, G688, G689, G690, G691, G692, G693, G694, G695, G696, G697, G698, G699, G700, G701, G702, G703, G704, G705, G706, G707, G708, G709, G710, G711, G712, G713, G714, G715, G716, G717, G718, G719, G720, G721, G722, G723, G724, G725, G726, G727, G728, G729, G730, G731, G732, G733, G501, G502, G503, G504, G505, G506, G507, G508, G509, G510. Standing by for next invariant or gate slot.",
       "claimedItems": [
         {
           "id": "Goal 4 G1",
@@ -5559,40 +5552,306 @@
           "id": "Goal 4 G690",
           "summary": "SAT algebra expression AST canonicalization and evaluation invariants (`src/topic-problem-sat-algebra-expressions.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G691",
           "summary": "SAT quadratic-functions expression AST construction and domain invariants (`src/topic-problem-sat-quadratic-functions-expressions.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G692",
           "summary": "SAT quantitative-data expression AST construction and domain invariants (`src/topic-problem-sat-quantitative-data-expressions.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G693",
           "summary": "ML exact expression parser grammar, precedence, and malformed-syntax rejection invariants (`src/topic-problem-ml-expressions.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G694",
           "summary": "SAT algebra core role-binding and domain specialization invariants (`src/topic-problem-sat-algebra-core.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G695",
           "summary": "SAT statistics-geometry core role-binding and domain specialization invariants (`src/topic-problem-sat-statistics-geometry-core.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G696",
+          "summary": "ML kernel-clustering numeric expression parser grammar, precedence, and cap invariants (`src/topic-problem-ml-kernel-clustering-expressions.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G697",
+          "summary": "SAT geometry certificate verification and rational-copy invariants (`src/topic-problem-sat-geometry-certificates.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G698",
+          "summary": "SAT sharing tools exact helper and witness invariants (`src/topic-problem-sat-sharing-tools.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G699",
+          "summary": "ML kernel-clustering core exact rational and source-binding invariants (`src/topic-problem-ml-kernel-clustering-core.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G700",
+          "summary": "SAT algebra end-to-end check and proof-closure invariants (`src/topic-problem-sat-algebra-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G701",
+          "summary": "SAT quadratic-functions end-to-end check and proof-closure invariants (`src/topic-problem-sat-quadratic-functions-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G702",
+          "summary": "SAT quantitative-data end-to-end check and figure-source invariants (`src/topic-problem-sat-quantitative-data-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G703",
+          "summary": "SAT statistics-geometry end-to-end check and figure-source invariants (`src/topic-problem-sat-statistics-geometry-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G704",
+          "summary": "SAT triangles-circles end-to-end check and figure-source invariants (`src/topic-problem-sat-triangles-circles-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G705",
+          "summary": "ML foundation end-to-end check and expected-stripping invariants (`src/topic-problem-ml-foundation-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G706",
+          "summary": "ML role-binding closed-key and operand-range invariants (`src/topic-problem-ml-bind-roles.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G707",
+          "summary": "ML classification core exact rational and source-binding invariants (`src/topic-problem-ml-classification-core.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G708",
+          "summary": "ML ensemble core exact rational and source-binding invariants (`src/topic-problem-ml-ensemble-core.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G709",
+          "summary": "ML margin core exact rational and source-binding invariants (`src/topic-problem-ml-margin-core.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G710",
+          "summary": "ML generative core exact rational and source-binding invariants (`src/topic-problem-ml-generative-core.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G711",
+          "summary": "ML neural-methods core exact rational and source-binding invariants (`src/topic-problem-ml-neural-methods-core.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G712",
+          "summary": "ML training-dynamics core exact rational and source-binding invariants (`src/topic-problem-ml-training-dynamics-core.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G713",
+          "summary": "ML network-operations core exact rational and source-binding invariants (`src/topic-problem-ml-network-operations-core.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G714",
+          "summary": "ML spatial-sequence core exact rational and source-binding invariants (`src/topic-problem-ml-spatial-sequence-core.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G715",
+          "summary": "ML sequence-attention core exact rational and source-binding invariants (`src/topic-problem-ml-sequence-attention-core.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G716",
+          "summary": "ML generative exact arithmetic invariants (`src/topic-problem-ml-generative-arithmetic.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G717",
+          "summary": "ML neural-methods exact arithmetic invariants (`src/topic-problem-ml-neural-methods-arithmetic.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G718",
+          "summary": "ML training-dynamics exact arithmetic invariants (`src/topic-problem-ml-training-dynamics-arithmetic.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G719",
+          "summary": "ML tensor exact arithmetic invariants (`src/topic-problem-ml-tensor-arithmetic.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G720",
+          "summary": "ML sequence-attention exact arithmetic invariants (`src/topic-problem-ml-sequence-attention-arithmetic.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G721",
+          "summary": "ML arithmetic trace canonicalization invariants (`src/topic-problem-ml-trace.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G722",
+          "summary": "ML original-roles preflight and operand-binding invariants (`src/topic-problem-ml-original-roles.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G723",
+          "summary": "ML ordered-sequences exact helper invariants (`src/topic-problem-ml-ordered-sequences.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G724",
+          "summary": "ML shared certificate verification invariants (`src/topic-problem-ml-shared-certificates.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G725",
+          "summary": "ML native certificate verification invariants (`src/topic-problem-ml-native-certificates.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G726",
+          "summary": "ML source graph builder DAG invariants (`src/topic-problem-ml-source-graph-builder.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G727",
+          "summary": "ML trace-construct recovery invariants (`src/topic-problem-ml-trace-construct.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G728",
+          "summary": "ML margin shared numeric certificate invariants (`src/topic-problem-ml-margin-shared-numeric-certificates.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G729",
+          "summary": "ML ensemble expression parser grammar invariants (`src/topic-problem-ml-ensemble-expressions.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G730",
+          "summary": "ML generative expression parser grammar invariants (`src/topic-problem-ml-generative-expressions.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G731",
+          "summary": "ML margin expression parser and audit invariants (`src/topic-problem-ml-margin-expressions.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G732",
+          "summary": "ML sequence-attention expression parser invariants (`src/topic-problem-ml-sequence-attention-expressions.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G733",
+          "summary": "ML linear-classifiers expression parser invariants (`src/topic-problem-ml-foundation-linear-classifiers-expressions.mjs`)",
           "prNumber": null,
           "status": "Unstarted (Backlog)",
           "risk": "High"
@@ -7130,6 +7389,131 @@
   ],
   "previousPRs": [
     {
+      "number": 648,
+      "title": "docs/tests.md: drop 9 sections for suites retired in #533 and test the headings (Goal 2); drives wait for the first hint",
+      "headRefName": "goal2-stale-test-docs",
+      "mergedAt": "2026-12-13T06:01:22Z",
+      "mergedAtCST": "2026-12-13 00:01 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/648",
+      "agent": "claude",
+      "explanation": "ml-latent-spectral.test.mjs, ml-sequence-attention.test.mjs",
+      "highlights": [
+        "ml-latent-spectral.test.mjs, ml-sequence-attention.test.mjs",
+        "sat-algebra, sat-triangles-circles, sat-foundation, sat-quadratic-functions, sat-quantitative-data, sat-statistics-geometry (each .test.mjs)",
+        "support/sat-mutations.mjs",
+        "doc-tokens.test.mjs did not catch them, because it checks only test/... paths, and these headings name the file without the folder."
+      ]
+    },
+    {
+      "number": 650,
+      "title": "Share exact probability arithmetic with explicit intermediate limits",
+      "headRefName": "codex/integer-root",
+      "mergedAt": "2026-12-13T05:54:50Z",
+      "mergedAtCST": "2026-12-12 23:54 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/650",
+      "agent": "codex",
+      "explanation": "Joint probability and inference now use the same rational arithmetic, factorial and integer root code with distinct fraction classes. Only inference bounds intermediate reduced values. Matched all 11,964 before and after comparisons across both families. Ad…",
+      "highlights": []
+    },
+    {
+      "number": 649,
+      "title": "Share exact arithmetic across margin and kernel calculations",
+      "headRefName": "codex/ml-row-audit",
+      "mergedAt": "2026-12-13T05:48:24Z",
+      "mergedAtCST": "2026-12-12 23:48 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/649",
+      "agent": "codex",
+      "explanation": "Keep each family’s active calculation local and pass its structural integer limit explicitly. Reuse the same rational, symbolic and operation tracing code. All 872 direct comparisons matched, including both limit boundaries. Replayed 468 archived ML inputs…",
+      "highlights": []
+    },
+    {
+      "number": 647,
+      "title": "Reuse the validated fraction table within each SAT proof",
+      "headRefName": "codex/normal-form-ids",
+      "mergedAt": "2026-12-13T05:41:48Z",
+      "mergedAtCST": "2026-12-12 23:41 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/647",
+      "agent": "codex",
+      "explanation": "Normal forms, radical rows and arithmetic operations now share a single validated table during recovery. Keep the original validation order and messages. Across 278 archived proofs, fraction conversions fell from 22,553 to 11,885 and median replay from 67.2…",
+      "highlights": []
+    },
+    {
+      "number": 646,
+      "title": "Test SAT recovery at the node, nesting and sequence limits",
+      "headRefName": "codex/recovery-bounds",
+      "mergedAt": "2026-12-13T05:38:36Z",
+      "mergedAtCST": "2026-12-12 23:38 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/646",
+      "agent": "codex",
+      "explanation": "Prove exact recovery at 63 nodes and depth 32 and ordered expansion at 4,096 entries. Check overflows, self references, unused pairs, incorrect lengths and accessor fields. All six fragment tests passed. The new test failed with the node bound changed to 62…",
+      "highlights": []
+    },
+    {
+      "number": 644,
+      "title": "Property for #632: no link target sits below content the browser may skip without JavaScript (Goal 3)",
+      "headRefName": "goal3-cv-anchors",
+      "mergedAt": "2026-12-13T05:35:05Z",
+      "mergedAtCST": "2026-12-12 23:35 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/644",
+      "agent": "claude",
+      "explanation": "It finds each content-visibility: auto rule in src/styles and src/math-practice that is not scoped under html.js.",
+      "highlights": [
+        "It finds each content-visibility: auto rule in src/styles and src/math-practice that is not scoped under html.js.",
+        "Each such rule must be a single class, so that the test can find its elements. A different selector fails, with a message to scope it under html.js.",
+        "It collects every fragment-link target from the links on all built pages.",
+        "On each page that has an element with that class, every target on that page must come before the first such element."
+      ]
+    },
+    {
+      "number": 645,
+      "title": "Share SAT storage recovery while retaining raw quadratic operation IDs",
+      "headRefName": "codex/sat-operations",
+      "mergedAt": "2026-12-13T05:31:34Z",
+      "mergedAtCST": "2026-12-12 23:31 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/645",
+      "agent": "codex",
+      "explanation": "Replace the duplicate quadratic reader and writer with the common implementation. Keep packed IDs, radical records and normal form tables specific to the families that support them. Compared all 59 historical quadratic encodings and 1,298 decoding results a…",
+      "highlights": []
+    },
+    {
+      "number": 643,
+      "title": "Reuse the ML graph builder for ensemble proofs",
+      "headRefName": "codex/ensemble-fragments",
+      "mergedAt": "2026-12-13T05:22:32Z",
+      "mergedAtCST": "2026-12-12 23:22 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/643",
+      "agent": "codex",
+      "explanation": "Emit direct fragments immediately so the ensemble builder still stops at the node limit. Preserve groups of ten and the original rule prefix. Matched 1,088 generated graphs including partial graphs and errors, plus 468 archived examples across 11 families.…",
+      "highlights": []
+    },
+    {
+      "number": 642,
+      "title": "Index only SAT subtrees large enough to share",
+      "headRefName": "codex/witness-keys",
+      "mergedAt": "2026-12-13T05:18:18Z",
+      "mergedAtCST": "2026-12-12 23:18 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/642",
+      "agent": "codex",
+      "explanation": "Count subtree size during the existing scan. Reuse the match at encoding time and assign IDs in the same order as before. The 278 archived encodings were byte-identical. String key calls fell from 154,979 to 20,350. Median instrumented replay across 11 pair…",
+      "highlights": []
+    },
+    {
+      "number": 641,
+      "title": "Drives: wait for the new URL after the versions and concepts link clicks (Goal 4 U4)",
+      "headRefName": "goal4-url-waits",
+      "mergedAt": "2026-12-13T05:12:21Z",
+      "mergedAtCST": "2026-12-12 23:12 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/641",
+      "agent": "claude",
+      "explanation": "versions: after the click on the card/46/v1.html link, the drive called waitForLoadState('load'). The old page is already loaded, so that call can return before the navigation starts.",
+      "highlights": [
+        "versions: after the click on the card/46/v1.html link, the drive called waitForLoadState('load'). The old page is already loaded, so that call can return before the navigation starts.",
+        "concepts: after the click on a family link, the drive had no wait.",
+        "Two other matches ([data-math-back] and [data-math-pick]) change the URL inside the page with pushState in the click handler, so they have no race.",
+        "versions: waitForURL('**/card/46/v1.html'), up to 10 s, in place of waitForLoadState('load')."
+      ]
+    },
+    {
       "number": 640,
       "title": "Drive flakes: a step after each wrong pick in miss, and a URL wait in mathpractice (Goal 4 U3)",
       "headRefName": "goal4-miss-steps",
@@ -7407,116 +7791,6 @@
       "url": "https://github.com/nuocmam/interesting-math-67/pull/621",
       "agent": "codex",
       "explanation": "For known task names, let the existing binder validate the entire source before use. Preserve validation before reporting unknown tasks and leave figure binders unchanged. Six internal calculator modules collapse into one shared entry. Validation walks fell…",
-      "highlights": []
-    },
-    {
-      "number": 620,
-      "title": "Use one query graph for ML classifiers and validation",
-      "headRefName": "codex/query-leaves",
-      "mergedAt": "2026-12-13T00:35:28Z",
-      "mergedAtCST": "2026-12-12 18:35 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/620",
-      "agent": "codex",
-      "explanation": "The two graphs use the same bounds and grouping. Supply their original rule prefixes at construction. Compared outputs and exceptions across 1,146 archived source occurrences in four ML foundation files. Trace isolation and unused export checks passed.",
-      "highlights": []
-    },
-    {
-      "number": 619,
-      "title": "Check SAT calibration inputs at both signed limits and reject sparse rows",
-      "headRefName": "codex/sat-density",
-      "mergedAt": "2026-12-13T00:30:39Z",
-      "mergedAtCST": "2026-12-12 18:30 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/619",
-      "agent": "codex",
-      "explanation": "Generate signed two-equation systems and check the exact decoded rows. Mutate one position at a time with an out-of-range integer, missing operand, repeated reference or missing role. Both SAT source boundary tests passed with 300 seeded cases each.",
-      "highlights": []
-    },
-    {
-      "number": 618,
-      "title": "Share the ML proof builder across margin and kernel problems",
-      "headRefName": "codex/graph-packing",
-      "mergedAt": "2026-12-13T00:28:08Z",
-      "mergedAtCST": "2026-12-12 18:28 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/618",
-      "agent": "codex",
-      "explanation": "Keep separate witness nodes and full paths for both b059 families. Reuse the existing compact builder for the recursive split, bounds checks and grouping. Compared 468 archived ML results and malformed inputs across 11 families. Targeted proof bounds and ML…",
-      "highlights": []
-    },
-    {
-      "number": 617,
-      "title": "Check proof size and depth in one bounded traversal",
-      "headRefName": "codex/measure-nodes",
-      "mergedAt": "2026-12-13T00:25:09Z",
-      "mergedAtCST": "2026-12-12 18:25 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/617",
-      "agent": "codex",
-      "explanation": "The old and new predicates agreed for 22,062 proof packing decisions. Median time for those checks fell from 35.31 to 25.25 ms in seven interleaved samples. Replayed 5,488 catalog results, 460 SAT inputs, 54 malformed inputs, 468 ML and 100 MathML sources.…",
-      "highlights": []
-    },
-    {
-      "number": 616,
-      "title": "Share SAT role decoding across three problem families",
-      "headRefName": "codex/sat-role-checks",
-      "mergedAt": "2026-12-13T00:22:28Z",
-      "mergedAtCST": "2026-12-12 18:22 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/616",
-      "agent": "codex",
-      "explanation": "Remove 80 net lines. Preserve per-family numeric constraints, fixed and variable array lengths and exact diagnostics. Compared all 219 archived sources and 4,559 mutations against the parent. Three targeted figure and certificate tests passed.",
-      "highlights": []
-    },
-    {
-      "number": 615,
-      "title": "Dispatch SAT checks by operation and reject accessor fields",
-      "headRefName": "codex/sat-source-boundary",
-      "mergedAt": "2026-12-13T00:20:00Z",
-      "mergedAtCST": "2026-12-12 18:20 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/615",
-      "agent": "codex",
-      "explanation": "Use the existing operation registry. Across 5,488 catalog records the SAT operation reads fell from 32,628 to 5,488. The digest of all catalog results, 460 archived SAT inputs and 54 malformed probes matched. Figure ownership checks remain exhaustive. Added…",
-      "highlights": []
-    },
-    {
-      "number": 614,
-      "title": "Track function names in one pass through the feature index",
-      "headRefName": "codex/hook-index",
-      "mergedAt": "2026-12-13T00:17:26Z",
-      "mergedAtCST": "2026-12-12 18:17 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/614",
-      "agent": "codex",
-      "explanation": "Avoid searching backward at every hook. Name checks dropped from 57,942 to 6,655. The full index matched across 5,983 input files and 445 hooks. Median 50 to 47 ms over seven interleaved runs per version without gates. Four feature map tests passed.",
-      "highlights": []
-    },
-    {
-      "number": 613,
-      "title": "Share proof bounds and dependency checks across statistics",
-      "headRefName": "codex/inference-proof-steps",
-      "mergedAt": "2026-12-13T00:14:08Z",
-      "mergedAtCST": "2026-12-12 18:14 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/613",
-      "agent": "codex",
-      "explanation": "Remove 139 net lines across 23 modules. Keep separate fraction parsing rules and permit repeated dependencies only where previously supported. All 17 targeted tests passed and 118 reviewed proofs matched their expected results.",
-      "highlights": []
-    },
-    {
-      "number": 612,
-      "title": "Decode each SAT source once and copy only the rational pairs",
-      "headRefName": "codex/certificate-isolation",
-      "mergedAt": "2026-12-12T19:56:55Z",
-      "mergedAtCST": "2026-12-12 13:56 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/612",
-      "agent": "codex",
-      "explanation": "Across 278 archived inputs, bind calls fell from 556 to 278. All four raw result digests matched. Replayed 460 SAT checks and checked 12,094 certificate objects for shared references. Added seeded mutation checks for fraction pairs and invalid identities.",
-      "highlights": []
-    },
-    {
-      "number": 611,
-      "title": "Build four ML arithmetic proofs with one constructor",
-      "headRefName": "codex/ml-trace-proofs",
-      "mergedAt": "2026-12-12T19:48:15Z",
-      "mergedAtCST": "2026-12-12 13:48 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/611",
-      "agent": "codex",
-      "explanation": "Keep the four binders, calculations, graphs and methods separate. Compare 468 archived inputs across 11 datasets and inject failures in all 170 affected constructions to check identical partial graphs. Nested trace test also passes. Leave the two packed pro…",
       "highlights": []
     }
   ],
@@ -11647,41 +11921,307 @@
     {
       "id": "G690",
       "title": "SAT algebra expression AST canonicalization and evaluation invariants (`src/topic-problem-sat-algebra-expressions.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G691",
       "title": "SAT quadratic-functions expression AST construction and domain invariants (`src/topic-problem-sat-quadratic-functions-expressions.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G692",
       "title": "SAT quantitative-data expression AST construction and domain invariants (`src/topic-problem-sat-quantitative-data-expressions.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G693",
       "title": "ML exact expression parser grammar, precedence, and malformed-syntax rejection invariants (`src/topic-problem-ml-expressions.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G694",
       "title": "SAT algebra core role-binding and domain specialization invariants (`src/topic-problem-sat-algebra-core.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G695",
       "title": "SAT statistics-geometry core role-binding and domain specialization invariants (`src/topic-problem-sat-statistics-geometry-core.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G696",
+      "title": "ML kernel-clustering numeric expression parser grammar, precedence, and cap invariants (`src/topic-problem-ml-kernel-clustering-expressions.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G697",
+      "title": "SAT geometry certificate verification and rational-copy invariants (`src/topic-problem-sat-geometry-certificates.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G698",
+      "title": "SAT sharing tools exact helper and witness invariants (`src/topic-problem-sat-sharing-tools.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G699",
+      "title": "ML kernel-clustering core exact rational and source-binding invariants (`src/topic-problem-ml-kernel-clustering-core.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G700",
+      "title": "SAT algebra end-to-end check and proof-closure invariants (`src/topic-problem-sat-algebra-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G701",
+      "title": "SAT quadratic-functions end-to-end check and proof-closure invariants (`src/topic-problem-sat-quadratic-functions-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G702",
+      "title": "SAT quantitative-data end-to-end check and figure-source invariants (`src/topic-problem-sat-quantitative-data-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G703",
+      "title": "SAT statistics-geometry end-to-end check and figure-source invariants (`src/topic-problem-sat-statistics-geometry-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G704",
+      "title": "SAT triangles-circles end-to-end check and figure-source invariants (`src/topic-problem-sat-triangles-circles-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G705",
+      "title": "ML foundation end-to-end check and expected-stripping invariants (`src/topic-problem-ml-foundation-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G706",
+      "title": "ML role-binding closed-key and operand-range invariants (`src/topic-problem-ml-bind-roles.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G707",
+      "title": "ML classification core exact rational and source-binding invariants (`src/topic-problem-ml-classification-core.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G708",
+      "title": "ML ensemble core exact rational and source-binding invariants (`src/topic-problem-ml-ensemble-core.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G709",
+      "title": "ML margin core exact rational and source-binding invariants (`src/topic-problem-ml-margin-core.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G710",
+      "title": "ML generative core exact rational and source-binding invariants (`src/topic-problem-ml-generative-core.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G711",
+      "title": "ML neural-methods core exact rational and source-binding invariants (`src/topic-problem-ml-neural-methods-core.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G712",
+      "title": "ML training-dynamics core exact rational and source-binding invariants (`src/topic-problem-ml-training-dynamics-core.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G713",
+      "title": "ML network-operations core exact rational and source-binding invariants (`src/topic-problem-ml-network-operations-core.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G714",
+      "title": "ML spatial-sequence core exact rational and source-binding invariants (`src/topic-problem-ml-spatial-sequence-core.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G715",
+      "title": "ML sequence-attention core exact rational and source-binding invariants (`src/topic-problem-ml-sequence-attention-core.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G716",
+      "title": "ML generative exact arithmetic invariants (`src/topic-problem-ml-generative-arithmetic.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G717",
+      "title": "ML neural-methods exact arithmetic invariants (`src/topic-problem-ml-neural-methods-arithmetic.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G718",
+      "title": "ML training-dynamics exact arithmetic invariants (`src/topic-problem-ml-training-dynamics-arithmetic.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G719",
+      "title": "ML tensor exact arithmetic invariants (`src/topic-problem-ml-tensor-arithmetic.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G720",
+      "title": "ML sequence-attention exact arithmetic invariants (`src/topic-problem-ml-sequence-attention-arithmetic.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G721",
+      "title": "ML arithmetic trace canonicalization invariants (`src/topic-problem-ml-trace.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G722",
+      "title": "ML original-roles preflight and operand-binding invariants (`src/topic-problem-ml-original-roles.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G723",
+      "title": "ML ordered-sequences exact helper invariants (`src/topic-problem-ml-ordered-sequences.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G724",
+      "title": "ML shared certificate verification invariants (`src/topic-problem-ml-shared-certificates.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G725",
+      "title": "ML native certificate verification invariants (`src/topic-problem-ml-native-certificates.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G726",
+      "title": "ML source graph builder DAG invariants (`src/topic-problem-ml-source-graph-builder.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G727",
+      "title": "ML trace-construct recovery invariants (`src/topic-problem-ml-trace-construct.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G728",
+      "title": "ML margin shared numeric certificate invariants (`src/topic-problem-ml-margin-shared-numeric-certificates.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G729",
+      "title": "ML ensemble expression parser grammar invariants (`src/topic-problem-ml-ensemble-expressions.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G730",
+      "title": "ML generative expression parser grammar invariants (`src/topic-problem-ml-generative-expressions.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G731",
+      "title": "ML margin expression parser and audit invariants (`src/topic-problem-ml-margin-expressions.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G732",
+      "title": "ML sequence-attention expression parser invariants (`src/topic-problem-ml-sequence-attention-expressions.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G733",
+      "title": "ML linear-classifiers expression parser invariants (`src/topic-problem-ml-foundation-linear-classifiers-expressions.mjs`)",
       "status": "Unstarted (Backlog)",
       "risk": "High",
       "prNumber": null
