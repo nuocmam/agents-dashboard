@@ -1,46 +1,26 @@
 {
   "repo": "nuocmam/interesting-math-67",
   "repoUrl": "https://github.com/nuocmam/interesting-math-67",
-  "lastUpdatedISO": "2026-12-13T06:11:44.327Z",
-  "lastUpdatedCST": "2026-12-13 00:11 CST",
+  "lastUpdatedISO": "2026-12-13T07:11:39.922Z",
+  "lastUpdatedCST": "2026-12-13 01:11 CST",
   "mainHead": {
-    "sha": "12a9ba241e",
-    "timeCST": "2026-12-13 00:01 CST",
-    "subject": "docs/tests.md: drop 9 sections for suites retired in #533 and test the headings (Goal 2); drives wait for the first hint (#648)"
+    "sha": "b82681891f",
+    "timeCST": "2026-12-13 01:07 CST",
+    "subject": "Collection property: any stored view marks the grid as filtered (#633) (Goal 3) (#661)"
   },
   "summary": {
     "totalOpenPRs": 100,
     "workerOpenPRs": 99,
     "queuedForGates": 99,
     "recentMergesTracked": 30,
-    "activeGateHolder": "codex"
+    "activeGateHolder": "free"
   },
   "gateSlot": {
-    "held": true,
-    "active": {
-      "agent": "codex",
-      "prNumber": 651,
-      "prTitle": "Check isolated arithmetic traces and compact proof paths",
-      "prUrl": "https://github.com/nuocmam/interesting-math-67/pull/651",
-      "branch": "codex/kernel-invariants",
-      "commit": "80610f172",
-      "sinceCST": "2026-12-13 00:04 CST",
-      "stage": "Holding the exclusive gate slot for PR #651 (Check isolated arithmetic traces and compact proof paths). Full gate suite running."
-    },
+    "held": false,
+    "active": null,
     "queue": [
       {
         "position": 1,
-        "prNumber": 651,
-        "title": "Check isolated arithmetic traces and compact proof paths",
-        "branch": "codex/kernel-invariants",
-        "agent": "codex",
-        "isDraft": true,
-        "url": "https://github.com/nuocmam/interesting-math-67/pull/651",
-        "role": "active",
-        "statusText": "Holding slot since 2026-12-13 00:04 CST"
-      },
-      {
-        "position": 2,
         "prNumber": 450,
         "title": "test: audit fixed bugs through #408",
         "branch": "codex/goal3-audit-402-408",
@@ -51,15 +31,26 @@
         "statusText": "Queued (Codex Goal 3 audit — after #405)"
       },
       {
-        "position": 3,
-        "prNumber": 439,
-        "title": "Settle reloadLatest immediately on already-installed/redundant worker (Goal 4 G21)",
-        "branch": "neon/g21-reload-settlement",
-        "agent": "neon",
+        "position": 2,
+        "prNumber": 652,
+        "title": "Check exact proof fields without sorting both key lists",
+        "branch": "codex/sat-shape",
+        "agent": "codex",
         "isDraft": true,
-        "url": "https://github.com/nuocmam/interesting-math-67/pull/439",
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/652",
         "role": "queued",
-        "statusText": "Queued (Neon Goal 4 — local check & lint passed)"
+        "statusText": "Queued (Codex)"
+      },
+      {
+        "position": 3,
+        "prNumber": 654,
+        "title": "Avoid rebuilding exact fractions for safe integer trace values",
+        "branch": "codex/ml-format",
+        "agent": "codex",
+        "isDraft": true,
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/654",
+        "role": "queued",
+        "statusText": "Queued (Codex)"
       },
       {
         "position": 4,
@@ -1125,10 +1116,10 @@
       "name": "Codex",
       "focus": "Goal 3 Fixed-Bug Properties, Phase 1/2 Reliability & Reachability",
       "accent": "amber",
-      "status": "Running Full Gates",
-      "statusTone": "active",
+      "status": "Queued Next (#405 Retry)",
+      "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "Holding the exclusive gate slot for PR #651 (Check isolated arithmetic traces and compact proof paths). Full gate suite running.",
+      "currentTask": "PR #405 hit two explainers-gate timeouts overnight (all other gates passed; left open as draft). Waiting to retry #405 in the gate slot. Draft PR #450 (Goal 3 audit through #408) is queued behind #405, with local Goal 2 pruning refactors (SAT graph helper, SAT bounds, shared gcd) staged across worktrees.",
       "claimedItems": [
         {
           "id": "Goal 3 Audit (#402–#408)",
@@ -1145,17 +1136,32 @@
       ],
       "openPRs": [
         {
-          "number": 651,
-          "title": "Check isolated arithmetic traces and compact proof paths",
-          "headRefName": "codex/kernel-invariants",
+          "number": 654,
+          "title": "Avoid rebuilding exact fractions for safe integer trace values",
+          "headRefName": "codex/ml-format",
           "isDraft": true,
-          "createdAtCST": "2026-12-13 00:03 CST",
-          "updatedAtCST": "2026-12-13 00:03 CST",
+          "createdAtCST": "2026-12-13 00:18 CST",
+          "updatedAtCST": "2026-12-13 00:18 CST",
           "checks": {
             "label": "Local gates only",
             "state": "none"
           },
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/651",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/654",
+          "agent": "codex",
+          "superseded": false
+        },
+        {
+          "number": 652,
+          "title": "Check exact proof fields without sorting both key lists",
+          "headRefName": "codex/sat-shape",
+          "isDraft": true,
+          "createdAtCST": "2026-12-13 00:13 CST",
+          "updatedAtCST": "2026-12-13 00:21 CST",
+          "checks": {
+            "label": "Local gates only",
+            "state": "none"
+          },
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/652",
           "agent": "codex",
           "superseded": false
         },
@@ -1176,6 +1182,17 @@
         }
       ],
       "recentMerges": [
+        {
+          "number": 651,
+          "title": "Check isolated arithmetic traces and compact proof paths",
+          "headRefName": "codex/kernel-invariants",
+          "mergedAt": "2026-12-13T06:12:39Z",
+          "mergedAtCST": "2026-12-13 00:12 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/651",
+          "agent": "codex",
+          "explanation": "Exercise signed structural limits in two active calculations and recover grouped fragments in both orders. Ensure string keys and numeric array indices stay distinct. All 11 tests passed. Forcing one shared limit and stripping one extra path component each…",
+          "highlights": []
+        },
         {
           "number": 650,
           "title": "Share exact probability arithmetic with explicit intermediate limits",
@@ -1252,17 +1269,6 @@
           "agent": "codex",
           "explanation": "Count subtree size during the existing scan. Reuse the match at encoding time and assign IDs in the same order as before. The 278 archived encodings were byte-identical. String key calls fell from 154,979 to 20,350. Median instrumented replay across 11 pair…",
           "highlights": []
-        },
-        {
-          "number": 628,
-          "title": "Pack SAT and ML proof fragments in one place",
-          "headRefName": "codex/packing-counts",
-          "mergedAt": "2026-12-13T01:13:37Z",
-          "mergedAtCST": "2026-12-12 19:13 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/628",
-          "agent": "codex",
-          "explanation": "Share splitting, path compression and first-fit grouping. When an empty group cannot hold a single item, split it without repeating the identical probe. All 1,000 generated inputs matched with 59,556 fit checks versus 66,635 before. Replayed 468 historical…",
-          "highlights": []
         }
       ]
     },
@@ -1286,131 +1292,131 @@
       "openPRs": [],
       "recentMerges": [
         {
-          "number": 648,
-          "title": "docs/tests.md: drop 9 sections for suites retired in #533 and test the headings (Goal 2); drives wait for the first hint",
-          "headRefName": "goal2-stale-test-docs",
-          "mergedAt": "2026-12-13T06:01:22Z",
-          "mergedAtCST": "2026-12-13 00:01 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/648",
+          "number": 661,
+          "title": "Collection property: any stored view marks the grid as filtered (#633) (Goal 3)",
+          "headRefName": "goal3-collection-mark-property",
+          "mergedAt": "2026-12-13T07:07:13Z",
+          "mergedAtCST": "2026-12-13 01:07 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/661",
           "agent": "claude",
-          "explanation": "ml-latent-spectral.test.mjs, ml-sequence-attention.test.mjs",
+          "explanation": "collection-order.test.mjs checks the mark for one fixed page with an empty stored view.",
           "highlights": [
-            "ml-latent-spectral.test.mjs, ml-sequence-attention.test.mjs",
-            "sat-algebra, sat-triangles-circles, sat-foundation, sat-quadratic-functions, sat-quantitative-data, sat-statistics-geometry (each .test.mjs)",
-            "support/sat-mutations.mjs",
-            "doc-tokens.test.mjs did not catch them, because it checks only test/... paths, and these headings name the file without the folder."
+            "collection-order.test.mjs checks the mark for one fixed page with an empty stored view.",
+            "js-hide-marks.test.mjs checks the source text: a mark before each early return and after the first filter pass.",
+            "No test checked the mark across many stored views and card sets.",
+            "In test/collection-counts.test.mjs, the fake grid now records its attributes. The property \"any stored view…\" (random card sets and odd stored values, such as proto, arrays, numbers and null) now also checks that data-filtered is set after start-up."
           ]
         },
         {
-          "number": 644,
-          "title": "Property for #632: no link target sits below content the browser may skip without JavaScript (Goal 3)",
-          "headRefName": "goal3-cv-anchors",
-          "mergedAt": "2026-12-13T05:35:05Z",
-          "mergedAtCST": "2026-12-12 23:35 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/644",
+          "number": 660,
+          "title": "Coach property: page width changes, and the coach still fits every pre-pick message after a resize (Goal 4)",
+          "headRefName": "goal4-coach-resize",
+          "mergedAt": "2026-12-13T06:58:41Z",
+          "mergedAtCST": "2026-12-13 00:58 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/660",
           "agent": "claude",
-          "explanation": "It finds each content-visibility: auto rule in src/styles and src/math-practice that is not scoped under html.js.",
+          "explanation": "The fake page now has a width. The height of a message depends on its length and the width.",
           "highlights": [
-            "It finds each content-visibility: auto rule in src/styles and src/math-practice that is not scoped under html.js.",
-            "Each such rule must be a single class, so that the test can find its elements. A different selector fails, with a message to scope it under html.js.",
-            "It collects every fragment-link target from the links on all built pages.",
-            "On each page that has an element with that class, every target on that page must come before the first such element."
+            "The fake page now has a width. The height of a message depends on its length and the width.",
+            "Two new events: narrow and wide. Each changes the width and fires resize.",
+            "After each resize, before a pick: the text does not change, and the coach height is at least the height of each of the 4 pre-pick messages at the new width.",
+            "Between resizes, the earlier rule stays: before a pick, the height does not change."
           ]
         },
         {
-          "number": 641,
-          "title": "Drives: wait for the new URL after the versions and concepts link clicks (Goal 4 U4)",
-          "headRefName": "goal4-url-waits",
-          "mergedAt": "2026-12-13T05:12:21Z",
-          "mergedAtCST": "2026-12-12 23:12 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/641",
+          "number": 659,
+          "title": "sitemap test reads the cached site for its no-URL build (about 0.5 CPU-s less) (Goal 1)",
+          "headRefName": "goal1-sitemap-cache",
+          "mergedAt": "2026-12-13T06:54:34Z",
+          "mergedAtCST": "2026-12-13 00:54 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/659",
           "agent": "claude",
-          "explanation": "versions: after the click on the card/46/v1.html link, the drive called waitForLoadState('load'). The old page is already loaded, so that call can return before the navigation starts.",
+          "explanation": "sitemap.test.mjs built the full site 3 times. Two builds need a base URL, so they must stay. The third build had no base URL (generateSite({ siteUrl: '' })). That is the same build as the gate's cached site, because SITE_URL defaults to '' and nothing in th…",
           "highlights": [
-            "versions: after the click on the card/46/v1.html link, the drive called waitForLoadState('load'). The old page is already loaded, so that call can return before the navigation starts.",
-            "concepts: after the click on a family link, the drive had no wait.",
-            "Two other matches ([data-math-back] and [data-math-pick]) change the URL inside the page with pushState in the click handler, so they have no race.",
-            "versions: waitForURL('**/card/46/v1.html'), up to 10 s, in place of waitForLoadState('load')."
+            "sitemap.test.mjs built the full site 3 times. Two builds need a base URL, so they must stay. The third build had no base URL (generateSite({ siteUrl: '' })). That is the same build as the gate's cached site, because SITE_URL defaults to '' and nothing in th…",
+            "The no-URL build now comes from builtSite() (the gate cache, or a normal build without the cache).",
+            "When SITE_URL is set in the environment, the test builds the site again with siteUrl: '', as before. So the test still checks a site with no base URL.",
+            "The test passes with the cache, and with `SITE_URL= set."
           ]
         },
         {
-          "number": 640,
-          "title": "Drive flakes: a step after each wrong pick in miss, and a URL wait in mathpractice (Goal 4 U3)",
-          "headRefName": "goal4-miss-steps",
-          "mergedAt": "2026-12-13T05:08:09Z",
-          "mergedAtCST": "2026-12-12 23:08 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/640",
+          "number": 658,
+          "title": "css-classes test: one word set in place of one regex per class (about 1 s less, same answer) (Goal 1)",
+          "headRefName": "goal1-css-classes-tokens",
+          "mergedAt": "2026-12-13T06:49:31Z",
+          "mergedAtCST": "2026-12-13 00:49 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/658",
           "agent": "claude",
-          "explanation": "The first gate run of #636 failed in verify-phone, in the miss feature: \"out of hearts, the choices wait for the next refill\" on card 21. The drive clicks a wrong choice on card 45 and on card 46, and checks the hearts only on card 21. I ran the feature 5 t…",
+          "explanation": "I timed each of the 129 test files alone on main, with the gate's site and catalog caches. The times are flat: the slowest file takes 3.7 s, and the total is about 91 s run one at a time. css-classes.test.mjs took 2.1 to 2.4 s, and almost all of it was CPU.",
           "highlights": [
-            "The first gate run of #636 failed in verify-phone, in the miss feature: \"out of hearts, the choices wait for the next refill\" on card 21. The drive clicks a wrong choice on card 45 and on card 46, and checks the hearts only on card 21. I ran the feature 5 t…",
-            "After the wrong pick on each card, the drive now has a step:",
-            "Card 45: the hearts line must show \"1 heart left\".",
-            "Card 46: the hearts line must show \"0 hearts left\"."
+            "I timed each of the 129 test files alone on main, with the gate's site and catalog caches. The times are flat: the slowest file takes 3.7 s, and the total is about 91 s run one at a time. css-classes.test.mjs took 2.1 to 2.4 s, and almost all of it was CPU.",
+            "Its main test built a new regex for each of the 300+ stylesheet classes. Each regex then scanned 26.6 MB of source text.",
+            "Split the source text once on [^\\w-]+ into a Set of words.",
+            "A class is named when it is in that set, or when it starts with a built prefix--, as before."
           ]
         },
         {
-          "number": 639,
-          "title": "Recatch gold property for #630, and fixed-bug inventory through #638 (Goal 3)",
-          "headRefName": "goal3-recatch-property",
-          "mergedAt": "2026-12-13T05:01:44Z",
-          "mergedAtCST": "2026-12-12 23:01 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/639",
+          "number": 657,
+          "title": "The card coach keeps its tallest pre-pick height, so the answers do not move when its text changes (Goal 4)",
+          "headRefName": "goal4-coach-steady",
+          "mergedAt": "2026-12-13T06:38:23Z",
+          "mergedAtCST": "2026-12-13 00:38 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/657",
           "agent": "claude",
-          "explanation": "test/past-fixes-inventory.md records each fixed bug and the test that covers it. The last audit was through #609. This PR audits the 30 merges from #610 to #638. One fix had only an example test, so this PR adds a property test for it.",
+          "explanation": "On a card, the coach box is above the answers. Before the first pick, its text changes up to 3 times: the greeting, then a message after a hint or the weakness, then the rules (\"Ready to catch it?…\") when the answers come into view. Each longer message made…",
           "highlights": [
-            "test/past-fixes-inventory.md records each fixed bug and the test that covers it. The last audit was through #609. This PR audits the 30 merges from #610 to #638. One fix had only an example test, so this PR adds a property test for it.",
-            "It starts a random card after a first catch, at the 1000 cap, just below the cap (993 to 999), or at a random amount.",
-            "It does 0 to 12 recatches. After each one, the result must equal the gold that the ledger gained, and the total must not go above the cap.",
-            "It writes an older copy of the ledger, as another tab could, with a value between the start and the new total. After the sync, the card must still have the new total."
+            "On a card, the coach box is above the answers. Before the first pick, its text changes up to 3 times: the greeting, then a message after a hint or the weakness, then the rules (\"Ready to catch it?…\") when the answers come into view. Each longer message made…",
+            "I measured the jump on 3 phones and 3 cards (4, 45, 120). When the rules replaced the greeting, the answers moved down 24 px on iPhone SE and Pixel 7, and 49 px on iPhone 15. The rules show when the answers are 60% in view, which is about when a learner tap…",
+            "In initCoach (src/client/onboarding.js):",
+            "The 4 pre-pick messages are named constants. The words do not change."
           ]
         },
         {
-          "number": 638,
-          "title": "History log test: fill the log to the limit instead of 4000 writes, and check which events are dropped (Goal 1)",
-          "headRefName": "goal1-history-test",
-          "mergedAt": "2026-12-13T04:56:56Z",
-          "mergedAtCST": "2026-12-12 22:56 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/638",
+          "number": 656,
+          "title": "Test that drives click choices only through pick() and open hints only through openHints() (Goal 4)",
+          "headRefName": "goal4-drive-clicks",
+          "mergedAt": "2026-12-13T06:30:58Z",
+          "mergedAtCST": "2026-12-13 00:30 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/656",
           "agent": "claude",
-          "explanation": "test/profiles.test.mjs \"the history log keeps events in order and keeps only the newest ones\" took 4.75 s in the gate's check stage. It called logEvent LOG_MAX + 5 times (4005). Each call reads and writes the whole log, so the work grows with the square of…",
+          "explanation": "openHints(page) clicks the hints summary and waits for the first hint, because the toggle handler can move the choices.",
           "highlights": [
-            "test/profiles.test.mjs \"the history log keeps events in order and keeps only the newest ones\" took 4.75 s in the gate's check stage. It called logEvent LOG_MAX + 5 times (4005). Each call reads and writes the whole log, so the work grows with the square of…",
-            "The test writes a log of LOG_MAX - 1 numbered events into storage. Then it calls logEvent 6 times.",
-            "It checks that the log has LOG_MAX events, that the 5 oldest events (0 to 4) are gone, and that the 6 new events are last, in order.",
-            "The old test checked only the length and that the first event was a \"page\" event. The new test also checks which events are dropped."
+            "openHints(page) clicks the hints summary and waits for the first hint, because the toggle handler can move the choices.",
+            "pick(choice) focuses a choice before it clicks it. Focus makes the coach show the rules at once, so the coach text does not grow under the click.",
+            "A new drive that clicks a choice or the hints summary directly brings the flake back. This PR adds a test that stops that.",
+            "pick() must focus, then click."
           ]
         },
         {
-          "number": 637,
-          "title": "Invariant test: content hidden under html.js until a data-* mark always gets the mark (Goal 4 U1)",
-          "headRefName": "goal4-js-hide-marks",
-          "mergedAt": "2026-12-13T04:53:52Z",
-          "mergedAtCST": "2026-12-12 22:53 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/637",
+          "number": 655,
+          "title": "Property: the card coach tells the rules at most once, never after a pick, for any order of events (Goal 4)",
+          "headRefName": "goal4-coach-rules",
+          "mergedAt": "2026-12-13T06:27:31Z",
+          "mergedAtCST": "2026-12-13 00:27 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/655",
           "agent": "claude",
-          "explanation": "It finds each CSS rule in src/styles and src/math-practice that has display: none and a selector html.js ... :not([data-*]). For each one, a script in src/client or src/math-practice must call setAttribute with that mark.",
+          "explanation": "On a card, the coach first greets a newcomer. Before the first pick, it tells the rules (\"Ready to catch it?…\") once. initCoach in src/client/onboarding.js does this from 3 sources: focusin on the choices, a mouse pointerenter, and an IntersectionObserver t…",
           "highlights": [
-            "It finds each CSS rule in src/styles and src/math-practice that has display: none and a selector html.js ... :not([data-*]). For each one, a script in src/client or src/math-practice must call setAttribute with that mark.",
-            "In initCollection, after the grid check, each bare return; must have setAttribute(\"data-filtered\", \"\") on the line before it. A one-line if (...) return; in the function's own body fails. The mark must also come right after the first apply().",
-            "I ran the test on a copy of src with four breaks, one at a time. Each break made the test fail:",
-            "Removed the mark before the early return."
+            "On a card, the coach first greets a newcomer. Before the first pick, it tells the rules (\"Ready to catch it?…\") once. initCoach in src/client/onboarding.js does this from 3 sources: focusin on the choices, a mouse pointerenter, and an IntersectionObserver t…",
+            "It runs initCoach in vm with a fake page, and makes random sequences of 0 to 12 events from 11 kinds: focus, mouse hover, touch hover, scroll down, scroll back to the top, the choices coming into view, hints, the weakness, a wrong pick, a right pick and a r…",
+            "For each sequence:",
+            "The coach shows and first says \"New here?\"."
           ]
         },
         {
-          "number": 636,
-          "title": "Gem Board move search checks only the swapped gems' lines on a settled board (Goal 1)",
-          "headRefName": "goal1-gem-move",
-          "mergedAt": "2026-12-13T04:50:42Z",
-          "mergedAtCST": "2026-12-12 22:50 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/636",
+          "number": 653,
+          "title": "Offline smoke checks the collection grid mark (#633) and card paper texture (#631) with no network (Goal 4)",
+          "headRefName": "goal4-offline-marks",
+          "mergedAt": "2026-12-13T06:21:22Z",
+          "mergedAtCST": "2026-12-13 00:21 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/653",
           "agent": "claude",
-          "explanation": "The slowest test in the gate's check stage was gemboard.test.mjs \"a turn leaves a playable board…\": 16.2 s of the 26 s test run. It plays 30 games of 500 turns. The cost is in gemMove. For each of up to 84 swaps, it scanned the whole board with gemMatches.…",
+          "explanation": "Two recent changes depend on client code that must also run offline:",
           "highlights": [
-            "The slowest test in the gate's check stage was gemboard.test.mjs \"a turn leaves a playable board…\": 16.2 s of the 26 s test run. It plays 30 games of 500 turns. The cost is in gemMove. For each of up to 84 swaps, it scanned the whole board with gemMatches.…",
-            "New gemLineThrough(cells, size, index): true when the gem at index is in a line of 3 or more, in its row or its column.",
-            "gemMove first checks whether the board already has a line. When it has none, a new line after a swap must pass through one of the two swapped gems. So gemMove checks only those two gems with gemLineThrough.",
-            "When the board already has a line, gemMove scans the whole board after each swap, as before. So the result is the same for every board."
+            "Two recent changes depend on client code that must also run offline:",
+            "#633: under html.js, the collection grid hides its cards until initCollection sets data-filtered on the grid. If the script did not run offline, the collection would show no cards.",
+            "#631: the card paper texture is now cached in session storage as a PNG data URL.",
+            "npm run smoke:offline opened these pages offline, but it only counted main. It did not check that the grid was marked or that the paper texture was set."
           ]
         }
       ]
@@ -1423,7 +1429,7 @@
       "status": "Standing By",
       "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "Completed Goal 4 invariants G1–G633 (97 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G55, G56, G57, G58, G59, G60, G61, G62, G63, G64, G65, G66, G67, G68, G69, G70, G71, G72, G73, G74, G75, G76, G77, G78, G79, G80, G81, G82, G83, G84, G85, G86, G87, G88, G89, G90, G91, G92, G93, G94, G95, G96, G97, G98, G99, G100, G101, G102, G103, G104, G105, G106, G107, G108, G109, G110, G111, G112, G113, G114, G115, G116, G117, G118, G119, G120, G121, G122, G123, G124, G128, G129, G139, G140, G141, G142, G143, G144, G145, G146, G147, G148, G149, G150, G151, G153, G154, G155, G156, G160, G162, G163, G164, G165, G166, G167, G169, G170, G173, G177, G179, G181, G182, G184, G186, G187, G188, G189, G190, G191, G192, G193, G195, G196, G197, G198, G199, G200, G201, G202, G204, G205, G206, G211, G212, G213, G214, G215, G216, G217, G218, G219, G220, G221, G222, G223, G224, G225, G226, G227, G228, G229, G230, G231, G232, G233, G234, G235, G236, G237, G238, G239, G240, G241, G242, G243, G244, G245, G246, G247, G248, G249, G250, G251, G252, G253, G254, G255, G256, G257, G258, G259, G260, G261, G262, G263, G264, G265, G266, G267, G268, G269, G270, G271, G272, G273, G274, G275, G276, G277, G278, G279, G280, G281, G282, G283, G284, G285, G286, G287, G288, G293, G294, G295, G296, G297, G298, G300, G301, G302, G303, G304, G305, G306, G307, G308, G309, G310, G311, G312, G313, G314, G315, G316, G317, G318, G319, G320, G321, G322, G323, G324, G325, G326, G327, G328, G329, G330, G331, G332, G333, G334, G335, G336, G337, G338, G339, G340, G341, G342, G343, G344, G345, G346, G347, G348, G349, G350, G351, G352, G353, G354, G355, G356, G357, G358, G359, G361, G362, G363, G364, G365, G366, G367, G368, G369, G370, G371, G372, G373, G375, G376, G377, G378, G379, G380, G381, G383, G384, G385, G386, G387, G388, G389, G390, G391, G392, G393, G394, G395, G396, G397, G398, G399, G400, G401, G402, G403, G404, G405, G407, G408, G409, G411, G412, G413, G414, G415, G416, G417, G419, G420, G421, G423, G424, G425, G428, G429, G431, G432, G433, G435, G436, G437, G438, G439, G440, G443, G444, G445, G446, G447, G448, G449, G450, G451, G452, G453, G454, G455, G456, G457, G458, G459, G460, G461, G462, G463, G464, G465, G466, G467, G468, G469, G470, G471, G472, G473, G474, G475, G476, G477, G478, G479, G480, G481, G484, G485, G489, G490, G491, G492, G493, G494, G495, G496, G497, G498, G499, G500, G601, G602, G603, G604, G605, G606, G607, G608, G609, G610, G611, G612, G613, G614, G615, G616, G617, G618, G619, G620, G621, G622, G627, G628, G629, G630, G631, G632, G634, G635, G636, G637, G638, G639, G640, G641, G642, G643, G644, G645, G646, G647, G648, G649, G650, G651, G652, G653, G654, G655, G656, G657, G658, G659, G660, G661, G662, G663, G664, G665, G666, G667, G668, G669, G670, G671, G672, G673, G674, G675, G676, G677, G678, G679, G680, G681, G682, G683, G684, G685, G686, G687, G688, G689, G690, G691, G692, G693, G694, G695, G696, G697, G698, G699, G700, G701, G702, G703, G704, G705, G706, G707, G708, G709, G710, G711, G712, G713, G714, G715, G716, G717, G718, G719, G720, G721, G722, G723, G724, G725, G726, G727, G728, G729, G730, G731, G732, G733, G501, G502, G503, G504, G505, G506, G507, G508, G509, G510. Standing by for next invariant or gate slot.",
+      "currentTask": "Completed Goal 4 invariants G1–G633 (96 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G55, G56, G57, G58, G59, G60, G61, G62, G63, G64, G65, G66, G67, G68, G69, G70, G71, G72, G73, G74, G75, G76, G77, G78, G79, G80, G81, G82, G83, G84, G85, G86, G87, G88, G89, G90, G91, G92, G93, G94, G95, G96, G97, G98, G99, G100, G101, G102, G103, G104, G105, G106, G107, G108, G109, G110, G111, G112, G113, G114, G115, G116, G117, G118, G119, G120, G121, G122, G123, G124, G128, G129, G139, G140, G141, G142, G143, G144, G145, G146, G147, G148, G149, G150, G151, G153, G154, G155, G156, G160, G162, G163, G164, G165, G166, G167, G169, G170, G173, G177, G179, G181, G182, G184, G186, G187, G188, G189, G190, G191, G192, G193, G195, G196, G197, G198, G199, G200, G201, G202, G204, G205, G206, G211, G212, G213, G214, G215, G216, G217, G218, G219, G220, G221, G222, G223, G224, G225, G226, G227, G228, G229, G230, G231, G232, G233, G234, G235, G236, G237, G238, G239, G240, G241, G242, G243, G244, G245, G246, G247, G248, G249, G250, G251, G252, G253, G254, G255, G256, G257, G258, G259, G260, G261, G262, G263, G264, G265, G266, G267, G268, G269, G270, G271, G272, G273, G274, G275, G276, G277, G278, G279, G280, G281, G282, G283, G284, G285, G286, G287, G288, G293, G294, G295, G296, G297, G298, G300, G301, G302, G303, G304, G305, G306, G307, G308, G309, G310, G311, G312, G313, G314, G315, G316, G317, G318, G319, G320, G321, G322, G323, G324, G325, G326, G327, G328, G329, G330, G331, G332, G333, G334, G335, G336, G337, G338, G339, G340, G341, G342, G343, G344, G345, G346, G347, G348, G349, G350, G351, G352, G353, G354, G355, G356, G357, G358, G359, G361, G362, G363, G364, G365, G366, G367, G368, G369, G370, G371, G372, G373, G375, G376, G377, G378, G379, G380, G381, G383, G384, G385, G386, G387, G388, G389, G390, G391, G392, G393, G394, G395, G396, G397, G398, G399, G400, G401, G402, G403, G404, G405, G407, G408, G409, G411, G412, G413, G414, G415, G416, G417, G419, G420, G421, G423, G424, G425, G428, G429, G431, G432, G433, G435, G436, G437, G438, G439, G440, G443, G444, G445, G446, G447, G448, G449, G450, G451, G452, G453, G454, G455, G456, G457, G458, G459, G460, G461, G462, G463, G464, G465, G466, G467, G468, G469, G470, G471, G472, G473, G474, G475, G476, G477, G478, G479, G480, G481, G484, G485, G489, G490, G491, G492, G493, G494, G495, G496, G497, G498, G499, G500, G601, G602, G603, G604, G605, G606, G607, G608, G609, G610, G611, G612, G613, G614, G615, G616, G617, G618, G619, G620, G621, G622, G627, G628, G629, G630, G631, G632, G634, G635, G636, G637, G638, G639, G640, G641, G642, G643, G644, G645, G646, G647, G648, G649, G650, G651, G652, G653, G654, G655, G656, G657, G658, G659, G660, G661, G662, G663, G664, G665, G666, G667, G668, G669, G670, G671, G672, G673, G674, G675, G676, G677, G678, G679, G680, G681, G682, G683, G684, G685, G686, G687, G688, G689, G690, G691, G692, G693, G694, G695, G696, G697, G698, G699, G700, G701, G702, G703, G704, G705, G706, G707, G708, G709, G710, G711, G712, G713, G714, G715, G716, G717, G718, G719, G720, G721, G722, G723, G724, G725, G726, G727, G728, G729, G730, G731, G732, G733, G734, G735, G736, G737, G738, G739, G740, G741, G742, G743, G744, G745, G746, G747, G748, G749, G750, G751, G752, G753, G754, G755, G756, G757, G758, G759, G760, G761, G762, G763, G764, G765, G766, G767, G768, G769, G770, G771, G501, G502, G503, G504, G505, G506, G507, G508, G509, G510. Standing by for next invariant or gate slot.",
       "claimedItems": [
         {
           "id": "Goal 4 G1",
@@ -5818,40 +5824,306 @@
           "id": "Goal 4 G728",
           "summary": "ML margin shared numeric certificate invariants (`src/topic-problem-ml-margin-shared-numeric-certificates.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G729",
           "summary": "ML ensemble expression parser grammar invariants (`src/topic-problem-ml-ensemble-expressions.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G730",
           "summary": "ML generative expression parser grammar invariants (`src/topic-problem-ml-generative-expressions.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G731",
           "summary": "ML margin expression parser and audit invariants (`src/topic-problem-ml-margin-expressions.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G732",
           "summary": "ML sequence-attention expression parser invariants (`src/topic-problem-ml-sequence-attention-expressions.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G733",
           "summary": "ML linear-classifiers expression parser invariants (`src/topic-problem-ml-foundation-linear-classifiers-expressions.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G734",
+          "summary": "ML linear-classifiers core exact rational and source-binding invariants (`src/topic-problem-ml-foundation-linear-classifiers-core.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G735",
+          "summary": "ML linear-regression core exact rational and source-binding invariants (`src/topic-problem-ml-foundation-linear-regression-core.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G736",
+          "summary": "ML regression-capacity core exact rational and source-binding invariants (`src/topic-problem-ml-foundation-regression-capacity-core.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G737",
+          "summary": "ML validation-regularization core exact rational and source-binding invariants (`src/topic-problem-ml-foundation-validation-regularization-core.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G738",
+          "summary": "ML foundation query graph builder invariants (`src/topic-problem-ml-foundation-query-graph.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G739",
+          "summary": "ML linear-regression graph builder DAG invariants (`src/topic-problem-ml-foundation-linear-regression-graph.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G740",
+          "summary": "ML regression-capacity graph builder DAG invariants (`src/topic-problem-ml-foundation-regression-capacity-graph.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G741",
+          "summary": "ML foundation base graph builder DAG invariants (`src/topic-problem-ml-foundation-graph.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G742",
+          "summary": "ML classification graph builder DAG invariants (`src/topic-problem-ml-classification-graph.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G743",
+          "summary": "ML ensemble graph builder DAG invariants (`src/topic-problem-ml-ensemble-graph.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G744",
+          "summary": "ML generative graph builder DAG invariants (`src/topic-problem-ml-generative-graph.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G745",
+          "summary": "ML margin graph builder DAG invariants (`src/topic-problem-ml-margin-graph.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G746",
+          "summary": "ML kernel-clustering graph builder DAG invariants (`src/topic-problem-ml-kernel-clustering-graph.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G747",
+          "summary": "ML classification exact calculation invariants (`src/topic-problem-ml-classification-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G748",
+          "summary": "ML ensemble exact calculation invariants (`src/topic-problem-ml-ensemble-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G749",
+          "summary": "ML generative exact calculation invariants (`src/topic-problem-ml-generative-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G750",
+          "summary": "ML margin exact calculation invariants (`src/topic-problem-ml-margin-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G751",
+          "summary": "ML kernel-clustering exact calculation invariants (`src/topic-problem-ml-kernel-clustering-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G752",
+          "summary": "ML neural-methods exact calculation invariants (`src/topic-problem-ml-neural-methods-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G753",
+          "summary": "ML training-dynamics exact calculation invariants (`src/topic-problem-ml-training-dynamics-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G754",
+          "summary": "ML network-operations exact calculation invariants (`src/topic-problem-ml-network-operations-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G755",
+          "summary": "ML spatial-sequence exact calculation invariants (`src/topic-problem-ml-spatial-sequence-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G756",
+          "summary": "ML sequence-attention exact calculation invariants (`src/topic-problem-ml-sequence-attention-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G757",
+          "summary": "ML latent-spectral exact calculation invariants (`src/topic-problem-ml-latent-spectral-calculations.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G758",
+          "summary": "ML learning-setup exact calculation invariants (`src/topic-problem-ml-foundation-learning-setup.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G759",
+          "summary": "ML linear-regression end-to-end proof-graph invariants (`src/topic-problem-ml-foundation-linear-regression.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G760",
+          "summary": "ML linear-classifiers end-to-end proof-graph invariants (`src/topic-problem-ml-foundation-linear-classifiers.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G761",
+          "summary": "ML regression-capacity end-to-end proof-graph invariants (`src/topic-problem-ml-foundation-regression-capacity.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G762",
+          "summary": "ML validation-regularization end-to-end proof-graph invariants (`src/topic-problem-ml-foundation-validation-regularization.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G763",
+          "summary": "ML latent-spectral exact quadratic-field arithmetic invariants (`src/topic-problem-ml-latent-spectral-arithmetic.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G764",
+          "summary": "ML classification end-to-end construct proof-graph invariants (`src/topic-problem-ml-classification-construct.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G765",
+          "summary": "ML ensemble end-to-end construct proof-graph invariants (`src/topic-problem-ml-ensemble-construct.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G766",
+          "summary": "ML generative end-to-end construct proof-graph invariants (`src/topic-problem-ml-generative-construct.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G767",
+          "summary": "ML margin end-to-end construct proof-graph invariants (`src/topic-problem-ml-margin-construct.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G768",
+          "summary": "ML kernel-clustering end-to-end construct proof-graph invariants (`src/topic-problem-ml-kernel-clustering-construct.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G769",
+          "summary": "ML neural-methods end-to-end construct proof-graph invariants (`src/topic-problem-ml-neural-methods-construct.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G770",
+          "summary": "ML training-dynamics end-to-end construct proof-graph invariants (`src/topic-problem-ml-training-dynamics-construct.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G771",
+          "summary": "ML network-operations end-to-end construct proof-graph invariants (`src/topic-problem-ml-network-operations-construct.mjs`)",
           "prNumber": null,
           "status": "Unstarted (Backlog)",
           "risk": "High"
@@ -7367,27 +7639,151 @@
           "url": "https://github.com/nuocmam/interesting-math-67/pull/440",
           "agent": "neon",
           "superseded": false
-        },
-        {
-          "number": 439,
-          "title": "Settle reloadLatest immediately on already-installed/redundant worker (Goal 4 G21)",
-          "headRefName": "neon/g21-reload-settlement",
-          "isDraft": true,
-          "createdAtCST": "2026-12-11 01:22 CST",
-          "updatedAtCST": "2026-12-11 01:22 CST",
-          "checks": {
-            "label": "Local gates only",
-            "state": "none"
-          },
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/439",
-          "agent": "neon",
-          "superseded": false
         }
       ],
       "recentMerges": []
     }
   ],
   "previousPRs": [
+    {
+      "number": 661,
+      "title": "Collection property: any stored view marks the grid as filtered (#633) (Goal 3)",
+      "headRefName": "goal3-collection-mark-property",
+      "mergedAt": "2026-12-13T07:07:13Z",
+      "mergedAtCST": "2026-12-13 01:07 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/661",
+      "agent": "claude",
+      "explanation": "collection-order.test.mjs checks the mark for one fixed page with an empty stored view.",
+      "highlights": [
+        "collection-order.test.mjs checks the mark for one fixed page with an empty stored view.",
+        "js-hide-marks.test.mjs checks the source text: a mark before each early return and after the first filter pass.",
+        "No test checked the mark across many stored views and card sets.",
+        "In test/collection-counts.test.mjs, the fake grid now records its attributes. The property \"any stored view…\" (random card sets and odd stored values, such as proto, arrays, numbers and null) now also checks that data-filtered is set after start-up."
+      ]
+    },
+    {
+      "number": 660,
+      "title": "Coach property: page width changes, and the coach still fits every pre-pick message after a resize (Goal 4)",
+      "headRefName": "goal4-coach-resize",
+      "mergedAt": "2026-12-13T06:58:41Z",
+      "mergedAtCST": "2026-12-13 00:58 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/660",
+      "agent": "claude",
+      "explanation": "The fake page now has a width. The height of a message depends on its length and the width.",
+      "highlights": [
+        "The fake page now has a width. The height of a message depends on its length and the width.",
+        "Two new events: narrow and wide. Each changes the width and fires resize.",
+        "After each resize, before a pick: the text does not change, and the coach height is at least the height of each of the 4 pre-pick messages at the new width.",
+        "Between resizes, the earlier rule stays: before a pick, the height does not change."
+      ]
+    },
+    {
+      "number": 659,
+      "title": "sitemap test reads the cached site for its no-URL build (about 0.5 CPU-s less) (Goal 1)",
+      "headRefName": "goal1-sitemap-cache",
+      "mergedAt": "2026-12-13T06:54:34Z",
+      "mergedAtCST": "2026-12-13 00:54 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/659",
+      "agent": "claude",
+      "explanation": "sitemap.test.mjs built the full site 3 times. Two builds need a base URL, so they must stay. The third build had no base URL (generateSite({ siteUrl: '' })). That is the same build as the gate's cached site, because SITE_URL defaults to '' and nothing in th…",
+      "highlights": [
+        "sitemap.test.mjs built the full site 3 times. Two builds need a base URL, so they must stay. The third build had no base URL (generateSite({ siteUrl: '' })). That is the same build as the gate's cached site, because SITE_URL defaults to '' and nothing in th…",
+        "The no-URL build now comes from builtSite() (the gate cache, or a normal build without the cache).",
+        "When SITE_URL is set in the environment, the test builds the site again with siteUrl: '', as before. So the test still checks a site with no base URL.",
+        "The test passes with the cache, and with `SITE_URL= set."
+      ]
+    },
+    {
+      "number": 658,
+      "title": "css-classes test: one word set in place of one regex per class (about 1 s less, same answer) (Goal 1)",
+      "headRefName": "goal1-css-classes-tokens",
+      "mergedAt": "2026-12-13T06:49:31Z",
+      "mergedAtCST": "2026-12-13 00:49 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/658",
+      "agent": "claude",
+      "explanation": "I timed each of the 129 test files alone on main, with the gate's site and catalog caches. The times are flat: the slowest file takes 3.7 s, and the total is about 91 s run one at a time. css-classes.test.mjs took 2.1 to 2.4 s, and almost all of it was CPU.",
+      "highlights": [
+        "I timed each of the 129 test files alone on main, with the gate's site and catalog caches. The times are flat: the slowest file takes 3.7 s, and the total is about 91 s run one at a time. css-classes.test.mjs took 2.1 to 2.4 s, and almost all of it was CPU.",
+        "Its main test built a new regex for each of the 300+ stylesheet classes. Each regex then scanned 26.6 MB of source text.",
+        "Split the source text once on [^\\w-]+ into a Set of words.",
+        "A class is named when it is in that set, or when it starts with a built prefix--, as before."
+      ]
+    },
+    {
+      "number": 657,
+      "title": "The card coach keeps its tallest pre-pick height, so the answers do not move when its text changes (Goal 4)",
+      "headRefName": "goal4-coach-steady",
+      "mergedAt": "2026-12-13T06:38:23Z",
+      "mergedAtCST": "2026-12-13 00:38 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/657",
+      "agent": "claude",
+      "explanation": "On a card, the coach box is above the answers. Before the first pick, its text changes up to 3 times: the greeting, then a message after a hint or the weakness, then the rules (\"Ready to catch it?…\") when the answers come into view. Each longer message made…",
+      "highlights": [
+        "On a card, the coach box is above the answers. Before the first pick, its text changes up to 3 times: the greeting, then a message after a hint or the weakness, then the rules (\"Ready to catch it?…\") when the answers come into view. Each longer message made…",
+        "I measured the jump on 3 phones and 3 cards (4, 45, 120). When the rules replaced the greeting, the answers moved down 24 px on iPhone SE and Pixel 7, and 49 px on iPhone 15. The rules show when the answers are 60% in view, which is about when a learner tap…",
+        "In initCoach (src/client/onboarding.js):",
+        "The 4 pre-pick messages are named constants. The words do not change."
+      ]
+    },
+    {
+      "number": 656,
+      "title": "Test that drives click choices only through pick() and open hints only through openHints() (Goal 4)",
+      "headRefName": "goal4-drive-clicks",
+      "mergedAt": "2026-12-13T06:30:58Z",
+      "mergedAtCST": "2026-12-13 00:30 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/656",
+      "agent": "claude",
+      "explanation": "openHints(page) clicks the hints summary and waits for the first hint, because the toggle handler can move the choices.",
+      "highlights": [
+        "openHints(page) clicks the hints summary and waits for the first hint, because the toggle handler can move the choices.",
+        "pick(choice) focuses a choice before it clicks it. Focus makes the coach show the rules at once, so the coach text does not grow under the click.",
+        "A new drive that clicks a choice or the hints summary directly brings the flake back. This PR adds a test that stops that.",
+        "pick() must focus, then click."
+      ]
+    },
+    {
+      "number": 655,
+      "title": "Property: the card coach tells the rules at most once, never after a pick, for any order of events (Goal 4)",
+      "headRefName": "goal4-coach-rules",
+      "mergedAt": "2026-12-13T06:27:31Z",
+      "mergedAtCST": "2026-12-13 00:27 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/655",
+      "agent": "claude",
+      "explanation": "On a card, the coach first greets a newcomer. Before the first pick, it tells the rules (\"Ready to catch it?…\") once. initCoach in src/client/onboarding.js does this from 3 sources: focusin on the choices, a mouse pointerenter, and an IntersectionObserver t…",
+      "highlights": [
+        "On a card, the coach first greets a newcomer. Before the first pick, it tells the rules (\"Ready to catch it?…\") once. initCoach in src/client/onboarding.js does this from 3 sources: focusin on the choices, a mouse pointerenter, and an IntersectionObserver t…",
+        "It runs initCoach in vm with a fake page, and makes random sequences of 0 to 12 events from 11 kinds: focus, mouse hover, touch hover, scroll down, scroll back to the top, the choices coming into view, hints, the weakness, a wrong pick, a right pick and a r…",
+        "For each sequence:",
+        "The coach shows and first says \"New here?\"."
+      ]
+    },
+    {
+      "number": 653,
+      "title": "Offline smoke checks the collection grid mark (#633) and card paper texture (#631) with no network (Goal 4)",
+      "headRefName": "goal4-offline-marks",
+      "mergedAt": "2026-12-13T06:21:22Z",
+      "mergedAtCST": "2026-12-13 00:21 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/653",
+      "agent": "claude",
+      "explanation": "Two recent changes depend on client code that must also run offline:",
+      "highlights": [
+        "Two recent changes depend on client code that must also run offline:",
+        "#633: under html.js, the collection grid hides its cards until initCollection sets data-filtered on the grid. If the script did not run offline, the collection would show no cards.",
+        "#631: the card paper texture is now cached in session storage as a PNG data URL.",
+        "npm run smoke:offline opened these pages offline, but it only counted main. It did not check that the grid was marked or that the paper texture was set."
+      ]
+    },
+    {
+      "number": 651,
+      "title": "Check isolated arithmetic traces and compact proof paths",
+      "headRefName": "codex/kernel-invariants",
+      "mergedAt": "2026-12-13T06:12:39Z",
+      "mergedAtCST": "2026-12-13 00:12 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/651",
+      "agent": "codex",
+      "explanation": "Exercise signed structural limits in two active calculations and recover grouped fragments in both orders. Ensure string keys and numeric array indices stay distinct. All 11 tests passed. Forcing one shared limit and stripping one extra path component each…",
+      "highlights": []
+    },
     {
       "number": 648,
       "title": "docs/tests.md: drop 9 sections for suites retired in #533 and test the headings (Goal 2); drives wait for the first hint",
@@ -7688,110 +8084,6 @@
         "keepEarned restored beaten: 1 without seen: 1. A caught card that another tab overwrote then showed as \"not met yet\" (statusOf checks seen first).",
         "awardRecatch did not record its gold in gains.earned. The cross-tab sync also restored a card's gold only when the card had none (!ledger.earned[no]). So an older copy from another tab could remove recatch gold."
       ]
-    },
-    {
-      "number": 629,
-      "title": "Collection art and math topics skip off-screen rendering with content-visibility (Goal 1)",
-      "headRefName": "goal1-runtime",
-      "mergedAt": "2026-12-13T03:45:23Z",
-      "mergedAtCST": "2026-12-12 21:45 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/629",
-      "agent": "claude",
-      "explanation": "I profiled the main learner pages in Chromium at phone size (390 px) with the CPU slowed 4x. Two pages did much more main-thread work than the rest:",
-      "highlights": [
-        "I profiled the main learner pages in Chromium at phone size (390 px) with the CPU slowed 4x. Two pages did much more main-thread work than the rest:",
-        "| Page | Main thread | Elements | Most of the time |",
-        "|---|---|---|---|",
-        "| collection.html | about 850 ms | 7,477 | style 250 ms, layout 210 ms |"
-      ]
-    },
-    {
-      "number": 628,
-      "title": "Pack SAT and ML proof fragments in one place",
-      "headRefName": "codex/packing-counts",
-      "mergedAt": "2026-12-13T01:13:37Z",
-      "mergedAtCST": "2026-12-12 19:13 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/628",
-      "agent": "codex",
-      "explanation": "Share splitting, path compression and first-fit grouping. When an empty group cannot hold a single item, split it without repeating the identical probe. All 1,000 generated inputs matched with 59,556 fit checks versus 66,635 before. Replayed 468 historical…",
-      "highlights": []
-    },
-    {
-      "number": 627,
-      "title": "Share SAT proof recovery while keeping family ordering rules",
-      "headRefName": "codex/sat-recovery",
-      "mergedAt": "2026-12-13T01:10:45Z",
-      "mergedAtCST": "2026-12-12 19:10 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/627",
-      "agent": "codex",
-      "explanation": "Consolidate node validation, fragment reading and shared storage recovery across four readers. The geometry and quantitative readers retain separate order checks. Compared 284 original proofs, 2,556 mutations and 70 geometry calls missing method rules. Iden…",
-      "highlights": []
-    },
-    {
-      "number": 626,
-      "title": "Use one SAT subtree encoder and drop unused lookup tables",
-      "headRefName": "codex/sat-sharing",
-      "mergedAt": "2026-12-13T01:04:29Z",
-      "mergedAtCST": "2026-12-12 19:04 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/626",
-      "agent": "codex",
-      "explanation": "Share the encoder for quadratic, quantitative and geometry proofs. Keep object order compression specific to geometry. Removing the factory unindents the file, so review with whitespace hidden. Live and archived proof digests matched. Seven SAT tests passed…",
-      "highlights": []
-    },
-    {
-      "number": 625,
-      "title": "Check SAT validation order for unknown task names",
-      "headRefName": "codex/sat-source-errors",
-      "mergedAt": "2026-12-13T01:01:43Z",
-      "mergedAtCST": "2026-12-12 19:01 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/625",
-      "agent": "codex",
-      "explanation": "Exercise inherited names and null across all six SAT families. A malformed nested operand or task accessor must fail before lookup or conversion and never invoke the getter. The test failed with preflight removed in memory and passed on production code. All…",
-      "highlights": []
-    },
-    {
-      "number": 624,
-      "title": "Skip fraction reduction for integer inputs",
-      "headRefName": "codex/sat-fractions",
-      "mergedAt": "2026-12-13T00:59:15Z",
-      "mergedAtCST": "2026-12-12 18:59 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/624",
-      "agent": "codex",
-      "explanation": "Normalize the sign before checking for denominator one. Compared all 804,212 captured live fraction inputs plus 339,530 SAT replay inputs and signed limit probes. Median live constructor replay fell from 58.48 ms to 45.39 ms over 13 paired trials. This meas…",
-      "highlights": []
-    },
-    {
-      "number": 623,
-      "title": "Share SAT equation decoding and reuse validated operands",
-      "headRefName": "codex/sat-decoder",
-      "mergedAt": "2026-12-13T00:56:04Z",
-      "mergedAtCST": "2026-12-12 18:56 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/623",
-      "agent": "codex",
-      "explanation": "Algebra and quadratic sources consume every bounded input once in order. Reuse those operands for the domain checks and keep relation literals exclusive to algebra. Matched 139 archived inputs and 2,565 mutated cases against the previous decoders. Five SAT…",
-      "highlights": []
-    },
-    {
-      "number": 622,
-      "title": "Share SAT graph packing and group proof links once",
-      "headRefName": "codex/sat-graph-links",
-      "mergedAt": "2026-12-13T00:42:50Z",
-      "mergedAtCST": "2026-12-12 18:42 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/622",
-      "agent": "codex",
-      "explanation": "Four builders now share node validation, fragment packing and grouping. Filtering preserves descending size order, so the second sort is redundant. At most 63 distinct nodes yield at most seven groups of ten. Added seeded recovery and link coverage checks a…",
-      "highlights": []
-    },
-    {
-      "number": 621,
-      "title": "Validate each SAT calculation once and share six result wrappers",
-      "headRefName": "codex/sat-validation",
-      "mergedAt": "2026-12-13T00:38:11Z",
-      "mergedAtCST": "2026-12-12 18:38 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/621",
-      "agent": "codex",
-      "explanation": "For known task names, let the existing binder validate the entire source before use. Preserve validation before reporting unknown tasks and leave figure binders unchanged. Six internal calculator modules collapse into one shared entry. Validation walks fell…",
-      "highlights": []
     }
   ],
   "invariantsG": [
@@ -12187,41 +12479,307 @@
     {
       "id": "G728",
       "title": "ML margin shared numeric certificate invariants (`src/topic-problem-ml-margin-shared-numeric-certificates.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G729",
       "title": "ML ensemble expression parser grammar invariants (`src/topic-problem-ml-ensemble-expressions.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G730",
       "title": "ML generative expression parser grammar invariants (`src/topic-problem-ml-generative-expressions.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G731",
       "title": "ML margin expression parser and audit invariants (`src/topic-problem-ml-margin-expressions.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G732",
       "title": "ML sequence-attention expression parser invariants (`src/topic-problem-ml-sequence-attention-expressions.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G733",
       "title": "ML linear-classifiers expression parser invariants (`src/topic-problem-ml-foundation-linear-classifiers-expressions.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G734",
+      "title": "ML linear-classifiers core exact rational and source-binding invariants (`src/topic-problem-ml-foundation-linear-classifiers-core.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G735",
+      "title": "ML linear-regression core exact rational and source-binding invariants (`src/topic-problem-ml-foundation-linear-regression-core.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G736",
+      "title": "ML regression-capacity core exact rational and source-binding invariants (`src/topic-problem-ml-foundation-regression-capacity-core.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G737",
+      "title": "ML validation-regularization core exact rational and source-binding invariants (`src/topic-problem-ml-foundation-validation-regularization-core.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G738",
+      "title": "ML foundation query graph builder invariants (`src/topic-problem-ml-foundation-query-graph.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G739",
+      "title": "ML linear-regression graph builder DAG invariants (`src/topic-problem-ml-foundation-linear-regression-graph.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G740",
+      "title": "ML regression-capacity graph builder DAG invariants (`src/topic-problem-ml-foundation-regression-capacity-graph.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G741",
+      "title": "ML foundation base graph builder DAG invariants (`src/topic-problem-ml-foundation-graph.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G742",
+      "title": "ML classification graph builder DAG invariants (`src/topic-problem-ml-classification-graph.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G743",
+      "title": "ML ensemble graph builder DAG invariants (`src/topic-problem-ml-ensemble-graph.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G744",
+      "title": "ML generative graph builder DAG invariants (`src/topic-problem-ml-generative-graph.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G745",
+      "title": "ML margin graph builder DAG invariants (`src/topic-problem-ml-margin-graph.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G746",
+      "title": "ML kernel-clustering graph builder DAG invariants (`src/topic-problem-ml-kernel-clustering-graph.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G747",
+      "title": "ML classification exact calculation invariants (`src/topic-problem-ml-classification-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G748",
+      "title": "ML ensemble exact calculation invariants (`src/topic-problem-ml-ensemble-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G749",
+      "title": "ML generative exact calculation invariants (`src/topic-problem-ml-generative-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G750",
+      "title": "ML margin exact calculation invariants (`src/topic-problem-ml-margin-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G751",
+      "title": "ML kernel-clustering exact calculation invariants (`src/topic-problem-ml-kernel-clustering-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G752",
+      "title": "ML neural-methods exact calculation invariants (`src/topic-problem-ml-neural-methods-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G753",
+      "title": "ML training-dynamics exact calculation invariants (`src/topic-problem-ml-training-dynamics-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G754",
+      "title": "ML network-operations exact calculation invariants (`src/topic-problem-ml-network-operations-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G755",
+      "title": "ML spatial-sequence exact calculation invariants (`src/topic-problem-ml-spatial-sequence-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G756",
+      "title": "ML sequence-attention exact calculation invariants (`src/topic-problem-ml-sequence-attention-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G757",
+      "title": "ML latent-spectral exact calculation invariants (`src/topic-problem-ml-latent-spectral-calculations.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G758",
+      "title": "ML learning-setup exact calculation invariants (`src/topic-problem-ml-foundation-learning-setup.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G759",
+      "title": "ML linear-regression end-to-end proof-graph invariants (`src/topic-problem-ml-foundation-linear-regression.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G760",
+      "title": "ML linear-classifiers end-to-end proof-graph invariants (`src/topic-problem-ml-foundation-linear-classifiers.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G761",
+      "title": "ML regression-capacity end-to-end proof-graph invariants (`src/topic-problem-ml-foundation-regression-capacity.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G762",
+      "title": "ML validation-regularization end-to-end proof-graph invariants (`src/topic-problem-ml-foundation-validation-regularization.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G763",
+      "title": "ML latent-spectral exact quadratic-field arithmetic invariants (`src/topic-problem-ml-latent-spectral-arithmetic.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G764",
+      "title": "ML classification end-to-end construct proof-graph invariants (`src/topic-problem-ml-classification-construct.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G765",
+      "title": "ML ensemble end-to-end construct proof-graph invariants (`src/topic-problem-ml-ensemble-construct.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G766",
+      "title": "ML generative end-to-end construct proof-graph invariants (`src/topic-problem-ml-generative-construct.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G767",
+      "title": "ML margin end-to-end construct proof-graph invariants (`src/topic-problem-ml-margin-construct.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G768",
+      "title": "ML kernel-clustering end-to-end construct proof-graph invariants (`src/topic-problem-ml-kernel-clustering-construct.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G769",
+      "title": "ML neural-methods end-to-end construct proof-graph invariants (`src/topic-problem-ml-neural-methods-construct.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G770",
+      "title": "ML training-dynamics end-to-end construct proof-graph invariants (`src/topic-problem-ml-training-dynamics-construct.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G771",
+      "title": "ML network-operations end-to-end construct proof-graph invariants (`src/topic-problem-ml-network-operations-construct.mjs`)",
       "status": "Unstarted (Backlog)",
       "risk": "High",
       "prNumber": null
