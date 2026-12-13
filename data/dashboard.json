@@ -1,12 +1,12 @@
 {
   "repo": "nuocmam/interesting-math-67",
   "repoUrl": "https://github.com/nuocmam/interesting-math-67",
-  "lastUpdatedISO": "2026-12-13T09:11:46.578Z",
-  "lastUpdatedCST": "2026-12-13 03:11 CST",
+  "lastUpdatedISO": "2026-12-13T10:11:49.437Z",
+  "lastUpdatedCST": "2026-12-13 04:11 CST",
   "mainHead": {
-    "sha": "63baa1bba4",
-    "timeCST": "2026-12-13 03:10 CST",
-    "subject": "Imported decks: a save merges into stored progress, so two tabs no longer erase each other's marks (Goal 3) (#672)"
+    "sha": "9a2ce877eb",
+    "timeCST": "2026-12-13 04:06 CST",
+    "subject": "Gold rules properties: 12 gold and shop rule changes that passed every test now fail one (Goal 3) (#684)"
   },
   "summary": {
     "totalOpenPRs": 100,
@@ -19,25 +19,25 @@
     "held": true,
     "active": {
       "agent": "claude",
-      "prNumber": 673,
-      "prTitle": "Two-tab property also covers cards and lost hearts (Goal 3)",
-      "prUrl": "https://github.com/nuocmam/interesting-math-67/pull/673",
-      "branch": "goal3-two-tab-progress",
-      "commit": "df2d74e3a",
-      "sinceCST": "2026-12-13 03:11 CST",
-      "stage": "Holding the exclusive gate slot for PR #673 (Two-tab property also covers cards and lost hearts (Goal 3)) since 2026-12-13 03:11 CST. 1 open PRs through #673. Backlog 18 (diff-aware explainer skip, 7 tests passing) is ready to open once this gate run finishes."
+      "prNumber": 685,
+      "prTitle": "Card fields property: stored hints, version and stage read back in range; recatch and card-reading sweep (Goal 3)",
+      "prUrl": "https://github.com/nuocmam/interesting-math-67/pull/685",
+      "branch": "goal3-card-fields",
+      "commit": "f67480666",
+      "sinceCST": "2026-12-13 04:10 CST",
+      "stage": "Holding the exclusive gate slot for PR #685 (Card fields property: stored hints, version and stage read back in range; recatch and card-reading sweep (Goal 3)) since 2026-12-13 04:10 CST. 1 open PRs through #685. Backlog 18 (diff-aware explainer skip, 7 tests passing) is ready to open once this gate run finishes."
     },
     "queue": [
       {
         "position": 1,
-        "prNumber": 673,
-        "title": "Two-tab property also covers cards and lost hearts (Goal 3)",
-        "branch": "goal3-two-tab-progress",
+        "prNumber": 685,
+        "title": "Card fields property: stored hints, version and stage read back in range; recatch and card-reading sweep (Goal 3)",
+        "branch": "goal3-card-fields",
         "agent": "claude",
         "isDraft": false,
-        "url": "https://github.com/nuocmam/interesting-math-67/pull/673",
+        "url": "https://github.com/nuocmam/interesting-math-67/pull/685",
         "role": "active",
-        "statusText": "Holding slot since 2026-12-13 03:11 CST"
+        "statusText": "Holding slot since 2026-12-13 04:10 CST"
       },
       {
         "position": 2,
@@ -1128,7 +1128,7 @@
       "status": "Queued Next (#405 Retry)",
       "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "PR #405 hit two explainers-gate timeouts overnight (all other gates passed; left open as draft). Queued next after #673 releases the gate slot. Draft PR #450 (Goal 3 audit through #408) is queued behind #405, with local Goal 2 pruning refactors (SAT graph helper, SAT bounds, shared gcd) staged across worktrees.",
+      "currentTask": "PR #405 hit two explainers-gate timeouts overnight (all other gates passed; left open as draft). Queued next after #685 releases the gate slot. Draft PR #450 (Goal 3 audit through #408) is queued behind #405, with local Goal 2 pruning refactors (SAT graph helper, SAT bounds, shared gcd) staged across worktrees.",
       "claimedItems": [
         {
           "id": "Goal 3 Audit (#402–#408)",
@@ -1190,96 +1190,7 @@
           "superseded": false
         }
       ],
-      "recentMerges": [
-        {
-          "number": 651,
-          "title": "Check isolated arithmetic traces and compact proof paths",
-          "headRefName": "codex/kernel-invariants",
-          "mergedAt": "2026-12-13T06:12:39Z",
-          "mergedAtCST": "2026-12-13 00:12 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/651",
-          "agent": "codex",
-          "explanation": "Exercise signed structural limits in two active calculations and recover grouped fragments in both orders. Ensure string keys and numeric array indices stay distinct. All 11 tests passed. Forcing one shared limit and stripping one extra path component each…",
-          "highlights": []
-        },
-        {
-          "number": 650,
-          "title": "Share exact probability arithmetic with explicit intermediate limits",
-          "headRefName": "codex/integer-root",
-          "mergedAt": "2026-12-13T05:54:50Z",
-          "mergedAtCST": "2026-12-12 23:54 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/650",
-          "agent": "codex",
-          "explanation": "Joint probability and inference now use the same rational arithmetic, factorial and integer root code with distinct fraction classes. Only inference bounds intermediate reduced values. Matched all 11,964 before and after comparisons across both families. Ad…",
-          "highlights": []
-        },
-        {
-          "number": 649,
-          "title": "Share exact arithmetic across margin and kernel calculations",
-          "headRefName": "codex/ml-row-audit",
-          "mergedAt": "2026-12-13T05:48:24Z",
-          "mergedAtCST": "2026-12-12 23:48 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/649",
-          "agent": "codex",
-          "explanation": "Keep each family’s active calculation local and pass its structural integer limit explicitly. Reuse the same rational, symbolic and operation tracing code. All 872 direct comparisons matched, including both limit boundaries. Replayed 468 archived ML inputs…",
-          "highlights": []
-        },
-        {
-          "number": 647,
-          "title": "Reuse the validated fraction table within each SAT proof",
-          "headRefName": "codex/normal-form-ids",
-          "mergedAt": "2026-12-13T05:41:48Z",
-          "mergedAtCST": "2026-12-12 23:41 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/647",
-          "agent": "codex",
-          "explanation": "Normal forms, radical rows and arithmetic operations now share a single validated table during recovery. Keep the original validation order and messages. Across 278 archived proofs, fraction conversions fell from 22,553 to 11,885 and median replay from 67.2…",
-          "highlights": []
-        },
-        {
-          "number": 646,
-          "title": "Test SAT recovery at the node, nesting and sequence limits",
-          "headRefName": "codex/recovery-bounds",
-          "mergedAt": "2026-12-13T05:38:36Z",
-          "mergedAtCST": "2026-12-12 23:38 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/646",
-          "agent": "codex",
-          "explanation": "Prove exact recovery at 63 nodes and depth 32 and ordered expansion at 4,096 entries. Check overflows, self references, unused pairs, incorrect lengths and accessor fields. All six fragment tests passed. The new test failed with the node bound changed to 62…",
-          "highlights": []
-        },
-        {
-          "number": 645,
-          "title": "Share SAT storage recovery while retaining raw quadratic operation IDs",
-          "headRefName": "codex/sat-operations",
-          "mergedAt": "2026-12-13T05:31:34Z",
-          "mergedAtCST": "2026-12-12 23:31 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/645",
-          "agent": "codex",
-          "explanation": "Replace the duplicate quadratic reader and writer with the common implementation. Keep packed IDs, radical records and normal form tables specific to the families that support them. Compared all 59 historical quadratic encodings and 1,298 decoding results a…",
-          "highlights": []
-        },
-        {
-          "number": 643,
-          "title": "Reuse the ML graph builder for ensemble proofs",
-          "headRefName": "codex/ensemble-fragments",
-          "mergedAt": "2026-12-13T05:22:32Z",
-          "mergedAtCST": "2026-12-12 23:22 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/643",
-          "agent": "codex",
-          "explanation": "Emit direct fragments immediately so the ensemble builder still stops at the node limit. Preserve groups of ten and the original rule prefix. Matched 1,088 generated graphs including partial graphs and errors, plus 468 archived examples across 11 families.…",
-          "highlights": []
-        },
-        {
-          "number": 642,
-          "title": "Index only SAT subtrees large enough to share",
-          "headRefName": "codex/witness-keys",
-          "mergedAt": "2026-12-13T05:18:18Z",
-          "mergedAtCST": "2026-12-12 23:18 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/642",
-          "agent": "codex",
-          "explanation": "Count subtree size during the existing scan. Reuse the match at encoding time and assign IDs in the same order as before. The 278 archived encodings were byte-identical. String key calls fell from 154,979 to 20,350. Median instrumented replay across 11 pair…",
-          "highlights": []
-        }
-      ]
+      "recentMerges": []
     },
     {
       "id": "claude",
@@ -1289,12 +1200,12 @@
       "status": "Running Full Gates",
       "statusTone": "active",
       "sessionActive": true,
-      "currentTask": "Holding the exclusive gate slot for PR #673 (Two-tab property also covers cards and lost hearts (Goal 3)) since 2026-12-13 03:11 CST. 1 open PRs through #673. Backlog 18 (diff-aware explainer skip, 7 tests passing) is ready to open once this gate run finishes.",
+      "currentTask": "Holding the exclusive gate slot for PR #685 (Card fields property: stored hints, version and stage read back in range; recatch and card-reading sweep (Goal 3)) since 2026-12-13 04:10 CST. 1 open PRs through #685. Backlog 18 (diff-aware explainer skip, 7 tests passing) is ready to open once this gate run finishes.",
       "claimedItems": [
         {
-          "id": "goal3-two-tab-progress",
-          "summary": "Two-tab property also covers cards and lost hearts (Goal 3)",
-          "prNumber": 673,
+          "id": "goal3-card-fields",
+          "summary": "Card fields property: stored hints, version and stage read back in range; recatch and card-reading sweep (Goal 3)",
+          "prNumber": 685,
           "status": "Holding gate slot"
         },
         {
@@ -1306,148 +1217,148 @@
       ],
       "openPRs": [
         {
-          "number": 673,
-          "title": "Two-tab property also covers cards and lost hearts (Goal 3)",
-          "headRefName": "goal3-two-tab-progress",
+          "number": 685,
+          "title": "Card fields property: stored hints, version and stage read back in range; recatch and card-reading sweep (Goal 3)",
+          "headRefName": "goal3-card-fields",
           "isDraft": false,
-          "createdAtCST": "2026-12-13 03:11 CST",
-          "updatedAtCST": "2026-12-13 03:11 CST",
+          "createdAtCST": "2026-12-13 04:10 CST",
+          "updatedAtCST": "2026-12-13 04:10 CST",
           "checks": {
             "label": "Local gates only",
             "state": "none"
           },
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/673",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/685",
           "agent": "claude",
           "superseded": false
         }
       ],
       "recentMerges": [
         {
-          "number": 672,
-          "title": "Imported decks: a save merges into stored progress, so two tabs no longer erase each other's marks (Goal 3)",
-          "headRefName": "goal3-imported-two-tabs",
-          "mergedAt": "2026-12-13T09:10:19Z",
-          "mergedAtCST": "2026-12-13 03:10 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/672",
+          "number": 684,
+          "title": "Gold rules properties: 12 gold and shop rule changes that passed every test now fail one (Goal 3)",
+          "headRefName": "goal3-gold-rules",
+          "mergedAt": "2026-12-13T10:06:15Z",
+          "mergedAtCST": "2026-12-13 04:06 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/684",
           "agent": "claude",
-          "explanation": "After #671 I looked for other code in src/client that reads a stored value and later writes it whole, without mergeWrite:",
+          "explanation": "I changed each gold and shop rule in src/client/progress.js one at a time (17 changes) and ran the gold, shop, storage and profile tests. 12 changes passed every test:",
           "highlights": [
-            "After #671 I looked for other code in src/client that reads a stored value and later writes it whole, without mergeWrite:",
-            "scratch.js and gemboard.js read again at save time. Safe.",
-            "preserveInvalidProgress only copies broken progress to a backup key. Safe.",
-            "imports.js was not safe. The imported-deck viewer read the deck's progress once at page load (all). Each save() set one card in all and wrote the whole object."
+            "I changed each gold and shop rule in src/client/progress.js one at a time (17 changes) and ran the gold, shop, storage and profile tests. 12 changes passed every test:",
+            "Ledger parsing: a negative earned amount, a key that is not a card number, a spent that is not whole, a negative spent.",
+            "Shop parsing: a price that is not whole, a negative price.",
+            "goldState: spent not raised to the games owned."
           ]
         },
         {
-          "number": 671,
-          "title": "Gold: the first ledger no longer erases another tab's gold; two-tab property over gold, log and ideas (Goal 3)",
-          "headRefName": "goal3-two-tab-property",
-          "mergedAt": "2026-12-13T09:05:31Z",
-          "mergedAtCST": "2026-12-13 03:05 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/671",
+          "number": 683,
+          "title": "Hearts property: any broken stored record shows 0 to 3 hearts and a loss keeps the count in range (Goal 3)",
+          "headRefName": "goal3-heart-junk",
+          "mergedAt": "2026-12-13T09:59:21Z",
+          "mergedAtCST": "2026-12-13 03:59 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/683",
           "agent": "claude",
-          "explanation": "test/merge-write.test.mjs tested each writer with one fixed write from another tab. I added a property with random orders of writes from two tabs. It found a bug.",
+          "explanation": "I changed each rule in heartWindow, heartLossState and heartContract one at a time (12 mutants) and ran the heart tests. Eight failed a test. Four passed:",
           "highlights": [
-            "test/merge-write.test.mjs tested each writer with one fixed write from another tab. I added a property with random orders of writes from two tabs. It found a bug.",
-            "A learner has no gold ledger yet (no gold earned so far).",
-            "Tab A catches card 1. awardGold calls mergeWrite, which calls goldLedger(). goldLedger() reads the gold key and finds nothing.",
-            "Tab B catches card 5 and writes { earned: { 5: 10 } }."
+            "I changed each rule in heartWindow, heartLossState and heartContract one at a time (12 mutants) and ran the heart tests. Eight failed a test. Four passed:",
+            "lost not clamped to 3 (Math.max(r.lost, 0)).",
+            "lost not clamped to 0 (Math.min(r.lost, HEARTS_PER_DAY)).",
+            "The at === null test removed. This is equivalent: now - null is already far over the refill time."
           ]
         },
         {
-          "number": 670,
-          "title": "Collection test: one slot for each card, linking to its own page with its own title (Goal 4)",
-          "headRefName": "goal4-collection-set",
-          "mergedAt": "2026-12-13T08:59:50Z",
-          "mergedAtCST": "2026-12-13 02:59 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/670",
+          "number": 682,
+          "title": "Race property for a purchase or reconcile while another tab saves; every mergeWrite call now fails a test when made stale (Goal 3)",
+          "headRefName": "goal3-buy-reconcile-races",
+          "mergedAt": "2026-12-13T09:54:24Z",
+          "mergedAtCST": "2026-12-13 03:54 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/682",
           "agent": "claude",
-          "explanation": "I checked that the sitemap, the print packet and the collection list the same cards:",
+          "explanation": "progress.js has 9 mergeWrite calls. I replaced each one, one at a time, with a write that does not read the key again before it writes. Then I ran the storage tests:",
           "highlights": [
-            "I checked that the sitemap, the print packet and the collection list the same cards:",
-            "Sitemap: test/sitemap.test.mjs already checks every public page once.",
-            "Print packet: #669 checks each card once, in question and answer pairs.",
-            "Collection: test/decks.test.mjs counted the slots only. A slot for the wrong card, a slot twice, or a slot that opens another card's page, passed."
+            "progress.js has 9 mergeWrite calls. I replaced each one, one at a time, with a write that does not read the key again before it writes. Then I ran the storage tests:",
+            "| Writer | Tests that failed |",
+            "| logEvent | 2 |",
+            "| loseHeart | 2 |"
           ]
         },
         {
-          "number": 669,
-          "title": "Print packet test: each card once, its question sheet then its own answer sheet (Goal 4)",
-          "headRefName": "goal4-print-pairs",
-          "mergedAt": "2026-12-13T08:54:55Z",
-          "mergedAtCST": "2026-12-13 02:54 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/669",
+          "number": 681,
+          "title": "Offline test: every asset a shell page or stylesheet loads is in the shell precache (Goal 4)",
+          "headRefName": "goal4-shell-assets",
+          "mergedAt": "2026-12-13T09:48:21Z",
+          "mergedAtCST": "2026-12-13 03:48 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/681",
           "agent": "claude",
-          "explanation": "print.html is the paper packet: a cover, then a question sheet and an answer sheet for each card. test/site.test.mjs counted the sheets (1 + 2 × cards) only. A swapped pair, an answer for the wrong card, or one card printed twice instead of another, passed.",
+          "explanation": "The service worker saves the CORE files (the app shell) on first install. test/offline.test.mjs checked that each CORE file exists and that CORE holds no card pages. Nothing checked the other direction: that every asset a shell page needs is in CORE. Only t…",
           "highlights": [
-            "print.html is the paper packet: a cover, then a question sheet and an answer sheet for each card. test/site.test.mjs counted the sheets (1 + 2 × cards) only. A swapped pair, an answer for the wrong card, or one card printed twice instead of another, passed.",
-            "New test/print-sheets.test.mjs. It reads the built packet and checks that:",
-            "The first sheet is the cover.",
-            "The other sheets come in pairs: a question sheet, then an answer sheet with the same card number and title."
+            "The service worker saves the CORE files (the app shell) on first install. test/offline.test.mjs checked that each CORE file exists and that CORE holds no card pages. Nothing checked the other direction: that every asset a shell page needs is in CORE. Only t…",
+            "New test in test/offline.test.mjs. For each CORE page, it collects the src and href links to assets/, vendor/ or backgrounds/. For each CORE stylesheet, it collects the url() targets. Each must be in CORE. The test also needs more than 20 references, so it…",
+            "docs/tests.md gets a section for the file.",
+            "The test passes. Today no shell asset is missing."
           ]
         },
         {
-          "number": 668,
-          "title": "Drives: a step passes only when its check returns true, so a check that forgets await cannot pass by returning an object (Goal 4)",
-          "headRefName": "goal4-step-true",
-          "mergedAt": "2026-12-13T08:40:14Z",
-          "mergedAtCST": "2026-12-13 02:40 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/668",
+          "number": 680,
+          "title": "Failing-storage property: no save throws and this tab reads back every save (Goal 4)",
+          "headRefName": "goal4-failing-storage",
+          "mergedAt": "2026-12-13T09:44:06Z",
+          "mergedAtCST": "2026-12-13 03:44 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/680",
           "agent": "claude",
-          "explanation": "t.step in verify.mjs passed when Boolean(await fn()) was true. Thus a check that returns any object or non-empty string passes. Example: a check that forgets await before locator.count() returns a Promise, and the step passed without a check.",
+          "explanation": "Browser storage can refuse a write: when it is full, or in some private modes. writeJson then keeps the value in memory, and readJson reads it from memory. No test made writes fail at random across the writers.",
           "highlights": [
-            "t.step in verify.mjs passed when Boolean(await fn()) was true. Thus a check that returns any object or non-empty string passes. Example: a check that forgets await before locator.count() returns a Promise, and the step passed without a check.",
-            "A step passes only when its check returns exactly true.",
-            "When a check returns something that is not a boolean, the failure says so: the check returned object, not true or false.",
-            "One step returned an object: \"hearts lost in one tab show in the other\" returned the handle from waitForFunction. That wait fails on timeout, so the step was correct. It now ends with .then(() => true), as the no-script art step does since #663."
+            "Browser storage can refuse a write: when it is full, or in some private modes. writeJson then keeps the value in memory, and readJson reads it from memory. No test made writes fail at random across the writers.",
+            "New property in test/merge-write.test.mjs. setItem throws at a random rate: never, 30 %, 70 % or always. The tab saves cards, gold, ideas, lost hearts and log events in a random order. After each save, no exception has escaped, and this tab reads back every…",
+            "docs/tests.md documents it.",
+            "test/past-fixes-inventory.md: I broke the code behind #669, #670 and #673, and each test failed. The #678 section now says so for all eight."
           ]
         },
         {
-          "number": 667,
-          "title": "site test: the ?v= link check counts what it checks, so it cannot pass on zero links (Goal 4)",
-          "headRefName": "goal4-v-test-count",
-          "mergedAt": "2026-12-13T08:32:01Z",
-          "mergedAtCST": "2026-12-13 02:32 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/667",
+          "number": 679,
+          "title": "Fixed-bug inventory through #678 (Goal 3)",
+          "headRefName": "goal3-inventory-678",
+          "mergedAt": "2026-12-13T09:39:17Z",
+          "mergedAtCST": "2026-12-13 03:39 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/679",
           "agent": "claude",
-          "explanation": "I looked for Node tests whose asserts are only inside loops, with no check that the loop ran. Such a test passes when its list is empty. A script found 21. I left out 4 in Codex's areas (probstat, ML). Of the other 17, 16 are safe:",
+          "explanation": "test/past-fixes-inventory.md gets a section for the 16 merges after #661 through #678 (378b528faa to bb582636b6, first parent).",
           "highlights": [
-            "I looked for Node tests whose asserts are only inside loops, with no check that the loop ran. Such a test passes when its list is empty. A script found 21. I left out 4 in Codex's areas (probstat, ML). Of the other 17, 16 are safe:",
-            "the list is a fixed array (WRITERS, blocks), or",
-            "a guard elsewhere fails on an empty list:",
-            "each() in explainer-invariants asserts list.length > 0;"
+            "test/past-fixes-inventory.md gets a section for the 16 merges after #661 through #678 (378b528faa to bb582636b6, first parent).",
+            "Two learner bugs, both found by new two-tab properties and both covered by them:",
+            "#671: the first gold ledger erased another tab's gold.",
+            "#672: an imported deck open in two tabs erased the other tab's marks."
           ]
         },
         {
-          "number": 665,
-          "title": "Drives: two \"nothing shows\" steps also check that the thing exists, so they cannot pass by checking nothing (Goal 4)",
-          "headRefName": "goal4-no-empty-checks",
-          "mergedAt": "2026-12-13T08:28:23Z",
-          "mergedAtCST": "2026-12-13 02:28 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/665",
+          "number": 678,
+          "title": "Scoped saves property: a signed-in learner writes only under their scope and never changes the admin learner's data (Goal 4)",
+          "headRefName": "goal4-scoped-writes",
+          "mergedAt": "2026-12-13T09:35:10Z",
+          "mergedAtCST": "2026-12-13 03:35 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/678",
           "agent": "claude",
-          "explanation": "I looked for drive steps in verify.mjs that check only that something is absent (count() === 0, !isVisible()). Such a step also passes when its selector is wrong or the page is empty. I found 12. Ten are safe:",
+          "explanation": "On a shared device, each signed-in learner keeps their data under missing-pieces:u:<id>:. test/profiles.test.mjs checked this for one fixed write (\"another learner gets a separate copy\"). The writers in progress.js include merges, the first gold ledger (#67…",
           "highlights": [
-            "I looked for drive steps in verify.mjs that check only that something is absent (count() === 0, !isVisible()). Such a step also passes when its selector is wrong or the page is empty. I found 12. Ten are safe:",
-            "6 also make a positive check.",
-            "2 (canvas.bg3d, [data-bg3d-pick]) check that a removed feature stays removed.",
-            "2 have a positive control with the same selector or pattern nearby:"
+            "On a shared device, each signed-in learner keeps their data under missing-pieces:u:<id>:. test/profiles.test.mjs checked this for one fixed write (\"another learner gets a separate copy\"). The writers in progress.js include merges, the first gold ledger (#67…",
+            "New property in test/profiles.test.mjs:",
+            "The store holds the admin learner's gold and progress.",
+            "Learner ab (scope u:ab:) is signed in and does 1 to 10 random saves: card, gold, recatch gold, idea, log event, lost heart, purchase or reconcile()."
           ]
         },
         {
-          "number": 664,
-          "title": "problemfigures drive: check every course page first, then search the graph page once loaded (about 4 s less per run) (Goal 1)",
-          "headRefName": "goal1-figures-one-graph",
-          "mergedAt": "2026-12-13T08:23:57Z",
-          "mergedAtCST": "2026-12-13 02:23 CST",
-          "url": "https://github.com/nuocmam/interesting-math-67/pull/664",
+          "number": 677,
+          "title": "Export property: for any learners on a device, each export holds exactly that learner's keys (Goal 4)",
+          "headRefName": "goal4-export-property",
+          "mergedAt": "2026-12-13T09:30:42Z",
+          "mergedAtCST": "2026-12-13 03:30 CST",
+          "url": "https://github.com/nuocmam/interesting-math-67/pull/677",
           "agent": "claude",
-          "explanation": "I ran all 34 drives alone on desktop: 68 s. Two features took 28.5 s of it: decks (15 s) and problemfigures (13.5 s). decks saves the whole offline pack, which is its job, so I left it.",
+          "explanation": "A learner's export (learnerData, used by the profiles screen) must hold that learner's data only. test/profiles.test.mjs tested one fixed store with one other learner. Learner data can only be exported, not imported, so there is no round trip to test.",
           "highlights": [
-            "I ran all 34 drives alone on desktop: 68 s. Two features took 28.5 s of it: decks (15 s) and problemfigures (13.5 s). decks saves the whole offline pack, which is its job, so I left it.",
-            "problemfigures has 8 probe loops (distributions, number lines, regions, quadratics, exponentials, rationals, circles, reciprocals). For each probe, it opened the course page, then loaded graph.html again, waited for .mg-ready (about 0.5 s each time), and se…",
-            "Each loop is now 2 loops over the same probes:",
-            "First loop: the course-page checks, the same as before."
+            "A learner's export (learnerData, used by the profiles screen) must hold that learner's data only. test/profiles.test.mjs tested one fixed store with one other learner. Learner data can only be exported, not imported, so there is no round trip to test.",
+            "New property in test/profiles.test.mjs:",
+            "A device holds the admin learner and 1 to 4 other learners. Their ids share first letters (a, ab, abc, b, ba), so one scope could look like the start of another.",
+            "Random data keys go to random learners. Random device keys and one key from another site are also there."
           ]
         }
       ]
@@ -1460,7 +1371,7 @@
       "status": "Standing By",
       "statusTone": "waiting",
       "sessionActive": true,
-      "currentTask": "Completed Goal 4 invariants G1–G633 (95 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G55, G56, G57, G58, G59, G60, G61, G62, G63, G64, G65, G66, G67, G68, G69, G70, G71, G72, G73, G74, G75, G76, G77, G78, G79, G80, G81, G82, G83, G84, G85, G86, G87, G88, G89, G90, G91, G92, G93, G94, G95, G96, G97, G98, G99, G100, G101, G102, G103, G104, G105, G106, G107, G108, G109, G110, G111, G112, G113, G114, G115, G116, G117, G118, G119, G120, G121, G122, G123, G124, G128, G129, G139, G140, G141, G142, G143, G144, G145, G146, G147, G148, G149, G150, G151, G153, G154, G155, G156, G160, G162, G163, G164, G165, G166, G167, G169, G170, G173, G177, G179, G181, G182, G184, G186, G187, G188, G189, G190, G191, G192, G193, G195, G196, G197, G198, G199, G200, G201, G202, G204, G205, G206, G211, G212, G213, G214, G215, G216, G217, G218, G219, G220, G221, G222, G223, G224, G225, G226, G227, G228, G229, G230, G231, G232, G233, G234, G235, G236, G237, G238, G239, G240, G241, G242, G243, G244, G245, G246, G247, G248, G249, G250, G251, G252, G253, G254, G255, G256, G257, G258, G259, G260, G261, G262, G263, G264, G265, G266, G267, G268, G269, G270, G271, G272, G273, G274, G275, G276, G277, G278, G279, G280, G281, G282, G283, G284, G285, G286, G287, G288, G293, G294, G295, G296, G297, G298, G300, G301, G302, G303, G304, G305, G306, G307, G308, G309, G310, G311, G312, G313, G314, G315, G316, G317, G318, G319, G320, G321, G322, G323, G324, G325, G326, G327, G328, G329, G330, G331, G332, G333, G334, G335, G336, G337, G338, G339, G340, G341, G342, G343, G344, G345, G346, G347, G348, G349, G350, G351, G352, G353, G354, G355, G356, G357, G358, G359, G361, G362, G363, G364, G365, G366, G367, G368, G369, G370, G371, G372, G373, G375, G376, G377, G378, G379, G380, G381, G383, G384, G385, G386, G387, G388, G389, G390, G391, G392, G393, G394, G395, G396, G397, G398, G399, G400, G401, G402, G403, G404, G405, G407, G408, G409, G411, G412, G413, G414, G415, G416, G417, G419, G420, G421, G423, G424, G425, G428, G429, G431, G432, G433, G435, G436, G437, G438, G439, G440, G443, G444, G445, G446, G447, G448, G449, G450, G451, G452, G453, G454, G455, G456, G457, G458, G459, G460, G461, G462, G463, G464, G465, G466, G467, G468, G469, G470, G471, G472, G473, G474, G475, G476, G477, G478, G479, G480, G481, G484, G485, G489, G490, G491, G492, G493, G494, G495, G496, G497, G498, G499, G500, G601, G602, G603, G604, G605, G606, G607, G608, G609, G610, G611, G612, G613, G614, G615, G616, G617, G618, G619, G620, G621, G622, G627, G628, G629, G630, G631, G632, G634, G635, G636, G637, G638, G639, G640, G641, G642, G643, G644, G645, G646, G647, G648, G649, G650, G651, G652, G653, G654, G655, G656, G657, G658, G659, G660, G661, G662, G663, G664, G665, G666, G667, G668, G669, G670, G671, G672, G673, G674, G675, G676, G677, G678, G679, G680, G681, G682, G683, G684, G685, G686, G687, G688, G689, G690, G691, G692, G693, G694, G695, G696, G697, G698, G699, G700, G701, G702, G703, G704, G705, G706, G707, G708, G709, G710, G711, G712, G713, G714, G715, G716, G717, G718, G719, G720, G721, G722, G723, G724, G725, G726, G727, G728, G729, G730, G731, G732, G733, G734, G735, G736, G737, G738, G739, G740, G741, G742, G743, G744, G745, G746, G747, G748, G749, G750, G751, G752, G753, G754, G755, G756, G757, G758, G759, G760, G761, G762, G763, G764, G765, G766, G767, G768, G769, G770, G771, G772, G773, G774, G775, G776, G777, G778, G779, G780, G781, G782, G783, G784, G785, G786, G787, G788, G789, G790, G791, G792, G793, G794, G795, G796, G797, G798, G799, G800, G801, G802, G803, G804, G805, G806, G807, G808, G809, G810, G811, G812, G813, G814, G815, G816, G817, G818, G819, G820, G821, G822, G823, G824, G825, G826, G827, G828, G829, G830, G831, G832, G833, G834, G835, G836, G837, G838, G839, G840, G841, G842, G843, G844, G845, G846, G847, G848, G849, G850, G851, G852, G853, G854, G855, G856, G857, G858, G859, G860, G861, G501, G502, G503, G504, G505, G506, G507, G508, G509, G510. Standing by for next invariant or gate slot.",
+      "currentTask": "Completed Goal 4 invariants G1–G633 (95 locally verified draft PRs queued behind active gate holders). Unstarted backlog: G36, G37, G38, G55, G56, G57, G58, G59, G60, G61, G62, G63, G64, G65, G66, G67, G68, G69, G70, G71, G72, G73, G74, G75, G76, G77, G78, G79, G80, G81, G82, G83, G84, G85, G86, G87, G88, G89, G90, G91, G92, G93, G94, G95, G96, G97, G98, G99, G100, G101, G102, G103, G104, G105, G106, G107, G108, G109, G110, G111, G112, G113, G114, G115, G116, G117, G118, G119, G120, G121, G122, G123, G124, G128, G129, G139, G140, G141, G142, G143, G144, G145, G146, G147, G148, G149, G150, G151, G153, G154, G155, G156, G160, G162, G163, G164, G165, G166, G167, G169, G170, G173, G177, G179, G181, G182, G184, G186, G187, G188, G189, G190, G191, G192, G193, G195, G196, G197, G198, G199, G200, G201, G202, G204, G205, G206, G211, G212, G213, G214, G215, G216, G217, G218, G219, G220, G221, G222, G223, G224, G225, G226, G227, G228, G229, G230, G231, G232, G233, G234, G235, G236, G237, G238, G239, G240, G241, G242, G243, G244, G245, G246, G247, G248, G249, G250, G251, G252, G253, G254, G255, G256, G257, G258, G259, G260, G261, G262, G263, G264, G265, G266, G267, G268, G269, G270, G271, G272, G273, G274, G275, G276, G277, G278, G279, G280, G281, G282, G283, G284, G285, G286, G287, G288, G293, G294, G295, G296, G297, G298, G300, G301, G302, G303, G304, G305, G306, G307, G308, G309, G310, G311, G312, G313, G314, G315, G316, G317, G318, G319, G320, G321, G322, G323, G324, G325, G326, G327, G328, G329, G330, G331, G332, G333, G334, G335, G336, G337, G338, G339, G340, G341, G342, G343, G344, G345, G346, G347, G348, G349, G350, G351, G352, G353, G354, G355, G356, G357, G358, G359, G361, G362, G363, G364, G365, G366, G367, G368, G369, G370, G371, G372, G373, G375, G376, G377, G378, G379, G380, G381, G383, G384, G385, G386, G387, G388, G389, G390, G391, G392, G393, G394, G395, G396, G397, G398, G399, G400, G401, G402, G403, G404, G405, G407, G408, G409, G411, G412, G413, G414, G415, G416, G417, G419, G420, G421, G423, G424, G425, G428, G429, G431, G432, G433, G435, G436, G437, G438, G439, G440, G443, G444, G445, G446, G447, G448, G449, G450, G451, G452, G453, G454, G455, G456, G457, G458, G459, G460, G461, G462, G463, G464, G465, G466, G467, G468, G469, G470, G471, G472, G473, G474, G475, G476, G477, G478, G479, G480, G481, G484, G485, G489, G490, G491, G492, G493, G494, G495, G496, G497, G498, G499, G500, G601, G602, G603, G604, G605, G606, G607, G608, G609, G610, G611, G612, G613, G614, G615, G616, G617, G618, G619, G620, G621, G622, G627, G628, G629, G630, G631, G632, G634, G635, G636, G637, G638, G639, G640, G641, G642, G643, G644, G645, G646, G647, G648, G649, G650, G651, G652, G653, G654, G655, G656, G657, G658, G659, G660, G661, G662, G663, G664, G665, G666, G667, G668, G669, G670, G671, G672, G673, G674, G675, G676, G677, G678, G679, G680, G681, G682, G683, G684, G685, G686, G687, G688, G689, G690, G691, G692, G693, G694, G695, G696, G697, G698, G699, G700, G701, G702, G703, G704, G705, G706, G707, G708, G709, G710, G711, G712, G713, G714, G715, G716, G717, G718, G719, G720, G721, G722, G723, G724, G725, G726, G727, G728, G729, G730, G731, G732, G733, G734, G735, G736, G737, G738, G739, G740, G741, G742, G743, G744, G745, G746, G747, G748, G749, G750, G751, G752, G753, G754, G755, G756, G757, G758, G759, G760, G761, G762, G763, G764, G765, G766, G767, G768, G769, G770, G771, G772, G773, G774, G775, G776, G777, G778, G779, G780, G781, G782, G783, G784, G785, G786, G787, G788, G789, G790, G791, G792, G793, G794, G795, G796, G797, G798, G799, G800, G801, G802, G803, G804, G805, G806, G807, G808, G809, G810, G811, G812, G813, G814, G815, G816, G817, G818, G819, G820, G821, G822, G823, G824, G825, G826, G827, G828, G829, G830, G831, G832, G833, G834, G835, G836, G837, G838, G839, G840, G841, G842, G843, G844, G845, G846, G847, G848, G849, G850, G851, G852, G853, G854, G855, G856, G857, G858, G859, G860, G861, G862, G863, G864, G865, G866, G867, G868, G869, G870, G871, G872, G873, G874, G875, G876, G877, G878, G879, G880, G881, G882, G883, G884, G885, G886, G887, G888, G889, G890, G891, G892, G893, G894, G895, G896, G897, G898, G501, G502, G503, G504, G505, G506, G507, G508, G509, G510. Standing by for next invariant or gate slot.",
       "claimedItems": [
         {
           "id": "Goal 4 G1",
@@ -6765,26 +6676,285 @@
           "id": "Goal 4 G858",
           "summary": "Probstat joint PMF, marginal, and covariance invariants (`src/topic-problem-probstat-joint-calculations.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G859",
           "summary": "Probstat joint check registry and envelope invariants (`src/topic-problem-probstat-joint-checks.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G860",
           "summary": "Probstat regression slope inference and SE invariants (`src/topic-problem-probstat-regression-slope-inference.mjs`)",
           "prNumber": null,
-          "status": "Unstarted (Backlog)",
+          "status": "Proven (Draft PR)",
           "risk": "High"
         },
         {
           "id": "Goal 4 G861",
           "summary": "Probstat regression ANOVA SST=SSR+SSE and F-statistic invariants (`src/topic-problem-probstat-regression-regression-anova.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G862",
+          "summary": "Probstat regression mean-response CI invariants (`src/topic-problem-probstat-regression-mean-response.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G863",
+          "summary": "Probstat regression prediction interval invariants (`src/topic-problem-probstat-regression-prediction-interval.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G864",
+          "summary": "Probstat regression correlation inference invariants (`src/topic-problem-probstat-regression-correlation-inference.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G865",
+          "summary": "Probstat multiple regression normal-equation invariants (`src/topic-problem-probstat-regression-multiple-regression.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G866",
+          "summary": "Probstat top-level check dispatcher invariants (`src/topic-problem-probstat-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G867",
+          "summary": "Probstat counting check invariants (`src/topic-problem-probstat-counting-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G868",
+          "summary": "Probstat data check invariants (`src/topic-problem-probstat-data-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G869",
+          "summary": "Probstat event check invariants (`src/topic-problem-probstat-event-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G870",
+          "summary": "Probstat finite-variable check invariants (`src/topic-problem-probstat-finite-variable-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G871",
+          "summary": "Probstat continuous-variable check invariants (`src/topic-problem-probstat-continuous-variable-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G872",
+          "summary": "Probstat iid-variable check invariants (`src/topic-problem-probstat-iid-variable-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G873",
+          "summary": "Probstat model check invariants (`src/topic-problem-probstat-model-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G874",
+          "summary": "Probstat random check invariants (`src/topic-problem-probstat-random-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G875",
+          "summary": "Probstat summary check invariants (`src/topic-problem-probstat-summary-checks.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G876",
+          "summary": "Probstat regression Student-t(2) quantile and proof-node invariants (`src/topic-problem-probstat-regression-student-two.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G877",
+          "summary": "Probstat regression error-variance estimate invariants (`src/topic-problem-probstat-regression-error-variance.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G878",
+          "summary": "Probstat regression MLE equivalence and bias invariants (`src/topic-problem-probstat-regression-regression-mle.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G879",
+          "summary": "Probstat joint ordinary constructor invariants (`src/topic-problem-probstat-joint-ordinary.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G880",
+          "summary": "Probstat joint special constructor invariants (`src/topic-problem-probstat-joint-special.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G881",
+          "summary": "Probstat joint constructor registry invariants (`src/topic-problem-probstat-joint-constructors.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G882",
+          "summary": "Probstat joint merged dispatcher invariants (`src/topic-problem-probstat-joint-merged.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G883",
+          "summary": "Probstat joint semantic validator invariants (`src/topic-problem-probstat-joint-semantic.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G884",
+          "summary": "Probstat proof-graph helper invariants (`src/topic-problem-probstat-proof.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G885",
+          "summary": "Probstat exact rational arithmetic invariants (`src/topic-problem-probstat-rational.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G886",
+          "summary": "Probstat random-utils algebra and integration invariants (`src/topic-problem-probstat-random-utils.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G887",
+          "summary": "Probstat universal-formats certificate invariants (`src/topic-problem-probstat-universal-formats.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G888",
+          "summary": "Probstat regression estimator-properties invariants (`src/topic-problem-probstat-regression-estimator-properties.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G889",
+          "summary": "Probstat inference exact rational arithmetic invariants (`src/topic-problem-probstat-inference-exact.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G890",
+          "summary": "Probstat inference elementary constructor invariants (`src/topic-problem-probstat-inference-elementary.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G891",
+          "summary": "Probstat inference enumeration invariants (`src/topic-problem-probstat-inference-enumeration.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G892",
+          "summary": "Probstat inference estimation invariants (`src/topic-problem-probstat-inference-estimation.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G893",
+          "summary": "Probstat inference positive-law invariants (`src/topic-problem-probstat-inference-positive-law.mjs`)",
+          "prNumber": null,
+          "status": "Proven (Draft PR)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G894",
+          "summary": "Probstat inference square-law invariants (`src/topic-problem-probstat-inference-square-law.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G895",
+          "summary": "Probstat inference normal constructor invariants (`src/topic-problem-probstat-inference-normal.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G896",
+          "summary": "Probstat inference finite constructor invariants (`src/topic-problem-probstat-inference-finite.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G897",
+          "summary": "Probstat inference beta conjugate invariants (`src/topic-problem-probstat-inference-beta.mjs`)",
+          "prNumber": null,
+          "status": "Unstarted (Backlog)",
+          "risk": "High"
+        },
+        {
+          "id": "Goal 4 G898",
+          "summary": "Probstat inference Pearson chi-square invariants (`src/topic-problem-probstat-inference-Pearson.mjs`)",
           "prNumber": null,
           "status": "Unstarted (Backlog)",
           "risk": "High"
@@ -8292,6 +8462,198 @@
   ],
   "previousPRs": [
     {
+      "number": 684,
+      "title": "Gold rules properties: 12 gold and shop rule changes that passed every test now fail one (Goal 3)",
+      "headRefName": "goal3-gold-rules",
+      "mergedAt": "2026-12-13T10:06:15Z",
+      "mergedAtCST": "2026-12-13 04:06 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/684",
+      "agent": "claude",
+      "explanation": "I changed each gold and shop rule in src/client/progress.js one at a time (17 changes) and ran the gold, shop, storage and profile tests. 12 changes passed every test:",
+      "highlights": [
+        "I changed each gold and shop rule in src/client/progress.js one at a time (17 changes) and ran the gold, shop, storage and profile tests. 12 changes passed every test:",
+        "Ledger parsing: a negative earned amount, a key that is not a card number, a spent that is not whole, a negative spent.",
+        "Shop parsing: a price that is not whole, a negative price.",
+        "goldState: spent not raised to the games owned."
+      ]
+    },
+    {
+      "number": 683,
+      "title": "Hearts property: any broken stored record shows 0 to 3 hearts and a loss keeps the count in range (Goal 3)",
+      "headRefName": "goal3-heart-junk",
+      "mergedAt": "2026-12-13T09:59:21Z",
+      "mergedAtCST": "2026-12-13 03:59 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/683",
+      "agent": "claude",
+      "explanation": "I changed each rule in heartWindow, heartLossState and heartContract one at a time (12 mutants) and ran the heart tests. Eight failed a test. Four passed:",
+      "highlights": [
+        "I changed each rule in heartWindow, heartLossState and heartContract one at a time (12 mutants) and ran the heart tests. Eight failed a test. Four passed:",
+        "lost not clamped to 3 (Math.max(r.lost, 0)).",
+        "lost not clamped to 0 (Math.min(r.lost, HEARTS_PER_DAY)).",
+        "The at === null test removed. This is equivalent: now - null is already far over the refill time."
+      ]
+    },
+    {
+      "number": 682,
+      "title": "Race property for a purchase or reconcile while another tab saves; every mergeWrite call now fails a test when made stale (Goal 3)",
+      "headRefName": "goal3-buy-reconcile-races",
+      "mergedAt": "2026-12-13T09:54:24Z",
+      "mergedAtCST": "2026-12-13 03:54 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/682",
+      "agent": "claude",
+      "explanation": "progress.js has 9 mergeWrite calls. I replaced each one, one at a time, with a write that does not read the key again before it writes. Then I ran the storage tests:",
+      "highlights": [
+        "progress.js has 9 mergeWrite calls. I replaced each one, one at a time, with a write that does not read the key again before it writes. Then I ran the storage tests:",
+        "| Writer | Tests that failed |",
+        "| logEvent | 2 |",
+        "| loseHeart | 2 |"
+      ]
+    },
+    {
+      "number": 681,
+      "title": "Offline test: every asset a shell page or stylesheet loads is in the shell precache (Goal 4)",
+      "headRefName": "goal4-shell-assets",
+      "mergedAt": "2026-12-13T09:48:21Z",
+      "mergedAtCST": "2026-12-13 03:48 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/681",
+      "agent": "claude",
+      "explanation": "The service worker saves the CORE files (the app shell) on first install. test/offline.test.mjs checked that each CORE file exists and that CORE holds no card pages. Nothing checked the other direction: that every asset a shell page needs is in CORE. Only t…",
+      "highlights": [
+        "The service worker saves the CORE files (the app shell) on first install. test/offline.test.mjs checked that each CORE file exists and that CORE holds no card pages. Nothing checked the other direction: that every asset a shell page needs is in CORE. Only t…",
+        "New test in test/offline.test.mjs. For each CORE page, it collects the src and href links to assets/, vendor/ or backgrounds/. For each CORE stylesheet, it collects the url() targets. Each must be in CORE. The test also needs more than 20 references, so it…",
+        "docs/tests.md gets a section for the file.",
+        "The test passes. Today no shell asset is missing."
+      ]
+    },
+    {
+      "number": 680,
+      "title": "Failing-storage property: no save throws and this tab reads back every save (Goal 4)",
+      "headRefName": "goal4-failing-storage",
+      "mergedAt": "2026-12-13T09:44:06Z",
+      "mergedAtCST": "2026-12-13 03:44 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/680",
+      "agent": "claude",
+      "explanation": "Browser storage can refuse a write: when it is full, or in some private modes. writeJson then keeps the value in memory, and readJson reads it from memory. No test made writes fail at random across the writers.",
+      "highlights": [
+        "Browser storage can refuse a write: when it is full, or in some private modes. writeJson then keeps the value in memory, and readJson reads it from memory. No test made writes fail at random across the writers.",
+        "New property in test/merge-write.test.mjs. setItem throws at a random rate: never, 30 %, 70 % or always. The tab saves cards, gold, ideas, lost hearts and log events in a random order. After each save, no exception has escaped, and this tab reads back every…",
+        "docs/tests.md documents it.",
+        "test/past-fixes-inventory.md: I broke the code behind #669, #670 and #673, and each test failed. The #678 section now says so for all eight."
+      ]
+    },
+    {
+      "number": 679,
+      "title": "Fixed-bug inventory through #678 (Goal 3)",
+      "headRefName": "goal3-inventory-678",
+      "mergedAt": "2026-12-13T09:39:17Z",
+      "mergedAtCST": "2026-12-13 03:39 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/679",
+      "agent": "claude",
+      "explanation": "test/past-fixes-inventory.md gets a section for the 16 merges after #661 through #678 (378b528faa to bb582636b6, first parent).",
+      "highlights": [
+        "test/past-fixes-inventory.md gets a section for the 16 merges after #661 through #678 (378b528faa to bb582636b6, first parent).",
+        "Two learner bugs, both found by new two-tab properties and both covered by them:",
+        "#671: the first gold ledger erased another tab's gold.",
+        "#672: an imported deck open in two tabs erased the other tab's marks."
+      ]
+    },
+    {
+      "number": 678,
+      "title": "Scoped saves property: a signed-in learner writes only under their scope and never changes the admin learner's data (Goal 4)",
+      "headRefName": "goal4-scoped-writes",
+      "mergedAt": "2026-12-13T09:35:10Z",
+      "mergedAtCST": "2026-12-13 03:35 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/678",
+      "agent": "claude",
+      "explanation": "On a shared device, each signed-in learner keeps their data under missing-pieces:u:<id>:. test/profiles.test.mjs checked this for one fixed write (\"another learner gets a separate copy\"). The writers in progress.js include merges, the first gold ledger (#67…",
+      "highlights": [
+        "On a shared device, each signed-in learner keeps their data under missing-pieces:u:<id>:. test/profiles.test.mjs checked this for one fixed write (\"another learner gets a separate copy\"). The writers in progress.js include merges, the first gold ledger (#67…",
+        "New property in test/profiles.test.mjs:",
+        "The store holds the admin learner's gold and progress.",
+        "Learner ab (scope u:ab:) is signed in and does 1 to 10 random saves: card, gold, recatch gold, idea, log event, lost heart, purchase or reconcile()."
+      ]
+    },
+    {
+      "number": 677,
+      "title": "Export property: for any learners on a device, each export holds exactly that learner's keys (Goal 4)",
+      "headRefName": "goal4-export-property",
+      "mergedAt": "2026-12-13T09:30:42Z",
+      "mergedAtCST": "2026-12-13 03:30 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/677",
+      "agent": "claude",
+      "explanation": "A learner's export (learnerData, used by the profiles screen) must hold that learner's data only. test/profiles.test.mjs tested one fixed store with one other learner. Learner data can only be exported, not imported, so there is no round trip to test.",
+      "highlights": [
+        "A learner's export (learnerData, used by the profiles screen) must hold that learner's data only. test/profiles.test.mjs tested one fixed store with one other learner. Learner data can only be exported, not imported, so there is no round trip to test.",
+        "New property in test/profiles.test.mjs:",
+        "A device holds the admin learner and 1 to 4 other learners. Their ids share first letters (a, ab, abc, b, ba), so one scope could look like the start of another.",
+        "Random data keys go to random learners. Random device keys and one key from another site are also there."
+      ]
+    },
+    {
+      "number": 676,
+      "title": "Class mode drive: a wrong pick costs no heart (Goal 4)",
+      "headRefName": "goal4-class-no-heart",
+      "mergedAt": "2026-12-13T09:26:15Z",
+      "mergedAtCST": "2026-12-13 03:26 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/676",
+      "agent": "claude",
+      "explanation": "Class mode turns off gold and hearts. I checked how the tests cover it:",
+      "highlights": [
+        "Class mode turns off gold and hearts. I checked how the tests cover it:",
+        "Gold: test/gold.test.mjs (\"class mode earns no gold\") and the gold drive. Covered.",
+        "Hearts: the classmode drive checked only that the hearts line is hidden. A wrong pick that still took a heart from storage passed. Then the learner has a heart fewer when they leave class mode.",
+        "verify.mjs, classmode drive: after the wrong pick, a new step \"a wrong pick in class mode costs no heart\" reads missing-pieces:hearts:v1 and needs no lost heart."
+      ]
+    },
+    {
+      "number": 675,
+      "title": "Reconcile property: brings back this tab's catches, gold and games after an older write, and a second run changes nothing (Goal 3)",
+      "headRefName": "goal3-reconcile-replay",
+      "mergedAt": "2026-12-13T09:21:56Z",
+      "mergedAtCST": "2026-12-13 03:21 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/675",
+      "agent": "claude",
+      "explanation": "reconcile() keeps a tab's gains (gains.cards, gains.earned, gains.owned) and writes them again when the storage event shows that another tab changed progress, gold or the shop. No test covered the case where another tab writes an older state back.",
+      "highlights": [
+        "reconcile() keeps a tab's gains (gains.cards, gains.earned, gains.owned) and writes them again when the storage event shows that another tab changed progress, gold or the shop. No test covered the case where another tab writes an older state back.",
+        "New property in test/merge-write.test.mjs:",
+        "One tab does 1 to 8 random actions: catch a card (updateCard and awardGold) or buy a game.",
+        "The store goes back to a random earlier point (or to empty) for progress, gold and the shop."
+      ]
+    },
+    {
+      "number": 674,
+      "title": "Two-tab shop property: after the storage event, gold spent equals games owned and never exceeds gold earned (Goal 3)",
+      "headRefName": "goal3-two-tab-shop",
+      "mergedAt": "2026-12-13T09:18:14Z",
+      "mergedAtCST": "2026-12-13 03:18 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/674",
+      "agent": "claude",
+      "explanation": "buyItem checks the balance with values it read before its write. If the other tab buys a game in that time, both purchases can go through, and together they can cost more than the gold earned. reconcile() repairs this: the storage event runs it, and overspe…",
+      "highlights": [
+        "buyItem checks the balance with values it read before its write. If the other tab buys a game in that time, both purchases can go through, and together they can cost more than the gold earned. reconcile() repairs this: the storage event runs it, and overspe…",
+        "New property in test/merge-write.test.mjs:",
+        "Earned gold is random (0 to 80).",
+        "Two tabs buy random games (3 ids, prices 10, 20 or 30). At random, the other tab buys during this tab's first, second or third read of the shop or gold key."
+      ]
+    },
+    {
+      "number": 673,
+      "title": "Two-tab property also covers cards and lost hearts (Goal 3)",
+      "headRefName": "goal3-two-tab-progress",
+      "mergedAt": "2026-12-13T09:14:25Z",
+      "mergedAtCST": "2026-12-13 03:14 CST",
+      "url": "https://github.com/nuocmam/interesting-math-67/pull/673",
+      "agent": "claude",
+      "explanation": "The two-tab property from #671 covered gold, log events and ideas. This PR adds the two writers that matter most to a learner: card progress (updateCard) and lost hearts (loseHeart).",
+      "highlights": [
+        "The two-tab property from #671 covered gold, log events and ideas. This PR adds the two writers that matter most to a learner: card progress (updateCard) and lost hearts (loseHeart).",
+        "In test/merge-write.test.mjs, the property now picks from 5 kinds of write. The new checks are:",
+        "Every card that either tab opened is in progress, and no other card is.",
+        "Every card that either tab beat stays beaten."
+      ]
+    },
+    {
       "number": 672,
       "title": "Imported decks: a save merges into stored progress, so two tabs no longer erase each other's marks (Goal 3)",
       "headRefName": "goal3-imported-two-tabs",
@@ -8577,158 +8939,6 @@
         "#633: under html.js, the collection grid hides its cards until initCollection sets data-filtered on the grid. If the script did not run offline, the collection would show no cards.",
         "#631: the card paper texture is now cached in session storage as a PNG data URL.",
         "npm run smoke:offline opened these pages offline, but it only counted main. It did not check that the grid was marked or that the paper texture was set."
-      ]
-    },
-    {
-      "number": 651,
-      "title": "Check isolated arithmetic traces and compact proof paths",
-      "headRefName": "codex/kernel-invariants",
-      "mergedAt": "2026-12-13T06:12:39Z",
-      "mergedAtCST": "2026-12-13 00:12 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/651",
-      "agent": "codex",
-      "explanation": "Exercise signed structural limits in two active calculations and recover grouped fragments in both orders. Ensure string keys and numeric array indices stay distinct. All 11 tests passed. Forcing one shared limit and stripping one extra path component each…",
-      "highlights": []
-    },
-    {
-      "number": 648,
-      "title": "docs/tests.md: drop 9 sections for suites retired in #533 and test the headings (Goal 2); drives wait for the first hint",
-      "headRefName": "goal2-stale-test-docs",
-      "mergedAt": "2026-12-13T06:01:22Z",
-      "mergedAtCST": "2026-12-13 00:01 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/648",
-      "agent": "claude",
-      "explanation": "ml-latent-spectral.test.mjs, ml-sequence-attention.test.mjs",
-      "highlights": [
-        "ml-latent-spectral.test.mjs, ml-sequence-attention.test.mjs",
-        "sat-algebra, sat-triangles-circles, sat-foundation, sat-quadratic-functions, sat-quantitative-data, sat-statistics-geometry (each .test.mjs)",
-        "support/sat-mutations.mjs",
-        "doc-tokens.test.mjs did not catch them, because it checks only test/... paths, and these headings name the file without the folder."
-      ]
-    },
-    {
-      "number": 650,
-      "title": "Share exact probability arithmetic with explicit intermediate limits",
-      "headRefName": "codex/integer-root",
-      "mergedAt": "2026-12-13T05:54:50Z",
-      "mergedAtCST": "2026-12-12 23:54 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/650",
-      "agent": "codex",
-      "explanation": "Joint probability and inference now use the same rational arithmetic, factorial and integer root code with distinct fraction classes. Only inference bounds intermediate reduced values. Matched all 11,964 before and after comparisons across both families. Ad…",
-      "highlights": []
-    },
-    {
-      "number": 649,
-      "title": "Share exact arithmetic across margin and kernel calculations",
-      "headRefName": "codex/ml-row-audit",
-      "mergedAt": "2026-12-13T05:48:24Z",
-      "mergedAtCST": "2026-12-12 23:48 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/649",
-      "agent": "codex",
-      "explanation": "Keep each family’s active calculation local and pass its structural integer limit explicitly. Reuse the same rational, symbolic and operation tracing code. All 872 direct comparisons matched, including both limit boundaries. Replayed 468 archived ML inputs…",
-      "highlights": []
-    },
-    {
-      "number": 647,
-      "title": "Reuse the validated fraction table within each SAT proof",
-      "headRefName": "codex/normal-form-ids",
-      "mergedAt": "2026-12-13T05:41:48Z",
-      "mergedAtCST": "2026-12-12 23:41 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/647",
-      "agent": "codex",
-      "explanation": "Normal forms, radical rows and arithmetic operations now share a single validated table during recovery. Keep the original validation order and messages. Across 278 archived proofs, fraction conversions fell from 22,553 to 11,885 and median replay from 67.2…",
-      "highlights": []
-    },
-    {
-      "number": 646,
-      "title": "Test SAT recovery at the node, nesting and sequence limits",
-      "headRefName": "codex/recovery-bounds",
-      "mergedAt": "2026-12-13T05:38:36Z",
-      "mergedAtCST": "2026-12-12 23:38 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/646",
-      "agent": "codex",
-      "explanation": "Prove exact recovery at 63 nodes and depth 32 and ordered expansion at 4,096 entries. Check overflows, self references, unused pairs, incorrect lengths and accessor fields. All six fragment tests passed. The new test failed with the node bound changed to 62…",
-      "highlights": []
-    },
-    {
-      "number": 644,
-      "title": "Property for #632: no link target sits below content the browser may skip without JavaScript (Goal 3)",
-      "headRefName": "goal3-cv-anchors",
-      "mergedAt": "2026-12-13T05:35:05Z",
-      "mergedAtCST": "2026-12-12 23:35 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/644",
-      "agent": "claude",
-      "explanation": "It finds each content-visibility: auto rule in src/styles and src/math-practice that is not scoped under html.js.",
-      "highlights": [
-        "It finds each content-visibility: auto rule in src/styles and src/math-practice that is not scoped under html.js.",
-        "Each such rule must be a single class, so that the test can find its elements. A different selector fails, with a message to scope it under html.js.",
-        "It collects every fragment-link target from the links on all built pages.",
-        "On each page that has an element with that class, every target on that page must come before the first such element."
-      ]
-    },
-    {
-      "number": 645,
-      "title": "Share SAT storage recovery while retaining raw quadratic operation IDs",
-      "headRefName": "codex/sat-operations",
-      "mergedAt": "2026-12-13T05:31:34Z",
-      "mergedAtCST": "2026-12-12 23:31 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/645",
-      "agent": "codex",
-      "explanation": "Replace the duplicate quadratic reader and writer with the common implementation. Keep packed IDs, radical records and normal form tables specific to the families that support them. Compared all 59 historical quadratic encodings and 1,298 decoding results a…",
-      "highlights": []
-    },
-    {
-      "number": 643,
-      "title": "Reuse the ML graph builder for ensemble proofs",
-      "headRefName": "codex/ensemble-fragments",
-      "mergedAt": "2026-12-13T05:22:32Z",
-      "mergedAtCST": "2026-12-12 23:22 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/643",
-      "agent": "codex",
-      "explanation": "Emit direct fragments immediately so the ensemble builder still stops at the node limit. Preserve groups of ten and the original rule prefix. Matched 1,088 generated graphs including partial graphs and errors, plus 468 archived examples across 11 families.…",
-      "highlights": []
-    },
-    {
-      "number": 642,
-      "title": "Index only SAT subtrees large enough to share",
-      "headRefName": "codex/witness-keys",
-      "mergedAt": "2026-12-13T05:18:18Z",
-      "mergedAtCST": "2026-12-12 23:18 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/642",
-      "agent": "codex",
-      "explanation": "Count subtree size during the existing scan. Reuse the match at encoding time and assign IDs in the same order as before. The 278 archived encodings were byte-identical. String key calls fell from 154,979 to 20,350. Median instrumented replay across 11 pair…",
-      "highlights": []
-    },
-    {
-      "number": 641,
-      "title": "Drives: wait for the new URL after the versions and concepts link clicks (Goal 4 U4)",
-      "headRefName": "goal4-url-waits",
-      "mergedAt": "2026-12-13T05:12:21Z",
-      "mergedAtCST": "2026-12-12 23:12 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/641",
-      "agent": "claude",
-      "explanation": "versions: after the click on the card/46/v1.html link, the drive called waitForLoadState('load'). The old page is already loaded, so that call can return before the navigation starts.",
-      "highlights": [
-        "versions: after the click on the card/46/v1.html link, the drive called waitForLoadState('load'). The old page is already loaded, so that call can return before the navigation starts.",
-        "concepts: after the click on a family link, the drive had no wait.",
-        "Two other matches ([data-math-back] and [data-math-pick]) change the URL inside the page with pushState in the click handler, so they have no race.",
-        "versions: waitForURL('**/card/46/v1.html'), up to 10 s, in place of waitForLoadState('load')."
-      ]
-    },
-    {
-      "number": 640,
-      "title": "Drive flakes: a step after each wrong pick in miss, and a URL wait in mathpractice (Goal 4 U3)",
-      "headRefName": "goal4-miss-steps",
-      "mergedAt": "2026-12-13T05:08:09Z",
-      "mergedAtCST": "2026-12-12 23:08 CST",
-      "url": "https://github.com/nuocmam/interesting-math-67/pull/640",
-      "agent": "claude",
-      "explanation": "The first gate run of #636 failed in verify-phone, in the miss feature: \"out of hearts, the choices wait for the next refill\" on card 21. The drive clicks a wrong choice on card 45 and on card 46, and checks the hearts only on card 21. I ran the feature 5 t…",
-      "highlights": [
-        "The first gate run of #636 failed in verify-phone, in the miss feature: \"out of hearts, the choices wait for the next refill\" on card 21. The drive clicks a wrong choice on card 45 and on card 46, and checks the hearts only on card 21. I ran the feature 5 t…",
-        "After the wrong pick on each card, the drive now has a step:",
-        "Card 45: the hearts line must show \"1 heart left\".",
-        "Card 46: the hearts line must show \"0 hearts left\"."
       ]
     }
   ],
@@ -14035,27 +14245,286 @@
     {
       "id": "G858",
       "title": "Probstat joint PMF, marginal, and covariance invariants (`src/topic-problem-probstat-joint-calculations.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G859",
       "title": "Probstat joint check registry and envelope invariants (`src/topic-problem-probstat-joint-checks.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G860",
       "title": "Probstat regression slope inference and SE invariants (`src/topic-problem-probstat-regression-slope-inference.mjs`)",
-      "status": "Unstarted (Backlog)",
+      "status": "Proven (Draft PR)",
       "risk": "High",
       "prNumber": null
     },
     {
       "id": "G861",
       "title": "Probstat regression ANOVA SST=SSR+SSE and F-statistic invariants (`src/topic-problem-probstat-regression-regression-anova.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G862",
+      "title": "Probstat regression mean-response CI invariants (`src/topic-problem-probstat-regression-mean-response.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G863",
+      "title": "Probstat regression prediction interval invariants (`src/topic-problem-probstat-regression-prediction-interval.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G864",
+      "title": "Probstat regression correlation inference invariants (`src/topic-problem-probstat-regression-correlation-inference.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G865",
+      "title": "Probstat multiple regression normal-equation invariants (`src/topic-problem-probstat-regression-multiple-regression.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G866",
+      "title": "Probstat top-level check dispatcher invariants (`src/topic-problem-probstat-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G867",
+      "title": "Probstat counting check invariants (`src/topic-problem-probstat-counting-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G868",
+      "title": "Probstat data check invariants (`src/topic-problem-probstat-data-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G869",
+      "title": "Probstat event check invariants (`src/topic-problem-probstat-event-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G870",
+      "title": "Probstat finite-variable check invariants (`src/topic-problem-probstat-finite-variable-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G871",
+      "title": "Probstat continuous-variable check invariants (`src/topic-problem-probstat-continuous-variable-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G872",
+      "title": "Probstat iid-variable check invariants (`src/topic-problem-probstat-iid-variable-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G873",
+      "title": "Probstat model check invariants (`src/topic-problem-probstat-model-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G874",
+      "title": "Probstat random check invariants (`src/topic-problem-probstat-random-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G875",
+      "title": "Probstat summary check invariants (`src/topic-problem-probstat-summary-checks.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G876",
+      "title": "Probstat regression Student-t(2) quantile and proof-node invariants (`src/topic-problem-probstat-regression-student-two.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G877",
+      "title": "Probstat regression error-variance estimate invariants (`src/topic-problem-probstat-regression-error-variance.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G878",
+      "title": "Probstat regression MLE equivalence and bias invariants (`src/topic-problem-probstat-regression-regression-mle.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G879",
+      "title": "Probstat joint ordinary constructor invariants (`src/topic-problem-probstat-joint-ordinary.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G880",
+      "title": "Probstat joint special constructor invariants (`src/topic-problem-probstat-joint-special.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G881",
+      "title": "Probstat joint constructor registry invariants (`src/topic-problem-probstat-joint-constructors.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G882",
+      "title": "Probstat joint merged dispatcher invariants (`src/topic-problem-probstat-joint-merged.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G883",
+      "title": "Probstat joint semantic validator invariants (`src/topic-problem-probstat-joint-semantic.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G884",
+      "title": "Probstat proof-graph helper invariants (`src/topic-problem-probstat-proof.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G885",
+      "title": "Probstat exact rational arithmetic invariants (`src/topic-problem-probstat-rational.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G886",
+      "title": "Probstat random-utils algebra and integration invariants (`src/topic-problem-probstat-random-utils.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G887",
+      "title": "Probstat universal-formats certificate invariants (`src/topic-problem-probstat-universal-formats.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G888",
+      "title": "Probstat regression estimator-properties invariants (`src/topic-problem-probstat-regression-estimator-properties.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G889",
+      "title": "Probstat inference exact rational arithmetic invariants (`src/topic-problem-probstat-inference-exact.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G890",
+      "title": "Probstat inference elementary constructor invariants (`src/topic-problem-probstat-inference-elementary.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G891",
+      "title": "Probstat inference enumeration invariants (`src/topic-problem-probstat-inference-enumeration.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G892",
+      "title": "Probstat inference estimation invariants (`src/topic-problem-probstat-inference-estimation.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G893",
+      "title": "Probstat inference positive-law invariants (`src/topic-problem-probstat-inference-positive-law.mjs`)",
+      "status": "Proven (Draft PR)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G894",
+      "title": "Probstat inference square-law invariants (`src/topic-problem-probstat-inference-square-law.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G895",
+      "title": "Probstat inference normal constructor invariants (`src/topic-problem-probstat-inference-normal.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G896",
+      "title": "Probstat inference finite constructor invariants (`src/topic-problem-probstat-inference-finite.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G897",
+      "title": "Probstat inference beta conjugate invariants (`src/topic-problem-probstat-inference-beta.mjs`)",
+      "status": "Unstarted (Backlog)",
+      "risk": "High",
+      "prNumber": null
+    },
+    {
+      "id": "G898",
+      "title": "Probstat inference Pearson chi-square invariants (`src/topic-problem-probstat-inference-Pearson.mjs`)",
       "status": "Unstarted (Backlog)",
       "risk": "High",
       "prNumber": null
